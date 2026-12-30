@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Labo QI &amp; QE — Tests cognitifs et émotionnels indicatifs</title>
+    <meta
+      name="description"
+      content="Explorez des tests indicatifs et documentés de raisonnement cognitif (QI) et de compétences émotionnelles (QE). Sans collecte de données, 100 % dans votre navigateur."
+    />
+    <link rel="stylesheet" href="./src/ui/theme.css" />
+    <link rel="stylesheet" href="./src/ui/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#contenu-principal">Aller au contenu principal</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="./index.html">
+          <span class="brand-mark" aria-hidden="true">IQ</span>
+          <span>Labo QI &amp; QE</span>
+        </a>
+        <nav class="nav-links" aria-label="Navigation principale">
+          <a href="./index.html" aria-current="page">Accueil</a>
+          <a href="./test-qi.html">Test QI</a>
+          <a href="./test-qe.html">Test QE</a>
+          <a href="./resultats.html">Résultats</a>
+          <a href="./methode.html">Méthode &amp; limites</a>
+        </nav>
+        <div class="header-controls">
+          <div class="control-group" role="group" aria-label="Choisir un thème">
+            <button class="control-btn" type="button" data-set-theme="nuit" aria-pressed="false">Nuit</button>
+            <button class="control-btn" type="button" data-set-theme="aube" aria-pressed="false">Aube</button>
+            <button class="control-btn" type="button" data-set-theme="neon" aria-pressed="false">Néon</button>
+          </div>
+          <div class="control-group" role="group" aria-label="Taille du texte">
+            <button class="control-btn" type="button" data-set-font="sm" aria-pressed="false" title="Petit texte">A-</button>
+            <button class="control-btn" type="button" data-set-font="md" aria-pressed="true" title="Texte normal">A</button>
+            <button class="control-btn" type="button" data-set-font="lg" aria-pressed="false" title="Grand texte">A+</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="contenu-principal" class="container">
+      <section class="hero">
+        <span class="badge">Outil éducatif • Sans collecte • 20 min par test</span>
+        <h1>Comprendre et tester son raisonnement cognitif et ses compétences émotionnelles</h1>
+        <p class="muted">
+          Une démarche rigoureuse, transparente et ludique pour découvrir comment la psychométrie
+          aborde le raisonnement fluide (QI) et l'intelligence émotionnelle (QE). Tout s'exécute
+          localement dans votre navigateur.
+        </p>
+
+        <div class="grid-2 section">
+          <article class="card">
+            <span class="badge">QI • Raisonnement cognitif</span>
+            <h2>Test de QI indicatif (format ICAR-16)</h2>
+            <p>
+              16 questions par passage (4 verbal, 4 suites, 4 matrices, 4 rotations 3D) tirées
+              d'une banque de 320 tâches originales. Aucune tâche ne se répète avant au moins 10
+              passages.
+            </p>
+            <p class="muted mono">Temps libre par défaut (chrono optionnel 20 min) • Option « Je ne sais pas »</p>
+            <div class="btn-row">
+              <a class="btn btn-primary" href="./test-qi.html">Lancer le test QI</a>
+            </div>
+          </article>
+
+          <article class="card card-qe">
+            <span class="badge badge-qe">QE • Compétences émotionnelles</span>
+            <h2>Test de QE indicatif (SJT v2 à crédit partiel)</h2>
+            <p>
+              28 mises en situation originales (dilemmes de compréhension et de gestion des
+              émotions) notées par crédit partiel (0, 1 ou 2). Items rédigés en français, non
+              étalonnés.
+            </p>
+            <p class="muted mono">Clé par consensus : reflète une norme sociale, pas une vérité objective</p>
+            <div class="btn-row">
+              <a class="btn btn-qe" href="./test-qe.html">Lancer le test QE</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Ce que mesurent ces tests et comment ils sont évalués</h2>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Raisonnement fluide (QI)</h3>
+            <p class="muted">
+              Explore quatre familles d'items (matrices, suites, verbal, rotation mentale) par des
+              générateurs à graine fixe. Référence méthodologique : taxonomie ICAR.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Compétences émotionnelles (QE)</h3>
+            <p class="muted">
+              Évalue l'identification et la régulation des émotions dans des situations concrètes,
+              selon le paradigme STEU/STEM (MacCann &amp; Roberts).
+            </p>
+          </article>
+          <article class="card">
+            <h3>Scoring transparent</h3>
+            <p class="muted">
+              Score brut, pourcentage de réussite, profil par domaine et fidélité statistique (alpha
+              de Cronbach + fourchette sur plusieurs passations). Aucun QI standardisé trompeur.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Limites scientifiques obligatoires</h2>
+        <div class="notice">
+          <p><strong>Ces tests sont strictement indicatifs et pédagogiques.</strong></p>
+          <ul>
+            <li><strong>Pas d'étalonnage :</strong> les résultats ne sont pas comparés à une population normative représentative.</li>
+            <li><strong>Usage non clinique :</strong> cet outil ne pose aucun diagnostic et ne remplace pas un psychologue.</li>
+            <li><strong>Traduction non validée :</strong> l'adaptation francophone des scénarios QE n'a pas fait l'objet d'une validation psychométrique formelle.</li>
+            <li><strong>Passation non supervisée :</strong> fatigue, distractions et matériel peuvent affecter vos réponses.</li>
+            <li><strong>Biais culturels et linguistiques :</strong> certains items verbaux ou situationnels dépendent du contexte culturel.</li>
+            <li><strong>Résultat = fourchette :</strong> toute mesure comporte une marge d'erreur ; évitez toute interprétation absolue.</li>
+          </ul>
+          <p><a href="./methode.html">Lire toute la méthodologie, les licences et les sources</a></p>
+        </div>
+      </section>
+
+      <section class="section grid-2">
+        <article class="card">
+          <h2>Confidentialité totale</h2>
+          <p>
+            Aucune donnée n'est envoyée à un serveur. Pas de compte, pas de traceur, pas de cookie
+            publicitaire. Votre progression est sauvegardée localement (<code>localStorage</code>)
+            pour reprendre une pause, et vous seul décidez d'exporter vos résultats en JSON ou CSV.
+          </p>
+        </article>
+        <article class="card">
+          <h2>Sources &amp; soutien au projet</h2>
+          <p>
+            Projet gratuit, open source et documenté (bundle OKF). Références principales : Condon
+            &amp; Revelle (2014) pour la taxonomie cognitive ; MacCann &amp; Roberts (2008) pour
+            l'approche par compétences émotionnelles.
+          </p>
+          <div class="btn-row">
+            <a class="btn btn-ghost" href="./methode.html#sources">Voir les sources</a>
+            <a class="btn btn-ghost" href="https://github.com/sponsors" target="_blank" rel="noopener noreferrer">
+              Soutenir par un don
+            </a>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>Labo QI &amp; QE — Outil éducatif non clinique, sans collecte de données.</span>
+        <span>
+          <a href="./methode.html">Méthode &amp; mentions</a> •
+          <a href="./resultats.html">Mes résultats</a>
+        </span>
+      </div>
+    </footer>
+
+    <script type="module" src="./src/pages/static-page.js"></script>
+  </body>
+</html>

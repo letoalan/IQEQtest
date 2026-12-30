@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Méthode, limites et licences — Labo QI &amp; QE</title>
+    <link rel="stylesheet" href="./src/ui/theme.css" />
+    <link rel="stylesheet" href="./src/ui/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#contenu-principal">Aller au contenu principal</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="./index.html">
+          <span class="brand-mark" aria-hidden="true">IQ</span>
+          <span>Labo QI &amp; QE</span>
+        </a>
+        <nav class="nav-links" aria-label="Navigation principale">
+          <a href="./index.html">Accueil</a>
+          <a href="./test-qi.html">Test QI</a>
+          <a href="./test-qe.html">Test QE</a>
+          <a href="./resultats.html">Résultats</a>
+          <a href="./methode.html" aria-current="page">Méthode &amp; limites</a>
+        </nav>
+        <div class="header-controls">
+          <div class="control-group" role="group" aria-label="Choisir un thème">
+            <button class="control-btn" type="button" data-set-theme="nuit" aria-pressed="false">Nuit</button>
+            <button class="control-btn" type="button" data-set-theme="aube" aria-pressed="false">Aube</button>
+            <button class="control-btn" type="button" data-set-theme="neon" aria-pressed="false">Néon</button>
+          </div>
+          <div class="control-group" role="group" aria-label="Taille du texte">
+            <button class="control-btn" type="button" data-set-font="sm" aria-pressed="false">A-</button>
+            <button class="control-btn" type="button" data-set-font="md" aria-pressed="true">A</button>
+            <button class="control-btn" type="button" data-set-font="lg" aria-pressed="false">A+</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="contenu-principal" class="container">
+      <h1>Méthodologie, limites et transparence</h1>
+      <p class="muted">
+        Cette page documente les choix scientifiques, techniques et éthiques du projet. La
+        documentation complète est versionnée dans <code>docs/okf/</code>.
+      </p>
+
+      <section class="section card">
+        <h2>1. Logique d'évaluation</h2>
+        <ul>
+          <li>
+            <strong>Score brut et pourcentage :</strong> chaque bonne réponse vaut 1 point. Le
+            pourcentage de réussite est affiché globalement et par sous-domaine.
+          </li>
+          <li>
+            <strong>Pas de QI standardisé :</strong> faute d'étalonnage sur un échantillon
+            représentatif, aucun score de type « QI = 115 » n'est calculé.
+          </li>
+          <li>
+            <strong>Fidélité (alpha de Cronbach) et erreur type de mesure (SEM) :</strong> sur une
+            session isolée, la cohérence interne inter-individuelle ne peut pas être estimée
+            (<code>effectif insuffisant</code>). En important plusieurs passations JSON sur la page
+            Résultats, le calculateur estime l'alpha de Cronbach, le SEM et une fourchette à ±1 SEM.
+          </li>
+        </ul>
+      </section>
+
+      <section class="section card">
+        <h2>2. Construction des items</h2>
+        <h3>Test QI (format inspiré de l'ICAR-16 : 16 items / passage, banque de 320 tâches)</h3>
+        <p>
+          Chaque passage suit la structure de l'ICAR-16 : 4 blocs de 4 items (raisonnement verbal,
+          suites de lettres et nombres, matrices géométriques 3×3 et rotations/symétries 3D de
+          cubes), en passation auto-rythmée (temps libre par défaut), avec navigation arrière et
+          option « Je ne sais pas » pour limiter les réponses au hasard. Une banque de 80 tâches par
+          domaine (320 au total) garantit localement qu'une même tâche ne réapparaît pas avant au
+          moins 10 passages (et permet jusqu'à 20 passages entièrement distincts).
+        </p>
+        <h3>Test QE (10 items / passage, banque de 200 scénarios)</h3>
+        <p>
+          Banque JSON versionnée (<code>data/items-qe.json</code>) comprenant 200 scénarios
+          francophones originaux (100 compréhension, 100 gestion). Chaque passage tire 5 items de
+          compréhension et 5 items de gestion avec un délai minimal de non-répétition de 10
+          passages.
+        </p>
+      </section>
+
+      <section class="section card">
+        <h2>3. Limites et précautions d'interprétation</h2>
+        <ul>
+          <li>Absence d'étalonnage normatif et d'usage clinique ou diagnostique.</li>
+          <li>Adaptation francophone des scénarios QE non validée psychométriquement.</li>
+          <li>Passation non supervisée sensible à l'environnement, au stress et à la fatigue.</li>
+          <li>Biais culturels et linguistiques possibles, notamment sur le verbal et le QE.</li>
+          <li>Pour un bilan officiel ou un accompagnement, consultez un psychologue diplômé.</li>
+        </ul>
+      </section>
+
+      <section id="sources" class="section card">
+        <h2>4. Sources scientifiques et licences</h2>
+        <ul>
+          <li>
+            <strong>Condon, D. M., &amp; Revelle, W. (2014).</strong>
+            <em>The International Cognitive Ability Resource (ICAR)</em>, Intelligence, 43, 52–64.
+            Utilisé comme référence méthodologique uniquement (aucun item ICAR repris).
+          </li>
+          <li>
+            <strong>MacCann, C., &amp; Roberts, R. D. (2008).</strong>
+            <em>New paradigms for assessing emotional intelligence: Theory and data</em>, Emotion,
+            8(4), 540–551. Inspiration méthodologique pour le modèle STEU/STEM. Les scénarios
+            présents sont originaux ; toute exploitation commerciale de dérivés STEU/STEM nécessite
+            une confirmation écrite des auteurs.
+          </li>
+        </ul>
+      </section>
+
+      <section class="section card">
+        <h2>5. Confidentialité et mentions légales</h2>
+        <p>
+          Site statique hébergé sur GitHub Pages. Aucune donnée personnelle n'est collectée,
+          transmise ou revendue. Les préférences (thème, taille de texte) et les sessions en cours
+          sont stockées uniquement dans le <code>localStorage</code> de votre navigateur et peuvent
+          être effacées à tout moment.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>Labo QI &amp; QE — Documentation ouverte (OKF v0.1.0).</span>
+        <a href="./index.html">Retour à l'accueil</a>
+      </div>
+    </footer>
+
+    <script type="module" src="./src/pages/static-page.js"></script>
+  </body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "1.2.0",
+  "referenceModel": "ICAR-16",
+  "itemsPerPassage": 16,
+  "poolSizeTotal": 320,
+  "cooldownPassages": 10,
+  "defaultUntimed": true,
+  "optionalDurationSec": 1200,
+  "families": {
+    "verbal": { "perPassage": 4, "poolSize": 80, "choices": 6 },
+    "series": { "perPassage": 4, "poolSize": 80, "choices": 6 },
+    "matrices": { "perPassage": 4, "poolSize": 80, "choices": 6 },
+    "rotation": { "perPassage": 4, "poolSize": 80, "choices": 4 }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "0.1.0",
+  "date": "2026-12-30",
+  "status": "pending-panel",
+  "method": "panel-consensus",
+  "targetRaters": 5,
+  "profiles": [
+    "psychologue-clinicien",
+    "psychologue-travail",
+    "enseignant",
+    "conseiller-accompagnement",
+    "mediateur"
+  ],
+  "scale": {
+    "0": "inefficace",
+    "1": "acceptable",
+    "2": "tres-efficace"
+  },
+  "agreementMetric": "kendall-w",
+  "globalW": null,
+  "ratings": []
+}

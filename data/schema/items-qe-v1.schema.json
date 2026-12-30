@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Banque d'items QE v1.1 (rotation 10 passages)",
+  "type": "object",
+  "required": ["schemaVersion", "language", "validated", "cooldownPassages", "itemsPerPassage", "attribution", "items"],
+  "properties": {
+    "schemaVersion": { "type": "string" },
+    "language": { "const": "fr" },
+    "validated": { "const": false },
+    "cooldownPassages": { "const": 10 },
+    "itemsPerPassage": { "const": 10 },
+    "attribution": { "type": "string" },
+    "items": {
+      "type": "array",
+      "minItems": 200,
+      "items": {
+        "type": "object",
+        "required": ["id", "family", "scenario", "question", "options", "correctIndex"],
+        "properties": {
+          "id": { "type": "string" },
+          "family": { "enum": ["comprehension", "gestion"] },
+          "scenario": { "type": "string" },
+          "question": { "type": "string" },
+          "options": { "type": "array", "minItems": 4, "maxItems": 5 },
+          "correctIndex": { "type": "integer", "minimum": 0 }
+        }
+      }
+    }
+  }
+}

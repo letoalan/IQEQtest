@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Item QE v2 (SJT crédit partiel)",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "id",
+    "domain",
+    "context",
+    "type",
+    "stem",
+    "instruction",
+    "options",
+    "keySource",
+    "stats",
+    "review"
+  ],
+  "properties": {
+    "schemaVersion": { "const": "2.0.0" },
+    "id": { "type": "string" },
+    "domain": { "enum": ["comprehension", "gestion"] },
+    "context": { "enum": ["travail", "etudes", "famille", "social"] },
+    "type": { "enum": ["standard", "dilemme"] },
+    "stem": { "type": "string", "minLength": 40 },
+    "instruction": { "enum": ["devrait", "feriez"] },
+    "pairedWith": { "type": ["string", "null"] },
+    "options": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "required": ["id", "text", "strategy", "key"],
+        "properties": {
+          "id": { "enum": ["a", "b", "c", "d"] },
+          "text": { "type": "string", "minLength": 15 },
+          "strategy": { "type": "string" },
+          "key": { "enum": [0, 1, 2] }
+        }
+      }
+    },
+    "keySource": {
+      "type": "object",
+      "required": ["method", "raters", "iccOrW", "version"]
+    },
+    "stats": {
+      "type": "object",
+      "required": ["n", "meanCredit", "discrimination", "endorsement"]
+    },
+    "review": {
+      "type": "object",
+      "required": ["status", "lengthCheck", "positionCheck"]
+    }
+  }
+}

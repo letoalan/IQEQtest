@@ -1,0 +1,28 @@
+{
+  "name": "iqeqtest",
+  "version": "1.0.0",
+  "description": "Tests indicatifs et documentés de QI et de QE (site statique, sans collecte de données)",
+  "type": "module",
+  "scripts": {
+    "dev": "npx serve .",
+    "lint": "eslint src scripts tests",
+    "format": "prettier --write \"src/**/*.js\" \"scripts/**/*.js\" \"tests/**/*.js\"",
+    "format:check": "prettier --check \"src/**/*.js\" \"scripts/**/*.js\" \"tests/**/*.js\"",
+    "check:size": "node scripts/check-size.js",
+    "check:okf": "node scripts/check-okf.js",
+    "check:items": "node scripts/check-items.js",
+    "check:cheaters": "node scripts/simulate-cheaters.js",
+    "log": "node scripts/log-entry.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "verify": "npm run lint && npm run check:size && npm run check:okf && npm run check:items && npm run check:cheaters && npm test"
+  },
+  "keywords": ["qi", "qe", "psychometrie", "education", "static-site"],
+  "license": "MIT",
+  "devDependencies": {
+    "eslint": "^9.17.0",
+    "globals": "^15.14.0",
+    "prettier": "^3.4.2",
+    "vitest": "^2.1.8"
+  }
+}

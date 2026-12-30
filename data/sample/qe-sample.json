@@ -1,0 +1,192 @@
+[
+  {
+    "schemaVersion": "2.0.0",
+    "id": "smp-qe-c1",
+    "domain": "comprehension",
+    "context": "travail",
+    "type": "dilemme",
+    "stem": "Pendant une revue de projet, votre collègue Samy voit sa proposition écartée sans débat. Il sourit poliment mais range vite son carnet et n'intervient plus jusqu'à la fin. En sortant, il vous affirme d'une voix tendue que la décision lui convient.",
+    "instruction": "devrait",
+    "pairedWith": "smp-qe-c1b",
+    "options": [
+      { "id": "a", "text": "Noter son malaise passager mais respecter son silence pour éviter de le mettre en gêne.", "strategy": "suppression", "key": 1 },
+      { "id": "b", "text": "Repérer une frustration contenue malgré son sourire et ouvrir un échange calme ensuite.", "strategy": "reappraisal", "key": 2 },
+      { "id": "c", "text": "Prendre sa phrase rassurante au premier degré afin de poursuivre votre journée librement.", "strategy": "avoidance", "key": 0 },
+      { "id": "d", "text": "Soupçonner une rancune durable envers l'équipe et préparer une justification détaillée.", "strategy": "rumination", "key": 1 }
+    ],
+    "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+    "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
+    "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
+  },
+  {
+    "schemaVersion": "2.0.0",
+    "id": "smp-qe-c1b",
+    "domain": "comprehension",
+    "context": "travail",
+    "type": "dilemme",
+    "stem": "Lors d'un comité, votre collègue Nora voit son idée repoussée en deux phrases. Elle hoche la tête sans protester, ferme son ordinateur et évite les regards. À la sortie, elle vous glisse sur un ton sec que le choix lui convient très bien.",
+    "instruction": "feriez",
+    "pairedWith": "smp-qe-c1",
+    "options": [
+      { "id": "a", "text": "Accepter sa réponse rassurante telle quelle pour ne pas alourdir votre planning chargé.", "strategy": "avoidance", "key": 0 },
+      { "id": "b", "text": "Percevoir sa tension présente tout en la laissant souffler seule avant d'aborder le sujet.", "strategy": "suppression", "key": 1 },
+      { "id": "c", "text": "Identifier sa déception contenue et lui proposer un café tranquille un peu plus tard.", "strategy": "reappraisal", "key": 2 },
+      { "id": "d", "text": "Craindre un conflit ouvert dans le groupe et relire vos propres notes avec appréhension.", "strategy": "rumination", "key": 1 }
+    ],
+    "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+    "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
+    "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
+  },
+  {
+    "schemaVersion": "2.0.0",
+    "id": "smp-qe-c2",
+    "domain": "comprehension",
+    "context": "famille",
+    "type": "dilemme",
+    "stem": "Votre frère vient d'obtenir la mutation dans une ville lointaine qu'il espérait depuis deux ans. Lors du dîner, il parle surtout des cartons pénibles et des amis qu'il va quitter. Sa compagne semble surprise par son ton morose.",
+    "instruction": "devrait",
+    "pairedWith": null,
+    "options": [
+      { "id": "a", "text": "Conclure qu'il regrette déjà son choix et lui suggérer de refuser le poste au plus vite.", "strategy": "catastrophizing", "key": 0 },
+      { "id": "b", "text": "Supposer une simple fatigue logistique liée au déménagement afin de dédramatiser le repas.", "strategy": "suppression", "key": 1 },
+      { "id": "c", "text": "Observer son inquiétude face au changement tout en recentrant la soirée sur des sujets gais.", "strategy": "avoidance", "key": 1 },
+      { "id": "d", "text": "Reconnaître une ambivalence normale mêlant enthousiasme du départ et tristesse de quitter.", "strategy": "reappraisal", "key": 2 }
+    ],
+    "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+    "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
+    "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
+  },
+  {
+    "schemaVersion": "2.0.0",
+    "id": "smp-qe-c3",
+    "domain": "comprehension",
+    "context": "etudes",
+    "type": "standard",
+    "stem": "Après un exposé réussi, votre binôme Léo reçoit des éloges du jury devant toute la classe. Il minimise aussitôt sa part en attribuant la note à la chance, puis s'éclipse dans le couloir. Vous savez qu'il a révisé tard chaque soir.",
+    "instruction": "devrait",
+    "pairedWith": null,
+    "options": [
+      { "id": "a", "text": "Discerner un embarras face aux éloges publics mêlé à une peur d'être illégitime.", "strategy": "reappraisal", "key": 2 },
+      { "id": "b", "text": "Voir une modestie habituelle chez lui et éviter d'insister pour ne pas accentuer sa gêne.", "strategy": "suppression", "key": 1 },
+      { "id": "c", "text": "Penser qu'il trouve l'exposé médiocre malgré la note et craindre une critique de votre part.", "strategy": "rumination", "key": 0 },
+      { "id": "d", "text": "Interpréter sa fuite comme un besoin d'air rapide après la tension accumulée cette semaine.", "strategy": "social-support", "key": 1 }
+    ],
+    "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+    "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
+    "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
+  },
+  {
+    "schemaVersion": "2.0.0",
+    "id": "smp-qe-c4",
+    "domain": "comprehension",
+    "context": "social",
+    "type": "dilemme",
+    "stem": "Votre amie Chloé apprend que vous avez obtenu l'appartement que vous convoitiez toutes les deux. Elle vous félicite vite par message, mais annule le café du lendemain en invoquant une migraine. Vous vous demandez comment lire son recul.",
+    "instruction": "devrait",
+    "pairedWith": null,
+    "options": [
+      { "id": "a", "text": "Mettre l'annulation sur le compte d'une vraie fatigue pour éviter d'analyser ses émotions.", "strategy": "avoidance", "key": 1 },
+      { "id": "b", "text": "Reconnaître un mélange humain d'affection pour vous et de déception personnelle à digérer.", "strategy": "reappraisal", "key": 2 },
+      { "id": "c", "text": "Supposer qu'elle vous en veut durablement et préparer une prise de distance équivalente.", "strategy": "catastrophizing", "key": 0 },
+      { "id": "d", "text": "Respecter son besoin temporaire de distance sans demander d'explication immédiate au sujet.", "strategy": "suppression", "key": 2 }
+    ],
+    "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+    "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
+    "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
+  },
+  {
+    "schemaVersion": "2.0.0",
+    "id": "smp-qe-g1",
+    "domain": "gestion",
+    "context": "travail",
+    "type": "dilemme",
+    "stem": "À 17 h 30, votre responsable vous demande d'intégrer une modification lourde pour demain matin alors que vous avez un engagement familial prévu de longue date. Refuser peut tendre la relation avant une échéance clé, accepter sacrifie votre soirée.",
+    "instruction": "devrait",
+    "pairedWith": "smp-qe-g1b",
+    "options": [
+      { "id": "a", "text": "Accepter d'avancer une heure ce soir pour montrer votre bonne volonté puis rentrer tard.", "strategy": "suppression", "key": 1 },
+      { "id": "b", "text": "Clarifier le point vital pour demain et livrer le reste tôt dans la matinée.", "strategy": "problem-solving", "key": 2 },
+      { "id": "c", "text": "Refuser sans proposer d'alternative pour marquer une frontière nette sur vos horaires.", "strategy": "avoidance", "key": 0 },
+      { "id": "d", "text": "Demander l'aide d'un collègue disponible pour partager la charge de ce soir.", "strategy": "social-support", "key": 2 }
+    ],
+    "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+    "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
+    "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
+  },
+  {
+    "schemaVersion": "2.0.0",
+    "id": "smp-qe-g1b",
+    "domain": "gestion",
+    "context": "travail",
+    "type": "dilemme",
+    "stem": "En fin de journée, un client interne réclame une refonte urgente d'un support pour demain matin, le soir même d'un dîner important avec des proches. Tout faire ce soir vous épuise, tout reporter peut retarder sa réunion.",
+    "instruction": "feriez",
+    "pairedWith": "smp-qe-g1",
+    "options": [
+      { "id": "a", "text": "Répondre sèchement que le délai est irréaliste et fermer votre ordinateur sans négocier.", "strategy": "avoidance", "key": 0 },
+      { "id": "b", "text": "Décaler votre arrivée au dîner d'une heure afin d'absorber une partie du travail demandé.", "strategy": "suppression", "key": 1 },
+      { "id": "c", "text": "Négocier un format réduit ce soir et envoyer la suite en fin de matinée.", "strategy": "problem-solving", "key": 2 },
+      { "id": "d", "text": "Vérifier si un collègue peut prendre un relais pour tenir vos deux engagements.", "strategy": "social-support", "key": 2 }
+    ],
+    "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+    "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
+    "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
+  },
+  {
+    "schemaVersion": "2.0.0",
+    "id": "smp-qe-g2",
+    "domain": "gestion",
+    "context": "etudes",
+    "type": "dilemme",
+    "stem": "À deux jours d'un rendu collectif, vous découvrez que la partie d'un camarade comporte plusieurs erreurs. La corriger vous-même sécurise la note mais crée du ressentiment ; le lui dire franchement peut le décourager à un moment critique.",
+    "instruction": "devrait",
+    "pairedWith": null,
+    "options": [
+      { "id": "a", "text": "Laisser sa partie en l'état afin que chacun assume sa responsabilité devant le correcteur.", "strategy": "avoidance", "key": 0 },
+      { "id": "b", "text": "Corriger les erreurs majeures discrètement pour sauver la note puis en parler après le rendu.", "strategy": "suppression", "key": 1 },
+      { "id": "c", "text": "Signaler les trois points prioritaires avec tact et proposer une courte session à deux.", "strategy": "problem-solving", "key": 2 },
+      { "id": "d", "text": "Demander au reste du groupe de relire l'ensemble ensemble pour répartir l'effort final.", "strategy": "social-support", "key": 2 }
+    ],
+    "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+    "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
+    "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
+  },
+  {
+    "schemaVersion": "2.0.0",
+    "id": "smp-qe-g3",
+    "domain": "gestion",
+    "context": "famille",
+    "type": "dilemme",
+    "stem": "Vos parents attendent votre présence à chaque repas dominical, mais votre semaine chargée vous laisse peu de temps pour récupérer. Dire non les attriste, dire oui à chaque fois nourrit une fatigue qui vous rend irritable chez eux.",
+    "instruction": "devrait",
+    "pairedWith": null,
+    "options": [
+      { "id": "a", "text": "Exprimer votre attachement et proposer un rythme d'un dimanche sur deux plus disponible.", "strategy": "problem-solving", "key": 2 },
+      { "id": "b", "text": "Maintenir chaque visite en masquant votre fatigue afin d'éviter toute déception de vos parents.", "strategy": "suppression", "key": 1 },
+      { "id": "c", "text": "Inventer un imprévu professionnel ponctuel quand le besoin de calme devient trop pressant.", "strategy": "avoidance", "key": 0 },
+      { "id": "d", "text": "Venir un peu moins longtemps certains dimanches pour concilier présence et temps de repos.", "strategy": "reappraisal", "key": 2 }
+    ],
+    "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+    "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
+    "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
+  },
+  {
+    "schemaVersion": "2.0.0",
+    "id": "smp-qe-g4",
+    "domain": "gestion",
+    "context": "social",
+    "type": "standard",
+    "stem": "Vous venez d'être invité à un mariage coûteux à l'étranger par un ancien ami perdu de vue depuis trois ans. Y aller pèse lourdement sur votre budget, mais refuser risque de donner l'impression que cette amitié ne compte plus.",
+    "instruction": "devrait",
+    "pairedWith": null,
+    "options": [
+      { "id": "a", "text": "Accepter l'invitation malgré le découvert probable afin de ne pas décevoir votre ancien ami.", "strategy": "suppression", "key": 1 },
+      { "id": "b", "text": "Tarder à répondre jusqu'à la date limite en espérant trouver une excuse plus neutre.", "strategy": "avoidance", "key": 0 },
+      { "id": "c", "text": "Expliquer honnêtement la limite budgétaire tout en envoyant une attention personnalisée.", "strategy": "social-support", "key": 2 },
+      { "id": "d", "text": "Décliner chaleureusement en évoquant vos contraintes réelles et proposer un dîner à son retour.", "strategy": "problem-solving", "key": 2 }
+    ],
+    "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+    "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
+    "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
+  }
+]

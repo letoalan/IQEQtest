@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Resultat IQ/EQ v1",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "test",
+    "startedAt",
+    "durationSec",
+    "seed",
+    "responses",
+    "scores",
+    "reliability",
+    "disclaimer"
+  ],
+  "properties": {
+    "schemaVersion": { "const": "1.0.0" },
+    "test": { "enum": ["qi", "qe"] },
+    "startedAt": { "type": "string" },
+    "durationSec": { "type": "number", "minimum": 0 },
+    "seed": { "type": "integer" },
+    "responses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["itemId", "family", "answer", "correct", "rtMs"],
+        "properties": {
+          "itemId": { "type": "string" },
+          "family": { "type": "string" },
+          "answer": { "type": "integer" },
+          "correct": { "type": "boolean" },
+          "rtMs": { "type": "number", "minimum": 0 }
+        }
+      }
+    },
+    "scores": {
+      "type": "object",
+      "required": ["raw", "max", "percent", "byDomain"],
+      "properties": {
+        "raw": { "type": "integer", "minimum": 0 },
+        "max": { "type": "integer", "minimum": 1 },
+        "percent": { "type": "number", "minimum": 0, "maximum": 100 },
+        "byDomain": { "type": "object" }
+      }
+    },
+    "reliability": {
+      "type": "object",
+      "required": ["alpha", "sem", "note"],
+      "properties": {
+        "alpha": { "type": ["number", "null"] },
+        "sem": { "type": ["number", "null"] },
+        "note": { "type": "string" }
+      }
+    },
+    "disclaimer": { "type": "string" }
+  }
+}
