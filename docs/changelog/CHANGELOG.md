@@ -5,6 +5,8 @@ Le format suit [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 ## [Unreleased]
 
 ### Changed (2026-12-30)
+- Localisation complète de l'application en 9 langues (`fr`, `en`, `es`, `de`, `it`, `ar` avec `dir="rtl"`, `ru`, `zh`, `ja`) via `data/i18n/*.json`, `src/utils/i18n.js` et `src/ui/lang.js`, avec sélecteur de langue sur toutes les pages et re-rendu en direct.
+- Multiplication par 4 des questions dans 6 banques JSON dédiées par type (`data/banks/qi-{verbal,series,matrices,rotation}.json` = 1 280 tâches QI ; `data/banks/qe-{comprehension,gestion}.json` = 184 items QE v2), pilotées par `data/banks/manifest.json` et `src/items/bank-loader.js` pour des parcours aléatoires extensibles.
 - Implémentation complète de `qe-implementation.md` (QE v2 SJT à crédit partiel 0/1/2) : `src/items/qe/{bank,shuffle,pairing}.js`, `src/scoring/qe-{credit,profile,gap,flags}.js`, 46 items candidats `data/qe/items-v2.json`, schéma `data/qe/schema/item-v2.json`, modèle de panel, contrôles CI bloquants `scripts/check-items.js` et `scripts/simulate-cheaters.js`, et fiches OKF `docs/okf/qe/`.
 - Doublement des deux banques d'items : QI porté à 320 tâches (80/domaine : `bank-a..d.js`, `qi-series`, `qi-matrices`, `qi-rotation`) et QE porté à 200 scénarios (100 compréhension + 100 gestion), offrant 20 passages entièrement distincts tout en conservant le délai minimal de 10 passages.
 - Alignement des exercices et modalités QI sur l'ICAR-16 (4×4 = 16 items, ordre VR → LN → MR → R3D, 6 choix A–F, temps libre par défaut, navigation arrière et option « Je ne sais pas ») avec banque de 160 tâches (40/domaine).

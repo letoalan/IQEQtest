@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr">
+<html lang="fr" dir="ltr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -14,20 +14,21 @@
       <div class="container header-inner">
         <a class="brand" href="./index.html">
           <span class="brand-mark" aria-hidden="true">IQ</span>
-          <span>Labo QI &amp; QE</span>
+          <span data-i18n="brand">Labo QI &amp; QE</span>
         </a>
         <nav class="nav-links" aria-label="Navigation principale">
-          <a href="./index.html">Accueil</a>
-          <a href="./test-qi.html">Test QI</a>
-          <a href="./test-qe.html">Test QE</a>
-          <a href="./resultats.html">Résultats</a>
-          <a href="./methode.html" aria-current="page">Méthode &amp; limites</a>
+          <a href="./index.html" data-i18n="navHome">Accueil</a>
+          <a href="./test-qi.html" data-i18n="navQi">Test QI</a>
+          <a href="./test-qe.html" data-i18n="navQe">Test QE</a>
+          <a href="./resultats.html" data-i18n="navResults">Résultats</a>
+          <a href="./methode.html" aria-current="page" data-i18n="navMethod">Méthode &amp; limites</a>
         </nav>
         <div class="header-controls">
-          <div class="control-group" role="group" aria-label="Choisir un thème">
-            <button class="control-btn" type="button" data-set-theme="nuit" aria-pressed="false">Nuit</button>
-            <button class="control-btn" type="button" data-set-theme="aube" aria-pressed="false">Aube</button>
-            <button class="control-btn" type="button" data-set-theme="neon" aria-pressed="false">Néon</button>
+          <select id="lang-select" class="lang-select" data-i18n-aria="chooseLang" aria-label="Langue"></select>
+          <div class="control-group" role="group" data-i18n-aria="chooseTheme" aria-label="Choisir un thème">
+            <button class="control-btn" type="button" data-set-theme="nuit" aria-pressed="false" data-i18n="themeNuit">Nuit</button>
+            <button class="control-btn" type="button" data-set-theme="aube" aria-pressed="false" data-i18n="themeAube">Aube</button>
+            <button class="control-btn" type="button" data-set-theme="neon" aria-pressed="false" data-i18n="themeNeon">Néon</button>
           </div>
           <div class="control-group" role="group" aria-label="Taille du texte">
             <button class="control-btn" type="button" data-set-font="sm" aria-pressed="false">A-</button>
@@ -39,14 +40,14 @@
     </header>
 
     <main id="contenu-principal" class="container">
-      <h1>Méthodologie, limites et transparence</h1>
-      <p class="muted">
+      <h1 data-i18n="methodTitle">Méthodologie, limites et transparence</h1>
+      <p class="muted" data-i18n="methodLead">
         Cette page documente les choix scientifiques, techniques et éthiques du projet. La
         documentation complète est versionnée dans <code>docs/okf/</code>.
       </p>
 
       <section class="section card">
-        <h2>1. Logique d'évaluation</h2>
+        <h2 data-i18n="methodSec1">1. Logique d'évaluation</h2>
         <ul>
           <li>
             <strong>Score brut et pourcentage :</strong> chaque bonne réponse vaut 1 point. Le
@@ -66,7 +67,7 @@
       </section>
 
       <section class="section card">
-        <h2>2. Construction des items</h2>
+        <h2 data-i18n="methodSec2">2. Construction des items</h2>
         <h3>Test QI (format inspiré de l'ICAR-16 : 16 items / passage, banque de 320 tâches)</h3>
         <p>
           Chaque passage suit la structure de l'ICAR-16 : 4 blocs de 4 items (raisonnement verbal,
@@ -86,7 +87,7 @@
       </section>
 
       <section class="section card">
-        <h2>3. Limites et précautions d'interprétation</h2>
+        <h2 data-i18n="methodSec3">3. Limites et précautions d'interprétation</h2>
         <ul>
           <li>Absence d'étalonnage normatif et d'usage clinique ou diagnostique.</li>
           <li>Adaptation francophone des scénarios QE non validée psychométriquement.</li>
@@ -97,7 +98,7 @@
       </section>
 
       <section id="sources" class="section card">
-        <h2>4. Sources scientifiques et licences</h2>
+        <h2 data-i18n="methodSec4">4. Sources scientifiques et licences</h2>
         <ul>
           <li>
             <strong>Condon, D. M., &amp; Revelle, W. (2014).</strong>
@@ -115,7 +116,7 @@
       </section>
 
       <section class="section card">
-        <h2>5. Confidentialité et mentions légales</h2>
+        <h2 data-i18n="methodSec5">5. Confidentialité et mentions légales</h2>
         <p>
           Site statique hébergé sur GitHub Pages. Aucune donnée personnelle n'est collectée,
           transmise ou revendue. Les préférences (thème, taille de texte) et les sessions en cours
@@ -128,7 +129,7 @@
     <footer class="site-footer">
       <div class="container footer-inner">
         <span>Labo QI &amp; QE — Documentation ouverte (OKF v0.1.0).</span>
-        <a href="./index.html">Retour à l'accueil</a>
+        <a href="./index.html" data-i18n="backHome">Retour à l'accueil</a>
       </div>
     </footer>
 

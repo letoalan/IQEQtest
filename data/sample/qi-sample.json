@@ -17,7 +17,7 @@
       "Sens inversé : rotation antihoraire de −90° au lieu de +180°.",
       "Absence de transformation : copie l'orientation initiale de la case (0,0)."
     ],
-    "expectedTimeSec": 30,
+    "expectedTimeSec": 25,
     "renderMode": "median",
     "assets": "Grille SVG 3×3 (236×236 px), traits currentColor 2 px, flèche centrée pivotée par pas de 45° ; case (2,2) marquée '?'."
   },
@@ -33,15 +33,15 @@
       "3 losanges"
     ],
     "answerIndex": 2,
-    "rule": "Double règle : une forme fixe par ligne (cercle, carré, losange) et progression numérique (+1 par colonne, +1 à la dernière ligne) donnant 5 losanges en (2,2).",
+    "rule": "Double règle explicite : une forme fixe par ligne (ligne 1 = cercles, ligne 2 = carrés, ligne 3 = losanges) et un nombre de symboles égal à (ligne + colonne + 1), soit ligne 1 : 1, 2, 3 ; ligne 2 : 2, 3, 4 ; ligne 3 : 3, 4, 5.",
     "distractorLogic": [
-      "Oubli du décalage de la dernière ligne (compte 4 au lieu de 5).",
-      "Bonne quantité (5) mais mauvaise forme empruntée hors ligne (triangle).",
-      "Répétition du nombre de la première colonne de la ligne 3."
+      "Oubli du décalage de départ de la ligne 3 (commence à 2 au lieu de 3, donnant 4).",
+      "Bonne quantité (5) mais forme empruntée hors ligne (triangle).",
+      "Répétition du nombre de départ de la ligne 3 (3 losanges)."
     ],
-    "expectedTimeSec": 45,
+    "expectedTimeSec": 35,
     "renderMode": "median",
-    "assets": "Grille SVG 3×3 (236×236 px), symboles géométriques distincts sans couleur (cercles, carrés, losanges), épaisseur 2 px."
+    "assets": "Grille SVG 3×3 (236×236 px), symboles géométriques distincts sans couleur (ligne 1 : 1,2,3 cercles ; ligne 2 : 2,3,4 carrés ; ligne 3 : 3,4,? losanges), épaisseur 2 px."
   },
   {
     "itemId": "smp-mat-03",
@@ -61,7 +61,7 @@
       "Erreur d'inversion sur un bit de diagonale et un côté vertical.",
       "Conservation erronée d'un segment commun (intersection partielle)."
     ],
-    "expectedTimeSec": 65,
+    "expectedTimeSec": 55,
     "renderMode": "median",
     "assets": "Grille SVG 3×3 (236×236 px), segments droits et diagonaux sur masque 6 bits, traits 2 px."
   },
@@ -70,15 +70,15 @@
     "family": "series",
     "targetLevel": "easy",
     "stem": "Quel nombre complète logiquement la suite : 7, 13, 19, 25, 31, ?",
-    "options": ["35", "37", "39", "36"],
-    "answerIndex": 1,
-    "rule": "Suite arithmétique simple de raison constante +6 (31 + 6 = 37).",
+    "options": ["37", "39", "41", "43"],
+    "answerIndex": 0,
+    "rule": "Suite arithmétique simple de raison constante +6 (31 + 6 = 37). Toutes les options sont impaires et 37 n'est pas la valeur centrale.",
     "distractorLogic": [
-      "Sous-estimation du pas (+4 au lieu de +6).",
-      "Surestimation du pas (+8 au lieu de +6).",
-      "Erreur d'addition d'une unité (+5 au lieu de +6)."
+      "Surestimation du pas (+8 au lieu de +6 : 31 + 8 = 39).",
+      "Erreur d'addition (+10 : 31 + 10 = 41).",
+      "Double pas (+12 : 31 + 12 = 43)."
     ],
-    "expectedTimeSec": 25,
+    "expectedTimeSec": 20,
     "renderMode": "median",
     "assets": "Texte monospace centré sans illustration SVG."
   },
@@ -87,15 +87,15 @@
     "family": "series",
     "targetLevel": "medium",
     "stem": "Quelle lettre complète logiquement la suite : C, F, J, O, U, ?",
-    "options": ["A", "B", "Z", "Y"],
-    "answerIndex": 1,
+    "options": ["A", "Z", "Y", "B"],
+    "answerIndex": 3,
     "rule": "Suite alphabétique à pas croissant (+3, +4, +5, +6, puis +7 modulo 26 : U=21 → 21+7=28 → 2 = B).",
     "distractorLogic": [
       "Décalage d'un rang (+6 répété au lieu de +7 : U+6 = A).",
       "Oubli du rebouclage alphabétique (arrêt près de la fin Z).",
       "Décalage de +4 erroné depuis U (U+4 = Y)."
     ],
-    "expectedTimeSec": 45,
+    "expectedTimeSec": 35,
     "renderMode": "median",
     "assets": "Texte monospace centré sans illustration SVG."
   },
@@ -104,15 +104,15 @@
     "family": "series",
     "targetLevel": "hard",
     "stem": "Quel nombre complète logiquement la suite : 4, 38, 9, 33, 16, 26, 25, ?",
-    "options": ["17", "19", "36", "15"],
-    "answerIndex": 0,
-    "rule": "Deux sous-suites alternées : rangs impairs carrés (2², 3², 4², 5²) ; rangs pairs décroissants par pas croissants (−5, −7, −9 : 26 − 9 = 17).",
+    "options": ["19", "21", "17", "23"],
+    "answerIndex": 2,
+    "rule": "Deux sous-suites alternées : rangs impairs carrés (2², 3², 4², 5²) ; rangs pairs décroissants par pas croissants (−5, −7, −9 : 26 − 9 = 17). La bonne réponse (17) est la plus petite des 4 valeurs impaires.",
     "distractorLogic": [
       "Applique un pas constant −7 au lieu de −9 (26 − 7 = 19).",
-      "Confond les deux sous-suites et calcule le terme impair suivant (6² = 36).",
-      "Surestime l'accélération du pas décroissant (−11 → 15)."
+      "Applique le premier pas −5 (26 − 5 = 21).",
+      "Sous-estime la décroissance (−3 : 26 − 3 = 23)."
     ],
-    "expectedTimeSec": 65,
+    "expectedTimeSec": 50,
     "renderMode": "median",
     "assets": "Texte monospace centré sans illustration SVG."
   },
@@ -129,7 +129,7 @@
       "Association contextuelle de lieu (où l'on trouve parfois une balance).",
       "Relation partie-tout (pièce d'une balance ou d'une boussole)."
     ],
-    "expectedTimeSec": 25,
+    "expectedTimeSec": 15,
     "renderMode": "median",
     "assets": "Aucun asset graphique."
   },
@@ -138,15 +138,15 @@
     "family": "verbal",
     "targetLevel": "medium",
     "stem": "Si le surlendemain d'aujourd'hui est dimanche, quel jour était avant-hier ?",
-    "options": ["Jeudi", "Mardi", "Mercredi", "Vendredi"],
-    "answerIndex": 2,
+    "options": ["Jeudi", "Mardi", "Vendredi", "Mercredi"],
+    "answerIndex": 3,
     "rule": "Ancrage temporel relatif : aujourd'hui + 2 = dimanche → aujourd'hui = vendredi → avant-hier = vendredi − 2 = mercredi.",
     "distractorLogic": [
       "Ne recule que d'un jour (hier = jeudi).",
       "Décalage d'un jour supplémentaire vers le passé (mardi).",
       "Confond le jour actuel (vendredi) avec le jour demandé."
     ],
-    "expectedTimeSec": 45,
+    "expectedTimeSec": 25,
     "renderMode": "median",
     "assets": "Aucun asset graphique."
   },
@@ -154,21 +154,21 @@
     "itemId": "smp-ver-03",
     "family": "verbal",
     "targetLevel": "hard",
-    "stem": "Trois boîtes portent chacune une étiquette fausse : « Pommes », « Poires » et « Mixte ». Vous tirez une pomme dans la boîte étiquetée « Mixte ». Que contient réellement la boîte étiquetée « Poires » ?",
+    "stem": "Trois tiroirs de laboratoire portent une étiquette inversée : « Câbles », « Capteurs » et « Mixte ». Aucun tiroir ne porte la bonne étiquette. Vous sortez un câble du tiroir étiqueté « Mixte ». Que contient le tiroir étiqueté « Capteurs » ?",
     "options": [
-      "Uniquement des pommes",
-      "Uniquement des poires",
-      "Un mélange de pommes et de poires",
-      "Impossible à déterminer"
+      "Des câbles ainsi que des capteurs",
+      "Des câbles sans aucun autre objet",
+      "Des capteurs sans aucun autre objet",
+      "Une répartition impossible à déduire"
     ],
-    "answerIndex": 2,
-    "rule": "Élimination logique par contrainte de fausseté totale : 'Mixte' contient Pommes (ne peut être Mixte) ; 'Poires' ne peut être Poires ni Pommes → contient Mixte.",
+    "answerIndex": 0,
+    "rule": "Élimination logique par contrainte de fausseté totale : 'Mixte' contient uniquement des câbles ; 'Capteurs' ne peut contenir ni capteurs seuls ni câbles seuls → contient le mélange.",
     "distractorLogic": [
-      "Oublie que les pommes sont déjà attribuées à la boîte 'Mixte'.",
-      "Viole la contrainte que toutes les étiquettes sont fausses.",
+      "Oublie que les câbles seuls sont déjà attribués au tiroir 'Mixte'.",
+      "Viole la contrainte qu'aucune étiquette ne correspond au contenu.",
       "Sous-estime la suffisance de la contrainte d'exclusion."
     ],
-    "expectedTimeSec": 70,
+    "expectedTimeSec": 45,
     "renderMode": "median",
     "assets": "Aucun asset graphique."
   },
@@ -177,28 +177,25 @@
     "family": "rotation",
     "targetLevel": "easy",
     "stem": "Quelle figure correspond à la symétrie de cet assemblage de 8 cubes par rapport à un plan horizontal ?",
-    "options": [
-      "Figure A : symétrie horizontale (z → −z)",
-      "Figure B : rotation de 180° autour de l'axe vertical",
-      "Figure C : symétrie horizontale avec un cube d'extrémité déplacé d'une case",
-      "Figure D : figure inchangée"
-    ],
-    "answerIndex": 0,
-    "rule": "Réflexion plane horizontale z → −z conservant les coordonnées x–y sur une chaîne asymétrique de 8 cubes à 3 coudes, vue à 20° autour de l'axe vertical.",
+    "options": ["Figure A", "Figure B", "Figure C", "Figure D"],
+    "answerIndex": 1,
+    "rule": "Réflexion plane horizontale z → −z conservant les coordonnées x–y sur une chaîne chirale de 8 cubes à exactement 3 coudes (segments de longueurs 2, 2, 2, 1), vue à 20° autour de l'axe vertical.",
     "distractorLogic": [
-      "Rotation de 180° autour de l'axe vertical (conserve z, inverse x et y : n'est pas une symétrie).",
-      "Piège de détail : bonne réponse dont le dernier cube (1,2,−1) est déplacé d'une case vers (1,2,−2).",
-      "Figure inchangée : absence de transformation."
+      "Figure A : rotation de 180° autour de l'axe vertical (conserve z, inverse x et y : n'est pas une symétrie).",
+      "Figure C : piège de détail — bonne réponse dont le cube terminal (1,2,−2) est déplacé en (2,2,−3) (adjacent à (2,2,−2), sans collision, 8 cubes distincts).",
+      "Figure D : figure inchangée (absence de transformation)."
     ],
-    "expectedTimeSec": 40,
+    "expectedTimeSec": 30,
     "renderMode": "median",
     "assets": {
       "taskType": "symmetry-horizontal",
       "angle": 20,
       "axis": "vertical",
       "hue": 215,
-      "voxels": [[0,0,0],[1,0,0],[2,0,0],[2,1,0],[2,2,0],[2,2,1],[1,2,1],[1,2,2]],
-      "distractors": ["rotation-180-vertical", "detail-shift-one-cube", "unchanged"]
+      "bends": 3,
+      "voxels": [[0,0,0],[1,0,0],[2,0,0],[2,1,0],[2,2,0],[2,2,1],[2,2,2],[1,2,2]],
+      "optionMapping": ["rotation-180-vertical", "correct", "detail-shift-one-cube", "unchanged"],
+      "detailShift": { "from": [1,2,-2], "to": [2,2,-3] }
     }
   },
   {
@@ -206,28 +203,25 @@
     "family": "rotation",
     "targetLevel": "medium",
     "stem": "Quelle figure correspond à la symétrie de cet assemblage de 9 cubes par rapport à un plan horizontal ?",
-    "options": [
-      "Figure A : figure inchangée",
-      "Figure B : rotation de 180° autour de l'axe vertical",
-      "Figure C : symétrie horizontale (z → −z)",
-      "Figure D : symétrie horizontale avec un cube déplacé d'une case"
-    ],
+    "options": ["Figure A", "Figure B", "Figure C", "Figure D"],
     "answerIndex": 2,
-    "rule": "Réflexion horizontale z → −z sur chaîne asymétrique de 9 cubes vue à 60° autour de l'axe vertical (occlusions partielles résolues par algorithme du peintre).",
+    "rule": "Réflexion horizontale z → −z sur une chaîne chirale de 9 cubes à exactement 3 coudes (segments de longueurs 3, 2, 2, 1), vue à 60° autour de l'axe vertical.",
     "distractorLogic": [
-      "Figure inchangée : test de vigilance sur l'inversion verticale.",
-      "Rotation de 180° autour de l'axe vertical : apparence inversée mais conservation de la hauteur z.",
-      "Piège de détail : bonne réponse avec déplacement d'un cube d'extrémité d'une case."
+      "Figure A : figure inchangée (test de vigilance sur l'inversion verticale).",
+      "Figure B : rotation de 180° autour de l'axe vertical (conserve z).",
+      "Figure D : piège de détail — bonne réponse dont le cube terminal (2,2,−2) est déplacé en (3,2,−3) (adjacent à (3,2,−2), sans collision, 9 cubes distincts)."
     ],
-    "expectedTimeSec": 55,
+    "expectedTimeSec": 45,
     "renderMode": "median",
     "assets": {
       "taskType": "symmetry-horizontal",
       "angle": 60,
       "axis": "vertical",
       "hue": 215,
-      "voxels": [[0,0,0],[1,0,0],[2,0,0],[2,1,0],[2,2,0],[2,2,1],[1,2,1],[1,2,2],[0,2,2]],
-      "distractors": ["unchanged", "rotation-180-vertical", "detail-shift-one-cube"]
+      "bends": 3,
+      "voxels": [[0,0,0],[1,0,0],[2,0,0],[3,0,0],[3,1,0],[3,2,0],[3,2,1],[3,2,2],[2,2,2]],
+      "optionMapping": ["unchanged", "rotation-180-vertical", "correct", "detail-shift-one-cube"],
+      "detailShift": { "from": [2,2,-2], "to": [3,2,-3] }
     }
   },
   {
@@ -235,28 +229,25 @@
     "family": "rotation",
     "targetLevel": "hard",
     "stem": "Quelle figure correspond à la symétrie de cet assemblage de 10 cubes par rapport à un plan horizontal ?",
-    "options": [
-      "Figure A : symétrie horizontale avec un cube déplacé d'une case",
-      "Figure B : figure inchangée",
-      "Figure C : rotation de 180° autour de l'axe vertical",
-      "Figure D : symétrie horizontale (z → −z)"
-    ],
+    "options": ["Figure A", "Figure B", "Figure C", "Figure D"],
     "answerIndex": 3,
-    "rule": "Réflexion horizontale z → −z sur chaîne asymétrique de 10 cubes à 3 coudes inclinée de 140° autour de l'axe horizontal (raccourci 0,92 et fortes occlusions).",
+    "rule": "Réflexion horizontale z → −z sur une chaîne chirale de 10 cubes à exactement 3 coudes (segments de longueurs 3, 2, 2, 2), inclinée à 120° autour de l'axe horizontal.",
     "distractorLogic": [
-      "Piège de détail sur le coude terminal déplacé d'une case.",
-      "Figure inchangée (leurre par orientation oblique déjà complexe).",
-      "Rotation de 180° autour de l'axe vertical (n'inverse pas z)."
+      "Figure A : piège de détail — bonne réponse dont le cube terminal (1,2,−2) est déplacé en (2,3,−2) (adjacent à (2,2,−2), sans collision, 10 cubes distincts).",
+      "Figure B : figure inchangée (leurre par orientation oblique).",
+      "Figure C : rotation de 180° autour de l'axe vertical (n'inverse pas z)."
     ],
-    "expectedTimeSec": 75,
+    "expectedTimeSec": 60,
     "renderMode": "median",
     "assets": {
       "taskType": "symmetry-horizontal",
-      "angle": 140,
+      "angle": 120,
       "axis": "horizontal",
       "hue": 215,
-      "voxels": [[0,0,0],[1,0,0],[2,0,0],[2,1,0],[2,1,1],[2,1,2],[1,1,2],[0,1,2],[0,2,2],[0,2,3]],
-      "distractors": ["detail-shift-one-cube", "unchanged", "rotation-180-vertical"]
+      "bends": 3,
+      "voxels": [[0,0,0],[1,0,0],[2,0,0],[3,0,0],[3,1,0],[3,2,0],[3,2,1],[3,2,2],[2,2,2],[1,2,2]],
+      "optionMapping": ["detail-shift-one-cube", "unchanged", "rotation-180-vertical", "correct"],
+      "detailShift": { "from": [1,2,-2], "to": [2,3,-2] }
     }
   }
 ]

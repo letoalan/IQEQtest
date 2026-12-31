@@ -1,0 +1,4883 @@
+{
+  "schemaVersion": "2.0.0",
+  "type": "qe-comprehension",
+  "count": 92,
+  "items": [
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-001",
+      "domain": "comprehension",
+      "context": "travail",
+      "type": "dilemme",
+      "stem": "Pendant une revue de projet, votre collègue Samy voit sa proposition écartée sans discussion. Il sourit poliment mais range brusquement son carnet et n'intervient plus jusqu'à la fin. À la sortie, il vous assure d'une voix tendue que tout lui convient.",
+      "instruction": "devrait",
+      "pairedWith": "qe-c-001b",
+      "options": [
+        {
+          "id": "a",
+          "text": "Repérer une frustration contenue malgré son sourire et ouvrir un échange calme ensuite.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Noter son malaise passager mais respecter son silence pour éviter de le mettre en gêne.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Prendre sa phrase rassurante au premier degré afin de poursuivre votre journée librement.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Soupçonner une rancune durable envers l'équipe et préparer une justification détaillée.",
+          "strategy": "rumination",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-001b",
+      "domain": "comprehension",
+      "context": "travail",
+      "type": "dilemme",
+      "stem": "Lors d'un comité, votre collègue Nora voit son idée repoussée en deux phrases. Elle hoche la tête sans protester, ferme son ordinateur et évite les regards. En sortant, elle vous glisse sur un ton sec que la décision lui va très bien.",
+      "instruction": "feriez",
+      "pairedWith": "qe-c-001",
+      "options": [
+        {
+          "id": "a",
+          "text": "Identifier sa déception contenue et lui proposer un café tranquille plus tard.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Percevoir sa tension présente tout en la laissant souffler seule avant d'aborder le sujet.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Accepter sa réponse rassurante telle quelle pour ne pas alourdir votre planning chargé.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Craindre un conflit ouvert dans le groupe et relire vos propres notes avec appréhension.",
+          "strategy": "rumination",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-002",
+      "domain": "comprehension",
+      "context": "famille",
+      "type": "dilemme",
+      "stem": "Votre frère vient d'obtenir une mutation dans une ville lointaine qu'il espérait depuis deux ans. Lors du dîner, il parle surtout des cartons pénibles et des amis qu'il va quitter. Sa compagne semble surprise par son ton morose.",
+      "instruction": "devrait",
+      "pairedWith": "qe-c-002b",
+      "options": [
+        {
+          "id": "a",
+          "text": "Reconnaître une ambivalence normale mêlant enthousiasme du départ et tristesse de quitter.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Supposer une simple fatigue logistique liée au déménagement afin de dédramatiser le repas.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Conclure qu'il regrette déjà son choix et lui suggérer de refuser le poste au plus vite.",
+          "strategy": "catastrophizing",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Observer son inquiétude face au changement tout en recentrant la soirée sur des sujets gais.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-002b",
+      "domain": "comprehension",
+      "context": "famille",
+      "type": "dilemme",
+      "stem": "Votre cousine démarre enfin la formation sélective qu'elle visait depuis longtemps à l'étranger. Au téléphone, elle évoque surtout le coût du logement et la distance avec ses parents. Son ton paraît beaucoup plus hésitant que prévu.",
+      "instruction": "feriez",
+      "pairedWith": "qe-c-002",
+      "options": [
+        {
+          "id": "a",
+          "text": "Comprendre qu'une grande étape mêle souvent fierté réelle et appréhension de l'inconnu.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Mettre son humeur sur le compte des démarches administratives pour alléger la conversation.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Estimer qu'elle n'est pas prête pour ce départ et lui conseiller de repousser son projet.",
+          "strategy": "catastrophizing",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Entendre son stress du moment puis lui parler de sujets légers pour la distraire un peu.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-003",
+      "domain": "comprehension",
+      "context": "etudes",
+      "type": "dilemme",
+      "stem": "Après un exposé réussi, votre binôme Léo reçoit des éloges du jury devant toute la classe. Il minimise aussitôt sa part en attribuant la note à la chance, puis s'éclipse rapidement dans le couloir. Vous savez qu'il a révisé tard chaque soir.",
+      "instruction": "devrait",
+      "pairedWith": "qe-c-003b",
+      "options": [
+        {
+          "id": "a",
+          "text": "Discerner un embarras face aux compliments publics mêlé à une peur de ne pas être légitime.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Voir une modestie habituelle chez lui et éviter d'insister pour ne pas accentuer sa gêne.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Penser qu'il trouve l'exposé médiocre malgré la note et craindre une critique de votre part.",
+          "strategy": "rumination",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Interpréter sa fuite comme un besoin d'air rapide après la tension accumulée cette semaine.",
+          "strategy": "social-support",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-003b",
+      "domain": "comprehension",
+      "context": "etudes",
+      "type": "dilemme",
+      "stem": "Lors d'une soutenance, votre camarade Inès reçoit des félicitations appuyées devant l'amphi. Elle baisse les yeux, assure que le sujet était facile et quitte la salle dès la fin. Vous connaissez pourtant son travail acharné ce mois-ci.",
+      "instruction": "feriez",
+      "pairedWith": "qe-c-003",
+      "options": [
+        {
+          "id": "a",
+          "text": "Identifier une gêne sincère devant l'exposition publique associée à un doute sur sa valeur.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Considérer qu'elle préfère rester discrète et attendre le lendemain pour la féliciter seul.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Croire qu'elle juge la présentation ratée et remettre en cause votre propre contribution.",
+          "strategy": "rumination",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Relier son départ rapide au relâchement physique brutal qui suit souvent une épreuve orale.",
+          "strategy": "social-support",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-004",
+      "domain": "comprehension",
+      "context": "social",
+      "type": "dilemme",
+      "stem": "Votre amie Chloé apprend que vous avez obtenu l'appartement que vous convoitiez toutes les deux. Elle vous félicite vite par message, mais annule le café prévu le lendemain en invoquant une migraine. Vous vous demandez comment lire son recul.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Reconnaître un mélange humain d'affection pour vous et de déception personnelle à digérer.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Respecter son besoin temporaire de distance sans demander d'explication immédiate au sujet.",
+          "strategy": "suppression",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Supposer qu'elle vous en veut durablement et préparer une prise de distance équivalente.",
+          "strategy": "catastrophizing",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Mettre l'annulation sur le compte d'une vraie fatigue pour éviter d'analyser ses émotions.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-005",
+      "domain": "comprehension",
+      "context": "travail",
+      "type": "standard",
+      "stem": "Depuis l'annonce d'une réorganisation, votre collègue Marc multiplie les blagues sarcastiques sur la direction. D'ordinaire posé, il arrive plus tôt le matin et vérifie chaque procédure deux fois. Ses proches collègues s'agacent de son humour piquant.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Lire son ironie et son excès de prudence comme des signaux d'inquiétude face au changement.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Noter une tension inhabituelle chez lui tout en lui demandant de modérer ses blagues en salle.",
+          "strategy": "problem-solving",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Juger qu'il cherche à nuire au moral de l'équipe par simple esprit de contradiction constant.",
+          "strategy": "catastrophizing",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Laisser passer ses remarques sans réagir afin de ne pas alimenter un climat déjà pesant.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-006",
+      "domain": "comprehension",
+      "context": "famille",
+      "type": "dilemme",
+      "stem": "Lors d'un repas de famille, votre père coupe la parole à votre sœur dès qu'elle évoque son projet de reconversion. Il hausse le ton en listant les risques financiers, alors qu'il semble d'habitude fier de son autonomie. L'ambiance se fige à table.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Repérer une peur protectrice mal exprimée derrière sa brusquerie envers le projet évoqué.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Reconnaître son inquiétude légitime tout en estimant que sa forme blesse inutilement sa fille.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Conclure qu'il refuse par principe l'indépendance de ses enfants et préparer une confrontation.",
+          "strategy": "catastrophizing",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Attribuer son emportement à une mauvaise semaine afin de changer vite de sujet au dessert.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-007",
+      "domain": "comprehension",
+      "context": "social",
+      "type": "standard",
+      "stem": "Pendant un jeu de société entre amis, Yanis commet une erreur qui fait perdre son équipe. Il rit très fort en se traitant de nul, puis propose aussitôt d'arrêter de jouer pour lancer un film. Les autres hésitent à relancer une manche.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Percevoir une gêne camouflée par l'autodérision et un souhait d'éviter un nouvel échec.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Suivre sa proposition de film pour détendre la soirée sans commenter son erreur de jeu.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Penser qu'il se moque de la partie et qu'il gâche volontairement le plaisir du groupe.",
+          "strategy": "catastrophizing",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Rire avec lui de sa maladresse en supposant qu'il n'accorde aucune importance au résultat.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-008",
+      "domain": "comprehension",
+      "context": "etudes",
+      "type": "dilemme",
+      "stem": "À la veille d'un partiel difficile, votre amie Maya vous écrit qu'elle n'a rien retenu et veut rendre copie blanche. Pourtant, vous l'avez vue maîtriser les exercices toute la semaine. Ses messages s'enchaînent de plus en plus vite.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Identifier une montée d'anxiété qui déforme sa perception réelle de sa préparation solide.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Noter son besoin de réassurance rapide et lui rappeler deux chapitres réussis cette semaine.",
+          "strategy": "social-support",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Craindre qu'elle ait découvert un sujet oublié et vérifier vos propres fiches avec panique.",
+          "strategy": "rumination",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Répondre brièvement qu'elle réussira bien afin de couper court à l'échange avant de dormir.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-009",
+      "domain": "comprehension",
+      "context": "travail",
+      "type": "standard",
+      "stem": "Votre nouvelle collègue Claire pose très peu de questions durant sa première semaine et garde un visage neutre. Quand vous lui proposez de l'aide, elle répond rapidement qu'elle préfère chercher seule. Le soir, elle reste tard au bureau.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Envisager une crainte de déranger ou de paraître incompétente plutôt qu'une froideur réelle.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Respecter son rythme autonome tout en lui laissant une porte ouverte en fin de journée.",
+          "strategy": "social-support",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Déduire qu'elle n'apprécie pas l'équipe et limiter vos échanges aux messages professionnels.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Supposer qu'elle maîtrise déjà le poste et lui confier vite des dossiers plus complexes.",
+          "strategy": "problem-solving",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-010",
+      "domain": "comprehension",
+      "context": "social",
+      "type": "dilemme",
+      "stem": "Après une longue période sans nouvelles, votre ami Julien reprend contact pour vous inviter à un concert. Au téléphone, il parle beaucoup de son travail et esquive vos questions sur sa séparation récente. Sa voix reste enjouée mais rapide.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Comprendre qu'il souhaite renouer dans un cadre léger sans rouvrir tout de suite sa peine.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Accepter son besoin de distraction présente tout en restant disponible s'il veut se confier.",
+          "strategy": "social-support",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Conclure qu'il ne vous fait plus confiance et refuser l'invitation par mesure de prudence.",
+          "strategy": "catastrophizing",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Supposer qu'il a tourné la page sans difficulté et éviter d'évoquer le passé durant la soirée.",
+          "strategy": "suppression",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-011",
+      "domain": "comprehension",
+      "context": "famille",
+      "type": "standard",
+      "stem": "Votre mère vous rappelle trois fois dans la même semaine de faire réviser votre voiture avant un long trajet. Vous avez trente ans et gérez déjà vos trajets seul. Son insistance vous semble disproportionnée au premier abord.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Reconnaître une façon maladroite d'exprimer son attachement et son souci de votre sécurité.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Noter sa préoccupation habituelle tout en lui demandant de limiter ses rappels à une fois.",
+          "strategy": "problem-solving",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Interpréter ses appels comme un doute profond sur votre capacité à gérer votre vie adulte.",
+          "strategy": "rumination",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Laisser sonner sans répondre jusqu'au départ pour préserver votre calme avant la route.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-012",
+      "domain": "comprehension",
+      "context": "travail",
+      "type": "dilemme",
+      "stem": "Un client habituellement courtois vous écrit un e-mail sec comportant plusieurs points d'exclamation après un retard de 24 heures. Son propre événement d'entreprise a lieu dans deux jours. Votre collègue vous conseille de répondre sur le même ton.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Relier sa vivacité à la pression de son échéance imminente plutôt qu'à une attaque ciblée.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Comprendre son urgence réelle tout en préparant une réponse factuelle qui pose un cadre.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Estimer qu'il profite de ce retard pour rompre le contrat et alerter aussitôt votre direction.",
+          "strategy": "catastrophizing",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Mettre le message de côté quelques heures en espérant que son agacement retombe de lui-même.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-013",
+      "domain": "comprehension",
+      "context": "etudes",
+      "type": "standard",
+      "stem": "Dans un groupe de travail, Karim valide toutes les idées sans jamais formuler d'objection, mais rend sa partie en retard et incomplète. Lorsqu'on l'interroge, il s'excuse longuement les yeux baissés. Les autres membres perdent patience.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Identifier une peur du conflit ou un blocage qu'il n'ose pas signaler tôt au groupe.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Constater son embarras actuel et redécouper sa tâche avec des points de suivi plus courts.",
+          "strategy": "problem-solving",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Considérer qu'il profite de l'effort collectif par pure négligence et l'écarter du projet.",
+          "strategy": "catastrophizing",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Accepter ses excuses rapidement puis reprendre sa partie vous-même pour éviter un malaise.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-014",
+      "domain": "comprehension",
+      "context": "social",
+      "type": "dilemme",
+      "stem": "Pendant un anniversaire, votre amie Sarah reste en retrait et consulte souvent son téléphone alors qu'elle adore habituellement ces soirées. Elle vous répond d'un ton bref que tout va bien. Vous savez que son père attend des résultats médicaux.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Reconnaître une préoccupation vive qu'elle tente de contenir pour ne pas peser sur la fête.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Respecter sa pudeur devant les invités tout en lui glissant un signe discret de présence.",
+          "strategy": "social-support",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Penser qu'elle s'ennuie avec vos amis et vous sentir coupable de l'avoir invitée ce soir.",
+          "strategy": "rumination",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "L'entraîner vers la piste de danse pour lui changer les idées malgré sa réserve apparente.",
+          "strategy": "suppression",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-015",
+      "domain": "comprehension",
+      "context": "travail",
+      "type": "standard",
+      "stem": "Après avoir obtenu une prime exceptionnelle, votre collègue Nadia hésite à l'annoncer à l'équipe et change de sujet quand on parle de salaire. Elle semble moins détendue qu'avant la nouvelle. Vous remarquez qu'elle aide davantage les autres.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Percevoir une crainte de créer des jalousies ou de la culpabilité envers ses pairs.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Noter sa discrétion habituelle sur l'argent et éviter d'aborder le thème lors des pauses.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Supposer qu'elle cache un traitement de faveur injuste négocié à l'insu du reste du bureau.",
+          "strategy": "catastrophizing",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Observer son malaise léger puis la féliciter en privé si elle choisit d'en parler un jour.",
+          "strategy": "social-support",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-016",
+      "domain": "comprehension",
+      "context": "famille",
+      "type": "dilemme",
+      "stem": "Votre neveu de douze ans claque la porte de sa chambre après avoir perdu un match important. Quand vous frappez doucement, il répond sèchement qu'il s'en fiche du sport et veut arrêter le club. Ses affaires restent pourtant soigneusement rangées.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Entendre une déception vive protégée par un détachement apparent plutôt qu'un vrai rejet.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Accorder un temps de calme à sa colère avant de reparler du match lorsqu'il sera apaisé.",
+          "strategy": "suppression",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Prendre son annonce au mot et proposer de résilier son inscription dès le début de semaine.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Lui rappeler vite que d'autres joueurs perdent aussi afin de relativiser sa peine actuelle.",
+          "strategy": "problem-solving",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-017",
+      "domain": "comprehension",
+      "context": "etudes",
+      "type": "standard",
+      "stem": "Un étudiant qui obtient d'excellentes notes en contrôle continu se montre très critique envers chaque détail du corrigé du professeur. Il reprend trois fois la parole en fin de cours pour discuter un demi-point. La classe commence à soupirer.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Déceler une forte pression de performance où chaque écart mineur active son inquiétude.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Voir son exigence académique tout en souhaitant que l'échange se poursuive hors du cours.",
+          "strategy": "problem-solving",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Penser qu'il cherche surtout à impressionner l'enseignant en monopolisant le temps commun.",
+          "strategy": "catastrophizing",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Ignorer ses remarques et ranger vos affaires pour quitter la salle dès la sonnerie venue.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-018",
+      "domain": "comprehension",
+      "context": "social",
+      "type": "dilemme",
+      "stem": "Votre voisin âgé refuse systématiquement l'aide que vous lui proposez pour monter ses courses, alors qu'il s'arrête deux fois dans l'escalier pour reprendre son souffle. Il répond avec un sourire fier qu'il a encore de bonnes jambes.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Comprendre que préserver son autonomie compte autant pour sa dignité que l'effort physique.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Respecter son refus clair tout en restant attentif s'il exprime un jour un besoin précis.",
+          "strategy": "social-support",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Insister pour prendre ses sacs malgré son refus afin d'éviter qu'il ne se fatigue trop.",
+          "strategy": "problem-solving",
+          "key": 1
+        },
+        {
+          "id": "d",
+          "text": "Conclure qu'il se méfie de vous personnellement et cesser de le saluer dans le hall commun.",
+          "strategy": "catastrophizing",
+          "key": 0
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-019",
+      "domain": "comprehension",
+      "context": "travail",
+      "type": "standard",
+      "stem": "Après un conflit vif avec un fournisseur, votre responsable reste silencieuse toute l'après-midi et répond par des messages d'un seul mot. Le lendemain matin, elle présente des excuses brèves pour sa froideur de la veille.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Reconnaître qu'elle s'est isolée pour contenir sa colère avant de pouvoir échanger au calme.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Accepter ses excuses simplement tout en notant que son silence avait créé de l'incertitude.",
+          "strategy": "problem-solving",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Redouter qu'elle vous tienne encore rigueur du dossier et vérifier chaque e-mail deux fois.",
+          "strategy": "rumination",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Passer vite aux dossiers du jour sans revenir sur l'épisode afin d'éviter toute gêne mutuelle.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-020",
+      "domain": "comprehension",
+      "context": "famille",
+      "type": "dilemme",
+      "stem": "Lors d'un déménagement, votre compagne se met soudain à pleurer en cassant un vieux mug ébréché. Elle s'excuse aussitôt en disant que sa réaction est absurde. Les trois dernières semaines ont été marquées par peu de sommeil et beaucoup d'imprévus.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Comprendre que cet incident mineur sert de déclencheur à une fatigue émotionnelle cumulée.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Accueillir ses larmes avec douceur et proposer une vraie pause loin des cartons ce soir.",
+          "strategy": "social-support",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Lui montrer que le mug était déjà abîmé afin de lui prouver qu'il n'y a aucune perte réelle.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "d",
+          "text": "Vous inquiéter d'un malaise caché envers le logement et lui demander si elle regrette l'achat.",
+          "strategy": "catastrophizing",
+          "key": 0
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-001-v2",
+      "domain": "comprehension",
+      "context": "etudes",
+      "type": "dilemme",
+      "stem": "En fin de semaine, dans un climat déjà chargé : pendant une revue de projet, votre collègue Samy voit sa proposition écartée sans discussion. Il sourit poliment mais range brusquement son carnet et n'intervient plus jusqu'à la fin. À la sortie, il vous assure d'une voix tendue que tout lui convient.",
+      "instruction": "devrait",
+      "pairedWith": "qe-c-001b-v2",
+      "options": [
+        {
+          "id": "a",
+          "text": "Repérer une frustration contenue malgré son sourire et ouvrir un échange calme ensuite.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Noter son malaise passager mais respecter son silence pour éviter de le mettre en gêne.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Prendre sa phrase rassurante au premier degré afin de poursuivre votre journée librement.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Soupçonner une rancune durable envers l'équipe et préparer une justification détaillée.",
+          "strategy": "rumination",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-001b-v2",
+      "domain": "comprehension",
+      "context": "etudes",
+      "type": "dilemme",
+      "stem": "En fin de semaine, dans un climat déjà chargé : lors d'un comité, votre collègue Nora voit son idée repoussée en deux phrases. Elle hoche la tête sans protester, ferme son ordinateur et évite les regards. En sortant, elle vous glisse sur un ton sec que la décision lui va très bien.",
+      "instruction": "feriez",
+      "pairedWith": "qe-c-001-v2",
+      "options": [
+        {
+          "id": "a",
+          "text": "Identifier sa déception contenue et lui proposer un café tranquille plus tard.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Percevoir sa tension présente tout en la laissant souffler seule avant d'aborder le sujet.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Accepter sa réponse rassurante telle quelle pour ne pas alourdir votre planning chargé.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Craindre un conflit ouvert dans le groupe et relire vos propres notes avec appréhension.",
+          "strategy": "rumination",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-002-v2",
+      "domain": "comprehension",
+      "context": "social",
+      "type": "dilemme",
+      "stem": "En fin de semaine, dans un climat déjà chargé : votre frère vient d'obtenir une mutation dans une ville lointaine qu'il espérait depuis deux ans. Lors du dîner, il parle surtout des cartons pénibles et des amis qu'il va quitter. Sa compagne semble surprise par son ton morose.",
+      "instruction": "devrait",
+      "pairedWith": "qe-c-002b-v2",
+      "options": [
+        {
+          "id": "a",
+          "text": "Reconnaître une ambivalence normale mêlant enthousiasme du départ et tristesse de quitter.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Supposer une simple fatigue logistique liée au déménagement afin de dédramatiser le repas.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Conclure qu'il regrette déjà son choix et lui suggérer de refuser le poste au plus vite.",
+          "strategy": "catastrophizing",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Observer son inquiétude face au changement tout en recentrant la soirée sur des sujets gais.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-002b-v2",
+      "domain": "comprehension",
+      "context": "social",
+      "type": "dilemme",
+      "stem": "En fin de semaine, dans un climat déjà chargé : votre cousine démarre enfin la formation sélective qu'elle visait depuis longtemps à l'étranger. Au téléphone, elle évoque surtout le coût du logement et la distance avec ses parents. Son ton paraît beaucoup plus hésitant que prévu.",
+      "instruction": "feriez",
+      "pairedWith": "qe-c-002-v2",
+      "options": [
+        {
+          "id": "a",
+          "text": "Comprendre qu'une grande étape mêle souvent fierté réelle et appréhension de l'inconnu.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Mettre son humeur sur le compte des démarches administratives pour alléger la conversation.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Estimer qu'elle n'est pas prête pour ce départ et lui conseiller de repousser son projet.",
+          "strategy": "catastrophizing",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Entendre son stress du moment puis lui parler de sujets légers pour la distraire un peu.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-003-v2",
+      "domain": "comprehension",
+      "context": "famille",
+      "type": "dilemme",
+      "stem": "En fin de semaine, dans un climat déjà chargé : après un exposé réussi, votre binôme Léo reçoit des éloges du jury devant toute la classe. Il minimise aussitôt sa part en attribuant la note à la chance, puis s'éclipse rapidement dans le couloir. Vous savez qu'il a révisé tard chaque soir.",
+      "instruction": "devrait",
+      "pairedWith": "qe-c-003b-v2",
+      "options": [
+        {
+          "id": "a",
+          "text": "Discerner un embarras face aux compliments publics mêlé à une peur de ne pas être légitime.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Voir une modestie habituelle chez lui et éviter d'insister pour ne pas accentuer sa gêne.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Penser qu'il trouve l'exposé médiocre malgré la note et craindre une critique de votre part.",
+          "strategy": "rumination",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Interpréter sa fuite comme un besoin d'air rapide après la tension accumulée cette semaine.",
+          "strategy": "social-support",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-003b-v2",
+      "domain": "comprehension",
+      "context": "famille",
+      "type": "dilemme",
+      "stem": "En fin de semaine, dans un climat déjà chargé : lors d'une soutenance, votre camarade Inès reçoit des félicitations appuyées devant l'amphi. Elle baisse les yeux, assure que le sujet était facile et quitte la salle dès la fin. Vous connaissez pourtant son travail acharné ce mois-ci.",
+      "instruction": "feriez",
+      "pairedWith": "qe-c-003-v2",
+      "options": [
+        {
+          "id": "a",
+          "text": "Identifier une gêne sincère devant l'exposition publique associée à un doute sur sa valeur.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Considérer qu'elle préfère rester discrète et attendre le lendemain pour la féliciter seul.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Croire qu'elle juge la présentation ratée et remettre en cause votre propre contribution.",
+          "strategy": "rumination",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Relier son départ rapide au relâchement physique brutal qui suit souvent une épreuve orale.",
+          "strategy": "social-support",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-004-v2",
+      "domain": "comprehension",
+      "context": "travail",
+      "type": "dilemme",
+      "stem": "En fin de semaine, dans un climat déjà chargé : votre amie Chloé apprend que vous avez obtenu l'appartement que vous convoitiez toutes les deux. Elle vous félicite vite par message, mais annule le café prévu le lendemain en invoquant une migraine. Vous vous demandez comment lire son recul.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Reconnaître un mélange humain d'affection pour vous et de déception personnelle à digérer.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Respecter son besoin temporaire de distance sans demander d'explication immédiate au sujet.",
+          "strategy": "suppression",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Supposer qu'elle vous en veut durablement et préparer une prise de distance équivalente.",
+          "strategy": "catastrophizing",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Mettre l'annulation sur le compte d'une vraie fatigue pour éviter d'analyser ses émotions.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-005-v2",
+      "domain": "comprehension",
+      "context": "etudes",
+      "type": "standard",
+      "stem": "En fin de semaine, dans un climat déjà chargé : depuis l'annonce d'une réorganisation, votre collègue Marc multiplie les blagues sarcastiques sur la direction. D'ordinaire posé, il arrive plus tôt le matin et vérifie chaque procédure deux fois. Ses proches collègues s'agacent de son humour piquant.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Lire son ironie et son excès de prudence comme des signaux d'inquiétude face au changement.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Noter une tension inhabituelle chez lui tout en lui demandant de modérer ses blagues en salle.",
+          "strategy": "problem-solving",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Juger qu'il cherche à nuire au moral de l'équipe par simple esprit de contradiction constant.",
+          "strategy": "catastrophizing",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Laisser passer ses remarques sans réagir afin de ne pas alimenter un climat déjà pesant.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-006-v2",
+      "domain": "comprehension",
+      "context": "social",
+      "type": "dilemme",
+      "stem": "En fin de semaine, dans un climat déjà chargé : lors d'un repas de famille, votre père coupe la parole à votre sœur dès qu'elle évoque son projet de reconversion. Il hausse le ton en listant les risques financiers, alors qu'il semble d'habitude fier de son autonomie. L'ambiance se fige à table.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Repérer une peur protectrice mal exprimée derrière sa brusquerie envers le projet évoqué.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Reconnaître son inquiétude légitime tout en estimant que sa forme blesse inutilement sa fille.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Conclure qu'il refuse par principe l'indépendance de ses enfants et préparer une confrontation.",
+          "strategy": "catastrophizing",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Attribuer son emportement à une mauvaise semaine afin de changer vite de sujet au dessert.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-007-v2",
+      "domain": "comprehension",
+      "context": "travail",
+      "type": "standard",
+      "stem": "En fin de semaine, dans un climat déjà chargé : pendant un jeu de société entre amis, Yanis commet une erreur qui fait perdre son équipe. Il rit très fort en se traitant de nul, puis propose aussitôt d'arrêter de jouer pour lancer un film. Les autres hésitent à relancer une manche.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Percevoir une gêne camouflée par l'autodérision et un souhait d'éviter un nouvel échec.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Suivre sa proposition de film pour détendre la soirée sans commenter son erreur de jeu.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Penser qu'il se moque de la partie et qu'il gâche volontairement le plaisir du groupe.",
+          "strategy": "catastrophizing",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Rire avec lui de sa maladresse en supposant qu'il n'accorde aucune importance au résultat.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-008-v2",
+      "domain": "comprehension",
+      "context": "famille",
+      "type": "dilemme",
+      "stem": "En fin de semaine, dans un climat déjà chargé : à la veille d'un partiel difficile, votre amie Maya vous écrit qu'elle n'a rien retenu et veut rendre copie blanche. Pourtant, vous l'avez vue maîtriser les exercices toute la semaine. Ses messages s'enchaînent de plus en plus vite.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Identifier une montée d'anxiété qui déforme sa perception réelle de sa préparation solide.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Noter son besoin de réassurance rapide et lui rappeler deux chapitres réussis cette semaine.",
+          "strategy": "social-support",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Craindre qu'elle ait découvert un sujet oublié et vérifier vos propres fiches avec panique.",
+          "strategy": "rumination",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Répondre brièvement qu'elle réussira bien afin de couper court à l'échange avant de dormir.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-009-v2",
+      "domain": "comprehension",
+      "context": "etudes",
+      "type": "standard",
+      "stem": "En fin de semaine, dans un climat déjà chargé : votre nouvelle collègue Claire pose très peu de questions durant sa première semaine et garde un visage neutre. Quand vous lui proposez de l'aide, elle répond rapidement qu'elle préfère chercher seule. Le soir, elle reste tard au bureau.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Envisager une crainte de déranger ou de paraître incompétente plutôt qu'une froideur réelle.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Respecter son rythme autonome tout en lui laissant une porte ouverte en fin de journée.",
+          "strategy": "social-support",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Déduire qu'elle n'apprécie pas l'équipe et limiter vos échanges aux messages professionnels.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Supposer qu'elle maîtrise déjà le poste et lui confier vite des dossiers plus complexes.",
+          "strategy": "problem-solving",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-010-v2",
+      "domain": "comprehension",
+      "context": "travail",
+      "type": "dilemme",
+      "stem": "En fin de semaine, dans un climat déjà chargé : après une longue période sans nouvelles, votre ami Julien reprend contact pour vous inviter à un concert. Au téléphone, il parle beaucoup de son travail et esquive vos questions sur sa séparation récente. Sa voix reste enjouée mais rapide.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Comprendre qu'il souhaite renouer dans un cadre léger sans rouvrir tout de suite sa peine.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Accepter son besoin de distraction présente tout en restant disponible s'il veut se confier.",
+          "strategy": "social-support",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Conclure qu'il ne vous fait plus confiance et refuser l'invitation par mesure de prudence.",
+          "strategy": "catastrophizing",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Supposer qu'il a tourné la page sans difficulté et éviter d'évoquer le passé durant la soirée.",
+          "strategy": "suppression",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-011-v2",
+      "domain": "comprehension",
+      "context": "social",
+      "type": "standard",
+      "stem": "En fin de semaine, dans un climat déjà chargé : votre mère vous rappelle trois fois dans la même semaine de faire réviser votre voiture avant un long trajet. Vous avez trente ans et gérez déjà vos trajets seul. Son insistance vous semble disproportionnée au premier abord.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Reconnaître une façon maladroite d'exprimer son attachement et son souci de votre sécurité.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Noter sa préoccupation habituelle tout en lui demandant de limiter ses rappels à une fois.",
+          "strategy": "problem-solving",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Interpréter ses appels comme un doute profond sur votre capacité à gérer votre vie adulte.",
+          "strategy": "rumination",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Laisser sonner sans répondre jusqu'au départ pour préserver votre calme avant la route.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-012-v2",
+      "domain": "comprehension",
+      "context": "etudes",
+      "type": "dilemme",
+      "stem": "En fin de semaine, dans un climat déjà chargé : un client habituellement courtois vous écrit un e-mail sec comportant plusieurs points d'exclamation après un retard de 24 heures. Son propre événement d'entreprise a lieu dans deux jours. Votre collègue vous conseille de répondre sur le même ton.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Relier sa vivacité à la pression de son échéance imminente plutôt qu'à une attaque ciblée.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Comprendre son urgence réelle tout en préparant une réponse factuelle qui pose un cadre.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Estimer qu'il profite de ce retard pour rompre le contrat et alerter aussitôt votre direction.",
+          "strategy": "catastrophizing",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Mettre le message de côté quelques heures en espérant que son agacement retombe de lui-même.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-013-v2",
+      "domain": "comprehension",
+      "context": "famille",
+      "type": "standard",
+      "stem": "En fin de semaine, dans un climat déjà chargé : dans un groupe de travail, Karim valide toutes les idées sans jamais formuler d'objection, mais rend sa partie en retard et incomplète. Lorsqu'on l'interroge, il s'excuse longuement les yeux baissés. Les autres membres perdent patience.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Identifier une peur du conflit ou un blocage qu'il n'ose pas signaler tôt au groupe.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Constater son embarras actuel et redécouper sa tâche avec des points de suivi plus courts.",
+          "strategy": "problem-solving",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Considérer qu'il profite de l'effort collectif par pure négligence et l'écarter du projet.",
+          "strategy": "catastrophizing",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Accepter ses excuses rapidement puis reprendre sa partie vous-même pour éviter un malaise.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-014-v2",
+      "domain": "comprehension",
+      "context": "travail",
+      "type": "dilemme",
+      "stem": "En fin de semaine, dans un climat déjà chargé : pendant un anniversaire, votre amie Sarah reste en retrait et consulte souvent son téléphone alors qu'elle adore habituellement ces soirées. Elle vous répond d'un ton bref que tout va bien. Vous savez que son père attend des résultats médicaux.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Reconnaître une préoccupation vive qu'elle tente de contenir pour ne pas peser sur la fête.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Respecter sa pudeur devant les invités tout en lui glissant un signe discret de présence.",
+          "strategy": "social-support",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Penser qu'elle s'ennuie avec vos amis et vous sentir coupable de l'avoir invitée ce soir.",
+          "strategy": "rumination",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "L'entraîner vers la piste de danse pour lui changer les idées malgré sa réserve apparente.",
+          "strategy": "suppression",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-015-v2",
+      "domain": "comprehension",
+      "context": "etudes",
+      "type": "standard",
+      "stem": "En fin de semaine, dans un climat déjà chargé : après avoir obtenu une prime exceptionnelle, votre collègue Nadia hésite à l'annoncer à l'équipe et change de sujet quand on parle de salaire. Elle semble moins détendue qu'avant la nouvelle. Vous remarquez qu'elle aide davantage les autres.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Percevoir une crainte de créer des jalousies ou de la culpabilité envers ses pairs.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Noter sa discrétion habituelle sur l'argent et éviter d'aborder le thème lors des pauses.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Supposer qu'elle cache un traitement de faveur injuste négocié à l'insu du reste du bureau.",
+          "strategy": "catastrophizing",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Observer son malaise léger puis la féliciter en privé si elle choisit d'en parler un jour.",
+          "strategy": "social-support",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-016-v2",
+      "domain": "comprehension",
+      "context": "social",
+      "type": "dilemme",
+      "stem": "En fin de semaine, dans un climat déjà chargé : votre neveu de douze ans claque la porte de sa chambre après avoir perdu un match important. Quand vous frappez doucement, il répond sèchement qu'il s'en fiche du sport et veut arrêter le club. Ses affaires restent pourtant soigneusement rangées.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Entendre une déception vive protégée par un détachement apparent plutôt qu'un vrai rejet.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Accorder un temps de calme à sa colère avant de reparler du match lorsqu'il sera apaisé.",
+          "strategy": "suppression",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Prendre son annonce au mot et proposer de résilier son inscription dès le début de semaine.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Lui rappeler vite que d'autres joueurs perdent aussi afin de relativiser sa peine actuelle.",
+          "strategy": "problem-solving",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-017-v2",
+      "domain": "comprehension",
+      "context": "famille",
+      "type": "standard",
+      "stem": "En fin de semaine, dans un climat déjà chargé : un étudiant qui obtient d'excellentes notes en contrôle continu se montre très critique envers chaque détail du corrigé du professeur. Il reprend trois fois la parole en fin de cours pour discuter un demi-point. La classe commence à soupirer.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Déceler une forte pression de performance où chaque écart mineur active son inquiétude.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Voir son exigence académique tout en souhaitant que l'échange se poursuive hors du cours.",
+          "strategy": "problem-solving",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Penser qu'il cherche surtout à impressionner l'enseignant en monopolisant le temps commun.",
+          "strategy": "catastrophizing",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Ignorer ses remarques et ranger vos affaires pour quitter la salle dès la sonnerie venue.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-018-v2",
+      "domain": "comprehension",
+      "context": "travail",
+      "type": "dilemme",
+      "stem": "En fin de semaine, dans un climat déjà chargé : votre voisin âgé refuse systématiquement l'aide que vous lui proposez pour monter ses courses, alors qu'il s'arrête deux fois dans l'escalier pour reprendre son souffle. Il répond avec un sourire fier qu'il a encore de bonnes jambes.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Comprendre que préserver son autonomie compte autant pour sa dignité que l'effort physique.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Respecter son refus clair tout en restant attentif s'il exprime un jour un besoin précis.",
+          "strategy": "social-support",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Insister pour prendre ses sacs malgré son refus afin d'éviter qu'il ne se fatigue trop.",
+          "strategy": "problem-solving",
+          "key": 1
+        },
+        {
+          "id": "d",
+          "text": "Conclure qu'il se méfie de vous personnellement et cesser de le saluer dans le hall commun.",
+          "strategy": "catastrophizing",
+          "key": 0
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-019-v2",
+      "domain": "comprehension",
+      "context": "etudes",
+      "type": "standard",
+      "stem": "En fin de semaine, dans un climat déjà chargé : après un conflit vif avec un fournisseur, votre responsable reste silencieuse toute l'après-midi et répond par des messages d'un seul mot. Le lendemain matin, elle présente des excuses brèves pour sa froideur de la veille.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Reconnaître qu'elle s'est isolée pour contenir sa colère avant de pouvoir échanger au calme.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Accepter ses excuses simplement tout en notant que son silence avait créé de l'incertitude.",
+          "strategy": "problem-solving",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Redouter qu'elle vous tienne encore rigueur du dossier et vérifier chaque e-mail deux fois.",
+          "strategy": "rumination",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Passer vite aux dossiers du jour sans revenir sur l'épisode afin d'éviter toute gêne mutuelle.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-020-v2",
+      "domain": "comprehension",
+      "context": "social",
+      "type": "dilemme",
+      "stem": "En fin de semaine, dans un climat déjà chargé : lors d'un déménagement, votre compagne se met soudain à pleurer en cassant un vieux mug ébréché. Elle s'excuse aussitôt en disant que sa réaction est absurde. Les trois dernières semaines ont été marquées par peu de sommeil et beaucoup d'imprévus.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Comprendre que cet incident mineur sert de déclencheur à une fatigue émotionnelle cumulée.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Accueillir ses larmes avec douceur et proposer une vraie pause loin des cartons ce soir.",
+          "strategy": "social-support",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Lui montrer que le mug était déjà abîmé afin de lui prouver qu'il n'y a aucune perte réelle.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "d",
+          "text": "Vous inquiéter d'un malaise caché envers le logement et lui demander si elle regrette l'achat.",
+          "strategy": "catastrophizing",
+          "key": 0
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-001-v3",
+      "domain": "comprehension",
+      "context": "famille",
+      "type": "dilemme",
+      "stem": "Alors que plusieurs personnes observent la scène : pendant une revue de projet, votre collègue Samy voit sa proposition écartée sans discussion. Il sourit poliment mais range brusquement son carnet et n'intervient plus jusqu'à la fin. À la sortie, il vous assure d'une voix tendue que tout lui convient.",
+      "instruction": "devrait",
+      "pairedWith": "qe-c-001b-v3",
+      "options": [
+        {
+          "id": "a",
+          "text": "Repérer une frustration contenue malgré son sourire et ouvrir un échange calme ensuite.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Noter son malaise passager mais respecter son silence pour éviter de le mettre en gêne.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Prendre sa phrase rassurante au premier degré afin de poursuivre votre journée librement.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Soupçonner une rancune durable envers l'équipe et préparer une justification détaillée.",
+          "strategy": "rumination",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-001b-v3",
+      "domain": "comprehension",
+      "context": "famille",
+      "type": "dilemme",
+      "stem": "Alors que plusieurs personnes observent la scène : lors d'un comité, votre collègue Nora voit son idée repoussée en deux phrases. Elle hoche la tête sans protester, ferme son ordinateur et évite les regards. En sortant, elle vous glisse sur un ton sec que la décision lui va très bien.",
+      "instruction": "feriez",
+      "pairedWith": "qe-c-001-v3",
+      "options": [
+        {
+          "id": "a",
+          "text": "Identifier sa déception contenue et lui proposer un café tranquille plus tard.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Percevoir sa tension présente tout en la laissant souffler seule avant d'aborder le sujet.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Accepter sa réponse rassurante telle quelle pour ne pas alourdir votre planning chargé.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Craindre un conflit ouvert dans le groupe et relire vos propres notes avec appréhension.",
+          "strategy": "rumination",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-002-v3",
+      "domain": "comprehension",
+      "context": "travail",
+      "type": "dilemme",
+      "stem": "Alors que plusieurs personnes observent la scène : votre frère vient d'obtenir une mutation dans une ville lointaine qu'il espérait depuis deux ans. Lors du dîner, il parle surtout des cartons pénibles et des amis qu'il va quitter. Sa compagne semble surprise par son ton morose.",
+      "instruction": "devrait",
+      "pairedWith": "qe-c-002b-v3",
+      "options": [
+        {
+          "id": "a",
+          "text": "Reconnaître une ambivalence normale mêlant enthousiasme du départ et tristesse de quitter.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Supposer une simple fatigue logistique liée au déménagement afin de dédramatiser le repas.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Conclure qu'il regrette déjà son choix et lui suggérer de refuser le poste au plus vite.",
+          "strategy": "catastrophizing",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Observer son inquiétude face au changement tout en recentrant la soirée sur des sujets gais.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-002b-v3",
+      "domain": "comprehension",
+      "context": "travail",
+      "type": "dilemme",
+      "stem": "Alors que plusieurs personnes observent la scène : votre cousine démarre enfin la formation sélective qu'elle visait depuis longtemps à l'étranger. Au téléphone, elle évoque surtout le coût du logement et la distance avec ses parents. Son ton paraît beaucoup plus hésitant que prévu.",
+      "instruction": "feriez",
+      "pairedWith": "qe-c-002-v3",
+      "options": [
+        {
+          "id": "a",
+          "text": "Comprendre qu'une grande étape mêle souvent fierté réelle et appréhension de l'inconnu.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Mettre son humeur sur le compte des démarches administratives pour alléger la conversation.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Estimer qu'elle n'est pas prête pour ce départ et lui conseiller de repousser son projet.",
+          "strategy": "catastrophizing",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Entendre son stress du moment puis lui parler de sujets légers pour la distraire un peu.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-003-v3",
+      "domain": "comprehension",
+      "context": "social",
+      "type": "dilemme",
+      "stem": "Alors que plusieurs personnes observent la scène : après un exposé réussi, votre binôme Léo reçoit des éloges du jury devant toute la classe. Il minimise aussitôt sa part en attribuant la note à la chance, puis s'éclipse rapidement dans le couloir. Vous savez qu'il a révisé tard chaque soir.",
+      "instruction": "devrait",
+      "pairedWith": "qe-c-003b-v3",
+      "options": [
+        {
+          "id": "a",
+          "text": "Discerner un embarras face aux compliments publics mêlé à une peur de ne pas être légitime.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Voir une modestie habituelle chez lui et éviter d'insister pour ne pas accentuer sa gêne.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Penser qu'il trouve l'exposé médiocre malgré la note et craindre une critique de votre part.",
+          "strategy": "rumination",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Interpréter sa fuite comme un besoin d'air rapide après la tension accumulée cette semaine.",
+          "strategy": "social-support",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-003b-v3",
+      "domain": "comprehension",
+      "context": "social",
+      "type": "dilemme",
+      "stem": "Alors que plusieurs personnes observent la scène : lors d'une soutenance, votre camarade Inès reçoit des félicitations appuyées devant l'amphi. Elle baisse les yeux, assure que le sujet était facile et quitte la salle dès la fin. Vous connaissez pourtant son travail acharné ce mois-ci.",
+      "instruction": "feriez",
+      "pairedWith": "qe-c-003-v3",
+      "options": [
+        {
+          "id": "a",
+          "text": "Identifier une gêne sincère devant l'exposition publique associée à un doute sur sa valeur.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Considérer qu'elle préfère rester discrète et attendre le lendemain pour la féliciter seul.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Croire qu'elle juge la présentation ratée et remettre en cause votre propre contribution.",
+          "strategy": "rumination",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Relier son départ rapide au relâchement physique brutal qui suit souvent une épreuve orale.",
+          "strategy": "social-support",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-004-v3",
+      "domain": "comprehension",
+      "context": "etudes",
+      "type": "dilemme",
+      "stem": "Alors que plusieurs personnes observent la scène : votre amie Chloé apprend que vous avez obtenu l'appartement que vous convoitiez toutes les deux. Elle vous félicite vite par message, mais annule le café prévu le lendemain en invoquant une migraine. Vous vous demandez comment lire son recul.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Reconnaître un mélange humain d'affection pour vous et de déception personnelle à digérer.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Respecter son besoin temporaire de distance sans demander d'explication immédiate au sujet.",
+          "strategy": "suppression",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Supposer qu'elle vous en veut durablement et préparer une prise de distance équivalente.",
+          "strategy": "catastrophizing",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Mettre l'annulation sur le compte d'une vraie fatigue pour éviter d'analyser ses émotions.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-005-v3",
+      "domain": "comprehension",
+      "context": "famille",
+      "type": "standard",
+      "stem": "Alors que plusieurs personnes observent la scène : depuis l'annonce d'une réorganisation, votre collègue Marc multiplie les blagues sarcastiques sur la direction. D'ordinaire posé, il arrive plus tôt le matin et vérifie chaque procédure deux fois. Ses proches collègues s'agacent de son humour piquant.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Lire son ironie et son excès de prudence comme des signaux d'inquiétude face au changement.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Noter une tension inhabituelle chez lui tout en lui demandant de modérer ses blagues en salle.",
+          "strategy": "problem-solving",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Juger qu'il cherche à nuire au moral de l'équipe par simple esprit de contradiction constant.",
+          "strategy": "catastrophizing",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Laisser passer ses remarques sans réagir afin de ne pas alimenter un climat déjà pesant.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-006-v3",
+      "domain": "comprehension",
+      "context": "travail",
+      "type": "dilemme",
+      "stem": "Alors que plusieurs personnes observent la scène : lors d'un repas de famille, votre père coupe la parole à votre sœur dès qu'elle évoque son projet de reconversion. Il hausse le ton en listant les risques financiers, alors qu'il semble d'habitude fier de son autonomie. L'ambiance se fige à table.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Repérer une peur protectrice mal exprimée derrière sa brusquerie envers le projet évoqué.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Reconnaître son inquiétude légitime tout en estimant que sa forme blesse inutilement sa fille.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Conclure qu'il refuse par principe l'indépendance de ses enfants et préparer une confrontation.",
+          "strategy": "catastrophizing",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Attribuer son emportement à une mauvaise semaine afin de changer vite de sujet au dessert.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-007-v3",
+      "domain": "comprehension",
+      "context": "etudes",
+      "type": "standard",
+      "stem": "Alors que plusieurs personnes observent la scène : pendant un jeu de société entre amis, Yanis commet une erreur qui fait perdre son équipe. Il rit très fort en se traitant de nul, puis propose aussitôt d'arrêter de jouer pour lancer un film. Les autres hésitent à relancer une manche.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Percevoir une gêne camouflée par l'autodérision et un souhait d'éviter un nouvel échec.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Suivre sa proposition de film pour détendre la soirée sans commenter son erreur de jeu.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Penser qu'il se moque de la partie et qu'il gâche volontairement le plaisir du groupe.",
+          "strategy": "catastrophizing",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Rire avec lui de sa maladresse en supposant qu'il n'accorde aucune importance au résultat.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-008-v3",
+      "domain": "comprehension",
+      "context": "social",
+      "type": "dilemme",
+      "stem": "Alors que plusieurs personnes observent la scène : à la veille d'un partiel difficile, votre amie Maya vous écrit qu'elle n'a rien retenu et veut rendre copie blanche. Pourtant, vous l'avez vue maîtriser les exercices toute la semaine. Ses messages s'enchaînent de plus en plus vite.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Identifier une montée d'anxiété qui déforme sa perception réelle de sa préparation solide.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Noter son besoin de réassurance rapide et lui rappeler deux chapitres réussis cette semaine.",
+          "strategy": "social-support",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Craindre qu'elle ait découvert un sujet oublié et vérifier vos propres fiches avec panique.",
+          "strategy": "rumination",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Répondre brièvement qu'elle réussira bien afin de couper court à l'échange avant de dormir.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-009-v3",
+      "domain": "comprehension",
+      "context": "famille",
+      "type": "standard",
+      "stem": "Alors que plusieurs personnes observent la scène : votre nouvelle collègue Claire pose très peu de questions durant sa première semaine et garde un visage neutre. Quand vous lui proposez de l'aide, elle répond rapidement qu'elle préfère chercher seule. Le soir, elle reste tard au bureau.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Envisager une crainte de déranger ou de paraître incompétente plutôt qu'une froideur réelle.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Respecter son rythme autonome tout en lui laissant une porte ouverte en fin de journée.",
+          "strategy": "social-support",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Déduire qu'elle n'apprécie pas l'équipe et limiter vos échanges aux messages professionnels.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Supposer qu'elle maîtrise déjà le poste et lui confier vite des dossiers plus complexes.",
+          "strategy": "problem-solving",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-010-v3",
+      "domain": "comprehension",
+      "context": "etudes",
+      "type": "dilemme",
+      "stem": "Alors que plusieurs personnes observent la scène : après une longue période sans nouvelles, votre ami Julien reprend contact pour vous inviter à un concert. Au téléphone, il parle beaucoup de son travail et esquive vos questions sur sa séparation récente. Sa voix reste enjouée mais rapide.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Comprendre qu'il souhaite renouer dans un cadre léger sans rouvrir tout de suite sa peine.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Accepter son besoin de distraction présente tout en restant disponible s'il veut se confier.",
+          "strategy": "social-support",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Conclure qu'il ne vous fait plus confiance et refuser l'invitation par mesure de prudence.",
+          "strategy": "catastrophizing",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Supposer qu'il a tourné la page sans difficulté et éviter d'évoquer le passé durant la soirée.",
+          "strategy": "suppression",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-011-v3",
+      "domain": "comprehension",
+      "context": "travail",
+      "type": "standard",
+      "stem": "Alors que plusieurs personnes observent la scène : votre mère vous rappelle trois fois dans la même semaine de faire réviser votre voiture avant un long trajet. Vous avez trente ans et gérez déjà vos trajets seul. Son insistance vous semble disproportionnée au premier abord.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Reconnaître une façon maladroite d'exprimer son attachement et son souci de votre sécurité.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Noter sa préoccupation habituelle tout en lui demandant de limiter ses rappels à une fois.",
+          "strategy": "problem-solving",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Interpréter ses appels comme un doute profond sur votre capacité à gérer votre vie adulte.",
+          "strategy": "rumination",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Laisser sonner sans répondre jusqu'au départ pour préserver votre calme avant la route.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-012-v3",
+      "domain": "comprehension",
+      "context": "famille",
+      "type": "dilemme",
+      "stem": "Alors que plusieurs personnes observent la scène : un client habituellement courtois vous écrit un e-mail sec comportant plusieurs points d'exclamation après un retard de 24 heures. Son propre événement d'entreprise a lieu dans deux jours. Votre collègue vous conseille de répondre sur le même ton.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Relier sa vivacité à la pression de son échéance imminente plutôt qu'à une attaque ciblée.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Comprendre son urgence réelle tout en préparant une réponse factuelle qui pose un cadre.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Estimer qu'il profite de ce retard pour rompre le contrat et alerter aussitôt votre direction.",
+          "strategy": "catastrophizing",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Mettre le message de côté quelques heures en espérant que son agacement retombe de lui-même.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-013-v3",
+      "domain": "comprehension",
+      "context": "social",
+      "type": "standard",
+      "stem": "Alors que plusieurs personnes observent la scène : dans un groupe de travail, Karim valide toutes les idées sans jamais formuler d'objection, mais rend sa partie en retard et incomplète. Lorsqu'on l'interroge, il s'excuse longuement les yeux baissés. Les autres membres perdent patience.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Identifier une peur du conflit ou un blocage qu'il n'ose pas signaler tôt au groupe.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Constater son embarras actuel et redécouper sa tâche avec des points de suivi plus courts.",
+          "strategy": "problem-solving",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Considérer qu'il profite de l'effort collectif par pure négligence et l'écarter du projet.",
+          "strategy": "catastrophizing",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Accepter ses excuses rapidement puis reprendre sa partie vous-même pour éviter un malaise.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-014-v3",
+      "domain": "comprehension",
+      "context": "etudes",
+      "type": "dilemme",
+      "stem": "Alors que plusieurs personnes observent la scène : pendant un anniversaire, votre amie Sarah reste en retrait et consulte souvent son téléphone alors qu'elle adore habituellement ces soirées. Elle vous répond d'un ton bref que tout va bien. Vous savez que son père attend des résultats médicaux.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Reconnaître une préoccupation vive qu'elle tente de contenir pour ne pas peser sur la fête.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Respecter sa pudeur devant les invités tout en lui glissant un signe discret de présence.",
+          "strategy": "social-support",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Penser qu'elle s'ennuie avec vos amis et vous sentir coupable de l'avoir invitée ce soir.",
+          "strategy": "rumination",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "L'entraîner vers la piste de danse pour lui changer les idées malgré sa réserve apparente.",
+          "strategy": "suppression",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-015-v3",
+      "domain": "comprehension",
+      "context": "famille",
+      "type": "standard",
+      "stem": "Alors que plusieurs personnes observent la scène : après avoir obtenu une prime exceptionnelle, votre collègue Nadia hésite à l'annoncer à l'équipe et change de sujet quand on parle de salaire. Elle semble moins détendue qu'avant la nouvelle. Vous remarquez qu'elle aide davantage les autres.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Percevoir une crainte de créer des jalousies ou de la culpabilité envers ses pairs.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Noter sa discrétion habituelle sur l'argent et éviter d'aborder le thème lors des pauses.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Supposer qu'elle cache un traitement de faveur injuste négocié à l'insu du reste du bureau.",
+          "strategy": "catastrophizing",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Observer son malaise léger puis la féliciter en privé si elle choisit d'en parler un jour.",
+          "strategy": "social-support",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-016-v3",
+      "domain": "comprehension",
+      "context": "travail",
+      "type": "dilemme",
+      "stem": "Alors que plusieurs personnes observent la scène : votre neveu de douze ans claque la porte de sa chambre après avoir perdu un match important. Quand vous frappez doucement, il répond sèchement qu'il s'en fiche du sport et veut arrêter le club. Ses affaires restent pourtant soigneusement rangées.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Entendre une déception vive protégée par un détachement apparent plutôt qu'un vrai rejet.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Accorder un temps de calme à sa colère avant de reparler du match lorsqu'il sera apaisé.",
+          "strategy": "suppression",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Prendre son annonce au mot et proposer de résilier son inscription dès le début de semaine.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Lui rappeler vite que d'autres joueurs perdent aussi afin de relativiser sa peine actuelle.",
+          "strategy": "problem-solving",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-017-v3",
+      "domain": "comprehension",
+      "context": "social",
+      "type": "standard",
+      "stem": "Alors que plusieurs personnes observent la scène : un étudiant qui obtient d'excellentes notes en contrôle continu se montre très critique envers chaque détail du corrigé du professeur. Il reprend trois fois la parole en fin de cours pour discuter un demi-point. La classe commence à soupirer.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Déceler une forte pression de performance où chaque écart mineur active son inquiétude.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Voir son exigence académique tout en souhaitant que l'échange se poursuive hors du cours.",
+          "strategy": "problem-solving",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Penser qu'il cherche surtout à impressionner l'enseignant en monopolisant le temps commun.",
+          "strategy": "catastrophizing",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Ignorer ses remarques et ranger vos affaires pour quitter la salle dès la sonnerie venue.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-018-v3",
+      "domain": "comprehension",
+      "context": "etudes",
+      "type": "dilemme",
+      "stem": "Alors que plusieurs personnes observent la scène : votre voisin âgé refuse systématiquement l'aide que vous lui proposez pour monter ses courses, alors qu'il s'arrête deux fois dans l'escalier pour reprendre son souffle. Il répond avec un sourire fier qu'il a encore de bonnes jambes.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Comprendre que préserver son autonomie compte autant pour sa dignité que l'effort physique.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Respecter son refus clair tout en restant attentif s'il exprime un jour un besoin précis.",
+          "strategy": "social-support",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Insister pour prendre ses sacs malgré son refus afin d'éviter qu'il ne se fatigue trop.",
+          "strategy": "problem-solving",
+          "key": 1
+        },
+        {
+          "id": "d",
+          "text": "Conclure qu'il se méfie de vous personnellement et cesser de le saluer dans le hall commun.",
+          "strategy": "catastrophizing",
+          "key": 0
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-019-v3",
+      "domain": "comprehension",
+      "context": "famille",
+      "type": "standard",
+      "stem": "Alors que plusieurs personnes observent la scène : après un conflit vif avec un fournisseur, votre responsable reste silencieuse toute l'après-midi et répond par des messages d'un seul mot. Le lendemain matin, elle présente des excuses brèves pour sa froideur de la veille.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Reconnaître qu'elle s'est isolée pour contenir sa colère avant de pouvoir échanger au calme.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Accepter ses excuses simplement tout en notant que son silence avait créé de l'incertitude.",
+          "strategy": "problem-solving",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Redouter qu'elle vous tienne encore rigueur du dossier et vérifier chaque e-mail deux fois.",
+          "strategy": "rumination",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Passer vite aux dossiers du jour sans revenir sur l'épisode afin d'éviter toute gêne mutuelle.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-020-v3",
+      "domain": "comprehension",
+      "context": "travail",
+      "type": "dilemme",
+      "stem": "Alors que plusieurs personnes observent la scène : lors d'un déménagement, votre compagne se met soudain à pleurer en cassant un vieux mug ébréché. Elle s'excuse aussitôt en disant que sa réaction est absurde. Les trois dernières semaines ont été marquées par peu de sommeil et beaucoup d'imprévus.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Comprendre que cet incident mineur sert de déclencheur à une fatigue émotionnelle cumulée.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Accueillir ses larmes avec douceur et proposer une vraie pause loin des cartons ce soir.",
+          "strategy": "social-support",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Lui montrer que le mug était déjà abîmé afin de lui prouver qu'il n'y a aucune perte réelle.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "d",
+          "text": "Vous inquiéter d'un malaise caché envers le logement et lui demander si elle regrette l'achat.",
+          "strategy": "catastrophizing",
+          "key": 0
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-001-v4",
+      "domain": "comprehension",
+      "context": "social",
+      "type": "dilemme",
+      "stem": "Après un échange tendu la veille sur le même sujet : pendant une revue de projet, votre collègue Samy voit sa proposition écartée sans discussion. Il sourit poliment mais range brusquement son carnet et n'intervient plus jusqu'à la fin. À la sortie, il vous assure d'une voix tendue que tout lui convient.",
+      "instruction": "devrait",
+      "pairedWith": "qe-c-001b-v4",
+      "options": [
+        {
+          "id": "a",
+          "text": "Repérer une frustration contenue malgré son sourire et ouvrir un échange calme ensuite.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Noter son malaise passager mais respecter son silence pour éviter de le mettre en gêne.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Prendre sa phrase rassurante au premier degré afin de poursuivre votre journée librement.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Soupçonner une rancune durable envers l'équipe et préparer une justification détaillée.",
+          "strategy": "rumination",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-001b-v4",
+      "domain": "comprehension",
+      "context": "social",
+      "type": "dilemme",
+      "stem": "Après un échange tendu la veille sur le même sujet : lors d'un comité, votre collègue Nora voit son idée repoussée en deux phrases. Elle hoche la tête sans protester, ferme son ordinateur et évite les regards. En sortant, elle vous glisse sur un ton sec que la décision lui va très bien.",
+      "instruction": "feriez",
+      "pairedWith": "qe-c-001-v4",
+      "options": [
+        {
+          "id": "a",
+          "text": "Identifier sa déception contenue et lui proposer un café tranquille plus tard.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Percevoir sa tension présente tout en la laissant souffler seule avant d'aborder le sujet.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Accepter sa réponse rassurante telle quelle pour ne pas alourdir votre planning chargé.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Craindre un conflit ouvert dans le groupe et relire vos propres notes avec appréhension.",
+          "strategy": "rumination",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-002-v4",
+      "domain": "comprehension",
+      "context": "etudes",
+      "type": "dilemme",
+      "stem": "Après un échange tendu la veille sur le même sujet : votre frère vient d'obtenir une mutation dans une ville lointaine qu'il espérait depuis deux ans. Lors du dîner, il parle surtout des cartons pénibles et des amis qu'il va quitter. Sa compagne semble surprise par son ton morose.",
+      "instruction": "devrait",
+      "pairedWith": "qe-c-002b-v4",
+      "options": [
+        {
+          "id": "a",
+          "text": "Reconnaître une ambivalence normale mêlant enthousiasme du départ et tristesse de quitter.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Supposer une simple fatigue logistique liée au déménagement afin de dédramatiser le repas.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Conclure qu'il regrette déjà son choix et lui suggérer de refuser le poste au plus vite.",
+          "strategy": "catastrophizing",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Observer son inquiétude face au changement tout en recentrant la soirée sur des sujets gais.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-002b-v4",
+      "domain": "comprehension",
+      "context": "etudes",
+      "type": "dilemme",
+      "stem": "Après un échange tendu la veille sur le même sujet : votre cousine démarre enfin la formation sélective qu'elle visait depuis longtemps à l'étranger. Au téléphone, elle évoque surtout le coût du logement et la distance avec ses parents. Son ton paraît beaucoup plus hésitant que prévu.",
+      "instruction": "feriez",
+      "pairedWith": "qe-c-002-v4",
+      "options": [
+        {
+          "id": "a",
+          "text": "Comprendre qu'une grande étape mêle souvent fierté réelle et appréhension de l'inconnu.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Mettre son humeur sur le compte des démarches administratives pour alléger la conversation.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Estimer qu'elle n'est pas prête pour ce départ et lui conseiller de repousser son projet.",
+          "strategy": "catastrophizing",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Entendre son stress du moment puis lui parler de sujets légers pour la distraire un peu.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-003-v4",
+      "domain": "comprehension",
+      "context": "travail",
+      "type": "dilemme",
+      "stem": "Après un échange tendu la veille sur le même sujet : après un exposé réussi, votre binôme Léo reçoit des éloges du jury devant toute la classe. Il minimise aussitôt sa part en attribuant la note à la chance, puis s'éclipse rapidement dans le couloir. Vous savez qu'il a révisé tard chaque soir.",
+      "instruction": "devrait",
+      "pairedWith": "qe-c-003b-v4",
+      "options": [
+        {
+          "id": "a",
+          "text": "Discerner un embarras face aux compliments publics mêlé à une peur de ne pas être légitime.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Voir une modestie habituelle chez lui et éviter d'insister pour ne pas accentuer sa gêne.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Penser qu'il trouve l'exposé médiocre malgré la note et craindre une critique de votre part.",
+          "strategy": "rumination",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Interpréter sa fuite comme un besoin d'air rapide après la tension accumulée cette semaine.",
+          "strategy": "social-support",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-003b-v4",
+      "domain": "comprehension",
+      "context": "travail",
+      "type": "dilemme",
+      "stem": "Après un échange tendu la veille sur le même sujet : lors d'une soutenance, votre camarade Inès reçoit des félicitations appuyées devant l'amphi. Elle baisse les yeux, assure que le sujet était facile et quitte la salle dès la fin. Vous connaissez pourtant son travail acharné ce mois-ci.",
+      "instruction": "feriez",
+      "pairedWith": "qe-c-003-v4",
+      "options": [
+        {
+          "id": "a",
+          "text": "Identifier une gêne sincère devant l'exposition publique associée à un doute sur sa valeur.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Considérer qu'elle préfère rester discrète et attendre le lendemain pour la féliciter seul.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Croire qu'elle juge la présentation ratée et remettre en cause votre propre contribution.",
+          "strategy": "rumination",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Relier son départ rapide au relâchement physique brutal qui suit souvent une épreuve orale.",
+          "strategy": "social-support",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-004-v4",
+      "domain": "comprehension",
+      "context": "famille",
+      "type": "dilemme",
+      "stem": "Après un échange tendu la veille sur le même sujet : votre amie Chloé apprend que vous avez obtenu l'appartement que vous convoitiez toutes les deux. Elle vous félicite vite par message, mais annule le café prévu le lendemain en invoquant une migraine. Vous vous demandez comment lire son recul.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Reconnaître un mélange humain d'affection pour vous et de déception personnelle à digérer.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Respecter son besoin temporaire de distance sans demander d'explication immédiate au sujet.",
+          "strategy": "suppression",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Supposer qu'elle vous en veut durablement et préparer une prise de distance équivalente.",
+          "strategy": "catastrophizing",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Mettre l'annulation sur le compte d'une vraie fatigue pour éviter d'analyser ses émotions.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-005-v4",
+      "domain": "comprehension",
+      "context": "social",
+      "type": "standard",
+      "stem": "Après un échange tendu la veille sur le même sujet : depuis l'annonce d'une réorganisation, votre collègue Marc multiplie les blagues sarcastiques sur la direction. D'ordinaire posé, il arrive plus tôt le matin et vérifie chaque procédure deux fois. Ses proches collègues s'agacent de son humour piquant.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Lire son ironie et son excès de prudence comme des signaux d'inquiétude face au changement.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Noter une tension inhabituelle chez lui tout en lui demandant de modérer ses blagues en salle.",
+          "strategy": "problem-solving",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Juger qu'il cherche à nuire au moral de l'équipe par simple esprit de contradiction constant.",
+          "strategy": "catastrophizing",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Laisser passer ses remarques sans réagir afin de ne pas alimenter un climat déjà pesant.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-006-v4",
+      "domain": "comprehension",
+      "context": "etudes",
+      "type": "dilemme",
+      "stem": "Après un échange tendu la veille sur le même sujet : lors d'un repas de famille, votre père coupe la parole à votre sœur dès qu'elle évoque son projet de reconversion. Il hausse le ton en listant les risques financiers, alors qu'il semble d'habitude fier de son autonomie. L'ambiance se fige à table.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Repérer une peur protectrice mal exprimée derrière sa brusquerie envers le projet évoqué.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Reconnaître son inquiétude légitime tout en estimant que sa forme blesse inutilement sa fille.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Conclure qu'il refuse par principe l'indépendance de ses enfants et préparer une confrontation.",
+          "strategy": "catastrophizing",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Attribuer son emportement à une mauvaise semaine afin de changer vite de sujet au dessert.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-007-v4",
+      "domain": "comprehension",
+      "context": "famille",
+      "type": "standard",
+      "stem": "Après un échange tendu la veille sur le même sujet : pendant un jeu de société entre amis, Yanis commet une erreur qui fait perdre son équipe. Il rit très fort en se traitant de nul, puis propose aussitôt d'arrêter de jouer pour lancer un film. Les autres hésitent à relancer une manche.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Percevoir une gêne camouflée par l'autodérision et un souhait d'éviter un nouvel échec.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Suivre sa proposition de film pour détendre la soirée sans commenter son erreur de jeu.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Penser qu'il se moque de la partie et qu'il gâche volontairement le plaisir du groupe.",
+          "strategy": "catastrophizing",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Rire avec lui de sa maladresse en supposant qu'il n'accorde aucune importance au résultat.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-008-v4",
+      "domain": "comprehension",
+      "context": "travail",
+      "type": "dilemme",
+      "stem": "Après un échange tendu la veille sur le même sujet : à la veille d'un partiel difficile, votre amie Maya vous écrit qu'elle n'a rien retenu et veut rendre copie blanche. Pourtant, vous l'avez vue maîtriser les exercices toute la semaine. Ses messages s'enchaînent de plus en plus vite.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Identifier une montée d'anxiété qui déforme sa perception réelle de sa préparation solide.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Noter son besoin de réassurance rapide et lui rappeler deux chapitres réussis cette semaine.",
+          "strategy": "social-support",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Craindre qu'elle ait découvert un sujet oublié et vérifier vos propres fiches avec panique.",
+          "strategy": "rumination",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Répondre brièvement qu'elle réussira bien afin de couper court à l'échange avant de dormir.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-009-v4",
+      "domain": "comprehension",
+      "context": "social",
+      "type": "standard",
+      "stem": "Après un échange tendu la veille sur le même sujet : votre nouvelle collègue Claire pose très peu de questions durant sa première semaine et garde un visage neutre. Quand vous lui proposez de l'aide, elle répond rapidement qu'elle préfère chercher seule. Le soir, elle reste tard au bureau.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Envisager une crainte de déranger ou de paraître incompétente plutôt qu'une froideur réelle.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Respecter son rythme autonome tout en lui laissant une porte ouverte en fin de journée.",
+          "strategy": "social-support",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Déduire qu'elle n'apprécie pas l'équipe et limiter vos échanges aux messages professionnels.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Supposer qu'elle maîtrise déjà le poste et lui confier vite des dossiers plus complexes.",
+          "strategy": "problem-solving",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-010-v4",
+      "domain": "comprehension",
+      "context": "famille",
+      "type": "dilemme",
+      "stem": "Après un échange tendu la veille sur le même sujet : après une longue période sans nouvelles, votre ami Julien reprend contact pour vous inviter à un concert. Au téléphone, il parle beaucoup de son travail et esquive vos questions sur sa séparation récente. Sa voix reste enjouée mais rapide.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Comprendre qu'il souhaite renouer dans un cadre léger sans rouvrir tout de suite sa peine.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Accepter son besoin de distraction présente tout en restant disponible s'il veut se confier.",
+          "strategy": "social-support",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Conclure qu'il ne vous fait plus confiance et refuser l'invitation par mesure de prudence.",
+          "strategy": "catastrophizing",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Supposer qu'il a tourné la page sans difficulté et éviter d'évoquer le passé durant la soirée.",
+          "strategy": "suppression",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-011-v4",
+      "domain": "comprehension",
+      "context": "etudes",
+      "type": "standard",
+      "stem": "Après un échange tendu la veille sur le même sujet : votre mère vous rappelle trois fois dans la même semaine de faire réviser votre voiture avant un long trajet. Vous avez trente ans et gérez déjà vos trajets seul. Son insistance vous semble disproportionnée au premier abord.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Reconnaître une façon maladroite d'exprimer son attachement et son souci de votre sécurité.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Noter sa préoccupation habituelle tout en lui demandant de limiter ses rappels à une fois.",
+          "strategy": "problem-solving",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Interpréter ses appels comme un doute profond sur votre capacité à gérer votre vie adulte.",
+          "strategy": "rumination",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Laisser sonner sans répondre jusqu'au départ pour préserver votre calme avant la route.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-012-v4",
+      "domain": "comprehension",
+      "context": "social",
+      "type": "dilemme",
+      "stem": "Après un échange tendu la veille sur le même sujet : un client habituellement courtois vous écrit un e-mail sec comportant plusieurs points d'exclamation après un retard de 24 heures. Son propre événement d'entreprise a lieu dans deux jours. Votre collègue vous conseille de répondre sur le même ton.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Relier sa vivacité à la pression de son échéance imminente plutôt qu'à une attaque ciblée.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Comprendre son urgence réelle tout en préparant une réponse factuelle qui pose un cadre.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Estimer qu'il profite de ce retard pour rompre le contrat et alerter aussitôt votre direction.",
+          "strategy": "catastrophizing",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Mettre le message de côté quelques heures en espérant que son agacement retombe de lui-même.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-013-v4",
+      "domain": "comprehension",
+      "context": "travail",
+      "type": "standard",
+      "stem": "Après un échange tendu la veille sur le même sujet : dans un groupe de travail, Karim valide toutes les idées sans jamais formuler d'objection, mais rend sa partie en retard et incomplète. Lorsqu'on l'interroge, il s'excuse longuement les yeux baissés. Les autres membres perdent patience.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Identifier une peur du conflit ou un blocage qu'il n'ose pas signaler tôt au groupe.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Constater son embarras actuel et redécouper sa tâche avec des points de suivi plus courts.",
+          "strategy": "problem-solving",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Considérer qu'il profite de l'effort collectif par pure négligence et l'écarter du projet.",
+          "strategy": "catastrophizing",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Accepter ses excuses rapidement puis reprendre sa partie vous-même pour éviter un malaise.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-014-v4",
+      "domain": "comprehension",
+      "context": "famille",
+      "type": "dilemme",
+      "stem": "Après un échange tendu la veille sur le même sujet : pendant un anniversaire, votre amie Sarah reste en retrait et consulte souvent son téléphone alors qu'elle adore habituellement ces soirées. Elle vous répond d'un ton bref que tout va bien. Vous savez que son père attend des résultats médicaux.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Reconnaître une préoccupation vive qu'elle tente de contenir pour ne pas peser sur la fête.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Respecter sa pudeur devant les invités tout en lui glissant un signe discret de présence.",
+          "strategy": "social-support",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Penser qu'elle s'ennuie avec vos amis et vous sentir coupable de l'avoir invitée ce soir.",
+          "strategy": "rumination",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "L'entraîner vers la piste de danse pour lui changer les idées malgré sa réserve apparente.",
+          "strategy": "suppression",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-015-v4",
+      "domain": "comprehension",
+      "context": "social",
+      "type": "standard",
+      "stem": "Après un échange tendu la veille sur le même sujet : après avoir obtenu une prime exceptionnelle, votre collègue Nadia hésite à l'annoncer à l'équipe et change de sujet quand on parle de salaire. Elle semble moins détendue qu'avant la nouvelle. Vous remarquez qu'elle aide davantage les autres.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Percevoir une crainte de créer des jalousies ou de la culpabilité envers ses pairs.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Noter sa discrétion habituelle sur l'argent et éviter d'aborder le thème lors des pauses.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Supposer qu'elle cache un traitement de faveur injuste négocié à l'insu du reste du bureau.",
+          "strategy": "catastrophizing",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Observer son malaise léger puis la féliciter en privé si elle choisit d'en parler un jour.",
+          "strategy": "social-support",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-016-v4",
+      "domain": "comprehension",
+      "context": "etudes",
+      "type": "dilemme",
+      "stem": "Après un échange tendu la veille sur le même sujet : votre neveu de douze ans claque la porte de sa chambre après avoir perdu un match important. Quand vous frappez doucement, il répond sèchement qu'il s'en fiche du sport et veut arrêter le club. Ses affaires restent pourtant soigneusement rangées.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Entendre une déception vive protégée par un détachement apparent plutôt qu'un vrai rejet.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Accorder un temps de calme à sa colère avant de reparler du match lorsqu'il sera apaisé.",
+          "strategy": "suppression",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Prendre son annonce au mot et proposer de résilier son inscription dès le début de semaine.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Lui rappeler vite que d'autres joueurs perdent aussi afin de relativiser sa peine actuelle.",
+          "strategy": "problem-solving",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-017-v4",
+      "domain": "comprehension",
+      "context": "travail",
+      "type": "standard",
+      "stem": "Après un échange tendu la veille sur le même sujet : un étudiant qui obtient d'excellentes notes en contrôle continu se montre très critique envers chaque détail du corrigé du professeur. Il reprend trois fois la parole en fin de cours pour discuter un demi-point. La classe commence à soupirer.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Déceler une forte pression de performance où chaque écart mineur active son inquiétude.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Voir son exigence académique tout en souhaitant que l'échange se poursuive hors du cours.",
+          "strategy": "problem-solving",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Penser qu'il cherche surtout à impressionner l'enseignant en monopolisant le temps commun.",
+          "strategy": "catastrophizing",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Ignorer ses remarques et ranger vos affaires pour quitter la salle dès la sonnerie venue.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-018-v4",
+      "domain": "comprehension",
+      "context": "famille",
+      "type": "dilemme",
+      "stem": "Après un échange tendu la veille sur le même sujet : votre voisin âgé refuse systématiquement l'aide que vous lui proposez pour monter ses courses, alors qu'il s'arrête deux fois dans l'escalier pour reprendre son souffle. Il répond avec un sourire fier qu'il a encore de bonnes jambes.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Comprendre que préserver son autonomie compte autant pour sa dignité que l'effort physique.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Respecter son refus clair tout en restant attentif s'il exprime un jour un besoin précis.",
+          "strategy": "social-support",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Insister pour prendre ses sacs malgré son refus afin d'éviter qu'il ne se fatigue trop.",
+          "strategy": "problem-solving",
+          "key": 1
+        },
+        {
+          "id": "d",
+          "text": "Conclure qu'il se méfie de vous personnellement et cesser de le saluer dans le hall commun.",
+          "strategy": "catastrophizing",
+          "key": 0
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-019-v4",
+      "domain": "comprehension",
+      "context": "social",
+      "type": "standard",
+      "stem": "Après un échange tendu la veille sur le même sujet : après un conflit vif avec un fournisseur, votre responsable reste silencieuse toute l'après-midi et répond par des messages d'un seul mot. Le lendemain matin, elle présente des excuses brèves pour sa froideur de la veille.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Reconnaître qu'elle s'est isolée pour contenir sa colère avant de pouvoir échanger au calme.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Accepter ses excuses simplement tout en notant que son silence avait créé de l'incertitude.",
+          "strategy": "problem-solving",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Redouter qu'elle vous tienne encore rigueur du dossier et vérifier chaque e-mail deux fois.",
+          "strategy": "rumination",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Passer vite aux dossiers du jour sans revenir sur l'épisode afin d'éviter toute gêne mutuelle.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-c-020-v4",
+      "domain": "comprehension",
+      "context": "etudes",
+      "type": "dilemme",
+      "stem": "Après un échange tendu la veille sur le même sujet : lors d'un déménagement, votre compagne se met soudain à pleurer en cassant un vieux mug ébréché. Elle s'excuse aussitôt en disant que sa réaction est absurde. Les trois dernières semaines ont été marquées par peu de sommeil et beaucoup d'imprévus.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Comprendre que cet incident mineur sert de déclencheur à une fatigue émotionnelle cumulée.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Accueillir ses larmes avec douceur et proposer une vraie pause loin des cartons ce soir.",
+          "strategy": "social-support",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Lui montrer que le mug était déjà abîmé afin de lui prouver qu'il n'y a aucune perte réelle.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "d",
+          "text": "Vous inquiéter d'un malaise caché envers le logement et lui demander si elle regrette l'achat.",
+          "strategy": "catastrophizing",
+          "key": 0
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    }
+  ]
+}

@@ -22,7 +22,10 @@ function buildArithmetic(rng, id, idx) {
   for (let i = 1; i < 6; i += 1) seq.push(seq[i - 1] + step + growth * (i - 1));
   const answer = seq.pop();
   const choices = shuffle(rng, uniqueNumDistractors(rng, answer, [-step, -3, -1, 1, 3, step, 5]));
-  return formatSeriesItem(id, seq.join(', ') + ', ?', choices.map(String), choices.indexOf(answer));
+  const note = growth
+    ? `Suite à pas croissant : +${step} au départ, augmentant de +${growth} par terme, d'où ${answer}.`
+    : `Suite arithmétique de raison constante +${step}, d'où ${answer}.`;
+  return formatSeriesItem(id, seq.join(', ') + ', ?', choices.map(String), choices.indexOf(answer), note);
 }
 
 function buildGeometric(rng, id) {
@@ -35,7 +38,13 @@ function buildGeometric(rng, id) {
     rng,
     uniqueNumDistractors(rng, answer, [-ratio * 2, -ratio, ratio, ratio * 2, ratio * 4, -6, 6])
   );
-  return formatSeriesItem(id, seq.join(', ') + ', ?', choices.map(String), choices.indexOf(answer));
+  return formatSeriesItem(
+    id,
+    seq.join(', ') + ', ?',
+    choices.map(String),
+    choices.indexOf(answer),
+    `Suite géométrique de raison ×${ratio}, d'où ${answer}.`
+  );
 }
 
 function buildAlternating(rng, id) {
@@ -46,7 +55,13 @@ function buildAlternating(rng, id) {
   const seq = [a0, b0, a0 + da, b0 - db, a0 + 2 * da, b0 - 2 * db];
   const answer = a0 + 3 * da;
   const choices = shuffle(rng, uniqueNumDistractors(rng, answer, [-da, -2, -1, 1, 2, da, -db]));
-  return formatSeriesItem(id, seq.join(', ') + ', ?', choices.map(String), choices.indexOf(answer));
+  return formatSeriesItem(
+    id,
+    seq.join(', ') + ', ?',
+    choices.map(String),
+    choices.indexOf(answer),
+    `Deux sous-suites alternées : les rangs impairs augmentent de +${da}, d'où ${answer}.`
+  );
 }
 
 function buildLetterSkip(rng, id) {
@@ -62,7 +77,13 @@ function buildLetterSkip(rng, id) {
     if (opts.size < 6) opts.add(alphabet[(pos + shift + 26) % 26]);
   }
   const choices = shuffle(rng, [...opts]);
-  return formatSeriesItem(id, seq.join(', ') + ', ?', choices, choices.indexOf(answer));
+  return formatSeriesItem(
+    id,
+    seq.join(', ') + ', ?',
+    choices,
+    choices.indexOf(answer),
+    `Suite alphabétique avançant de +${step} lettres à chaque rang (modulo 26), d'où ${answer}.`
+  );
 }
 
 function buildReverseLetters(rng, id) {
@@ -78,10 +99,16 @@ function buildReverseLetters(rng, id) {
     if (opts.size < 6) opts.add(alphabet[(pos + shift + 26) % 26]);
   }
   const choices = shuffle(rng, [...opts]);
-  return formatSeriesItem(id, seq.join(', ') + ', ?', choices, choices.indexOf(answer));
+  return formatSeriesItem(
+    id,
+    seq.join(', ') + ', ?',
+    choices,
+    choices.indexOf(answer),
+    `Suite alphabétique reculant de −${step} lettres à chaque rang (modulo 26), d'où ${answer}.`
+  );
 }
 
-function formatSeriesItem(id, sequenceText, options, correctIndex) {
+function formatSeriesItem(id, sequenceText, options, correctIndex, explanation = '') {
   return {
     id,
     family: 'series',
@@ -89,7 +116,8 @@ function formatSeriesItem(id, sequenceText, options, correctIndex) {
     stimulusText: sequenceText,
     visualOptions: false,
     options: options.map((text) => ({ label: text })),
-    correctIndex
+    correctIndex,
+    explanation
   };
 }
 

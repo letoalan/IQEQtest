@@ -46,7 +46,11 @@ export function prepareQeV2Items(
       visualOptions: false,
       sjt: true,
       options: options.map((o) => ({ id: o.id, label: o.text, key: o.key, strategy: o.strategy })),
-      correctIndex: bestIndex >= 0 ? bestIndex : 0
+      correctIndex: bestIndex >= 0 ? bestIndex : 0,
+      explanation:
+        item.keySource?.method === 'author-draft'
+          ? 'Barème SJT provisoire (author-draft, 0/1/2) : 2 = réponse la plus ajustée au compromis, 1 = compromis acceptable, 0 = option moins efficace. Ce barème reflète une norme sociale, non une vérité absolue.'
+          : 'Barème SJT par consensus (0/1/2) : 2 = très efficace, 1 = acceptable, 0 = inefficace.'
     };
   });
 }

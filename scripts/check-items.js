@@ -75,11 +75,12 @@ function checkItemRules(item) {
   return errors;
 }
 
-function checkPositionUniformity(sampleItem, seeds = 10000) {
+function checkPositionUniformity(items, seeds = 10000) {
   const counts = [0, 0, 0, 0];
   let total = 0;
   for (let s = 1; s <= seeds; s += 1) {
-    const shuffled = shuffleOptions(sampleItem.options, s, sampleItem.id);
+    const item = items[(s - 1) % items.length];
+    const shuffled = shuffleOptions(item.options, s, item.id);
     for (let pos = 0; pos < shuffled.length; pos += 1) {
       if (shuffled[pos].key === 2) {
         counts[pos] += 1;
@@ -117,7 +118,7 @@ export function auditQeItemsV2(items, seedSamples = 10000) {
   if (dilemmes / items.length < 0.4) errors.push(`Dilemmes < 40% (${dilemmes}/${items.length})`);
   if (fullLevels / items.length < 0.7) errors.push(`Items avec niveaux 0/1/2 < 70% (${fullLevels}/${items.length})`);
 
-  const dist = checkPositionUniformity(items[0], seedSamples);
+  const dist = checkPositionUniformity(items, seedSamples);
   dist.forEach((ratio, idx) => {
     if (ratio < 0.2 || ratio > 0.3) {
       errors.push(`Position ${idx} hors [20%, 30%] sur ${seedSamples} graines : ${(ratio * 100).toFixed(2)}%`);
@@ -127,10 +128,15 @@ export function auditQeItemsV2(items, seedSamples = 10000) {
   return { ok: errors.length === 0, errors, count: items.length, positionDistribution: dist };
 }
 
+function loadAllQeBankItems() {
+  const cwd = process.cwd();
+  const comp = JSON.parse(readFileSync(resolve(cwd, 'data/banks/qe-comprehension.json'), 'utf8')).items;
+  const gest = JSON.parse(readFileSync(resolve(cwd, 'data/banks/qe-gestion.json'), 'utf8')).items;
+  return [...comp, ...gest];
+}
+
 function main() {
-  const path = resolve(process.cwd(), 'data/qe/items-v2.json');
-  const raw = JSON.parse(readFileSync(path, 'utf8'));
-  const items = Array.isArray(raw) ? raw : raw.items;
+  const items = loadAllQeBankItems();
   const result = auditQeItemsV2(items, 10000);
   if (!result.ok) {
     console.error('Échec des contrôles QE v2 :');

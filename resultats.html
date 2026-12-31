@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr">
+<html lang="fr" dir="ltr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -14,20 +14,21 @@
       <div class="container header-inner">
         <a class="brand" href="./index.html">
           <span class="brand-mark" aria-hidden="true">IQ</span>
-          <span>Labo QI &amp; QE</span>
+          <span data-i18n="brand">Labo QI &amp; QE</span>
         </a>
         <nav class="nav-links" aria-label="Navigation principale">
-          <a href="./index.html">Accueil</a>
-          <a href="./test-qi.html">Test QI</a>
-          <a href="./test-qe.html">Test QE</a>
-          <a href="./resultats.html" aria-current="page">Résultats</a>
-          <a href="./methode.html">Méthode</a>
+          <a href="./index.html" data-i18n="navHome">Accueil</a>
+          <a href="./test-qi.html" data-i18n="navQi">Test QI</a>
+          <a href="./test-qe.html" data-i18n="navQe">Test QE</a>
+          <a href="./resultats.html" aria-current="page" data-i18n="navResults">Résultats</a>
+          <a href="./methode.html" data-i18n="navMethod">Méthode</a>
         </nav>
         <div class="header-controls">
-          <div class="control-group" role="group" aria-label="Choisir un thème">
-            <button class="control-btn" type="button" data-set-theme="nuit" aria-pressed="false">Nuit</button>
-            <button class="control-btn" type="button" data-set-theme="aube" aria-pressed="false">Aube</button>
-            <button class="control-btn" type="button" data-set-theme="neon" aria-pressed="false">Néon</button>
+          <select id="lang-select" class="lang-select" data-i18n-aria="chooseLang" aria-label="Langue"></select>
+          <div class="control-group" role="group" data-i18n-aria="chooseTheme" aria-label="Choisir un thème">
+            <button class="control-btn" type="button" data-set-theme="nuit" aria-pressed="false" data-i18n="themeNuit">Nuit</button>
+            <button class="control-btn" type="button" data-set-theme="aube" aria-pressed="false" data-i18n="themeAube">Aube</button>
+            <button class="control-btn" type="button" data-set-theme="neon" aria-pressed="false" data-i18n="themeNeon">Néon</button>
           </div>
           <div class="control-group" role="group" aria-label="Taille du texte">
             <button class="control-btn" type="button" data-set-font="sm" aria-pressed="false">A-</button>

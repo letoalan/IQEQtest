@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "2.0.0",
+  "description": "Registre extensible des banques JSON par type de question (QI et QE v2).",
+  "qi": {
+    "perFamily": 4,
+    "cooldownPassages": 10,
+    "banks": [
+      { "family": "verbal", "path": "./data/banks/qi-verbal.json" },
+      { "family": "series", "path": "./data/banks/qi-series.json" },
+      { "family": "matrices", "path": "./data/banks/qi-matrices.json" },
+      { "family": "rotation", "path": "./data/banks/qi-rotation.json" }
+    ]
+  },
+  "qe": {
+    "perDomain": 14,
+    "cooldownPassages": 10,
+    "banks": [
+      { "domain": "comprehension", "path": "./data/banks/qe-comprehension.json" },
+      { "domain": "gestion", "path": "./data/banks/qe-gestion.json" }
+    ]
+  }
+}

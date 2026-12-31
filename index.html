@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr">
+<html lang="fr" dir="ltr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -12,31 +12,32 @@
     <link rel="stylesheet" href="./src/ui/styles.css" />
   </head>
   <body>
-    <a class="skip-link" href="#contenu-principal">Aller au contenu principal</a>
+    <a class="skip-link" href="#contenu-principal" data-i18n="skipMain">Aller au contenu principal</a>
 
     <header class="site-header">
       <div class="container header-inner">
         <a class="brand" href="./index.html">
           <span class="brand-mark" aria-hidden="true">IQ</span>
-          <span>Labo QI &amp; QE</span>
+          <span data-i18n="brand">Labo QI &amp; QE</span>
         </a>
         <nav class="nav-links" aria-label="Navigation principale">
-          <a href="./index.html" aria-current="page">Accueil</a>
-          <a href="./test-qi.html">Test QI</a>
-          <a href="./test-qe.html">Test QE</a>
-          <a href="./resultats.html">Résultats</a>
-          <a href="./methode.html">Méthode &amp; limites</a>
+          <a href="./index.html" aria-current="page" data-i18n="navHome">Accueil</a>
+          <a href="./test-qi.html" data-i18n="navQi">Test QI</a>
+          <a href="./test-qe.html" data-i18n="navQe">Test QE</a>
+          <a href="./resultats.html" data-i18n="navResults">Résultats</a>
+          <a href="./methode.html" data-i18n="navMethod">Méthode &amp; limites</a>
         </nav>
         <div class="header-controls">
-          <div class="control-group" role="group" aria-label="Choisir un thème">
-            <button class="control-btn" type="button" data-set-theme="nuit" aria-pressed="false">Nuit</button>
-            <button class="control-btn" type="button" data-set-theme="aube" aria-pressed="false">Aube</button>
-            <button class="control-btn" type="button" data-set-theme="neon" aria-pressed="false">Néon</button>
+          <select id="lang-select" class="lang-select" data-i18n-aria="chooseLang" aria-label="Langue"></select>
+          <div class="control-group" role="group" data-i18n-aria="chooseTheme" aria-label="Choisir un thème">
+            <button class="control-btn" type="button" data-set-theme="nuit" aria-pressed="false" data-i18n="themeNuit">Nuit</button>
+            <button class="control-btn" type="button" data-set-theme="aube" aria-pressed="false" data-i18n="themeAube">Aube</button>
+            <button class="control-btn" type="button" data-set-theme="neon" aria-pressed="false" data-i18n="themeNeon">Néon</button>
           </div>
-          <div class="control-group" role="group" aria-label="Taille du texte">
-            <button class="control-btn" type="button" data-set-font="sm" aria-pressed="false" title="Petit texte">A-</button>
-            <button class="control-btn" type="button" data-set-font="md" aria-pressed="true" title="Texte normal">A</button>
-            <button class="control-btn" type="button" data-set-font="lg" aria-pressed="false" title="Grand texte">A+</button>
+          <div class="control-group" role="group" data-i18n-aria="chooseFont" aria-label="Taille du texte">
+            <button class="control-btn" type="button" data-set-font="sm" aria-pressed="false">A-</button>
+            <button class="control-btn" type="button" data-set-font="md" aria-pressed="true">A</button>
+            <button class="control-btn" type="button" data-set-font="lg" aria-pressed="false">A+</button>
           </div>
         </div>
       </div>
@@ -44,9 +45,9 @@
 
     <main id="contenu-principal" class="container">
       <section class="hero">
-        <span class="badge">Outil éducatif • Sans collecte • 20 min par test</span>
-        <h1>Comprendre et tester son raisonnement cognitif et ses compétences émotionnelles</h1>
-        <p class="muted">
+        <span class="badge" data-i18n="heroBadge">Outil éducatif • Sans collecte • 100 % local</span>
+        <h1 data-i18n="heroTitle">Comprendre et tester son raisonnement cognitif et ses compétences émotionnelles</h1>
+        <p class="muted" data-i18n="heroLead">
           Une démarche rigoureuse, transparente et ludique pour découvrir comment la psychométrie
           aborde le raisonnement fluide (QI) et l'intelligence émotionnelle (QE). Tout s'exécute
           localement dans votre navigateur.
@@ -54,56 +55,55 @@
 
         <div class="grid-2 section">
           <article class="card">
-            <span class="badge">QI • Raisonnement cognitif</span>
-            <h2>Test de QI indicatif (format ICAR-16)</h2>
-            <p>
+            <span class="badge" data-i18n="qiBadge">QI • Raisonnement cognitif</span>
+            <h2 data-i18n="qiCardTitle">Test de QI indicatif (format ICAR-16)</h2>
+            <p data-i18n="qiCardDesc">
               16 questions par passage (4 verbal, 4 suites, 4 matrices, 4 rotations 3D) tirées
-              d'une banque de 320 tâches originales. Aucune tâche ne se répète avant au moins 10
-              passages.
+              aléatoirement dans 4 banques JSON dédiées totalisant 1 280 tâches originales.
             </p>
-            <p class="muted mono">Temps libre par défaut (chrono optionnel 20 min) • Option « Je ne sais pas »</p>
+            <p class="muted mono" data-i18n="qiCardMeta">Parcours uniques • Temps libre par défaut • Option « Je ne sais pas »</p>
             <div class="btn-row">
-              <a class="btn btn-primary" href="./test-qi.html">Lancer le test QI</a>
+              <a class="btn btn-primary" href="./test-qi.html" data-i18n="qiStartBtn">Lancer le test QI</a>
             </div>
           </article>
 
           <article class="card card-qe">
-            <span class="badge badge-qe">QE • Compétences émotionnelles</span>
-            <h2>Test de QE indicatif (SJT v2 à crédit partiel)</h2>
-            <p>
-              28 mises en situation originales (dilemmes de compréhension et de gestion des
-              émotions) notées par crédit partiel (0, 1 ou 2). Items rédigés en français, non
-              étalonnés.
+            <span class="badge badge-qe" data-i18n="qeBadge">QE • Compétences émotionnelles</span>
+            <h2 data-i18n="qeCardTitle">Test de QE indicatif (SJT v2 à crédit partiel)</h2>
+            <p data-i18n="qeCardDesc">
+              28 mises en situation tirées aléatoirement dans 2 banques JSON (184 items :
+              compréhension et gestion des émotions), notées par crédit partiel (0, 1 ou 2). Items
+              rédigés en français, non étalonnés.
             </p>
-            <p class="muted mono">Clé par consensus : reflète une norme sociale, pas une vérité objective</p>
+            <p class="muted mono" data-i18n="qeCardMeta">Clé par consensus : reflète une norme sociale, pas une vérité objective</p>
             <div class="btn-row">
-              <a class="btn btn-qe" href="./test-qe.html">Lancer le test QE</a>
+              <a class="btn btn-qe" href="./test-qe.html" data-i18n="qeStartBtn">Lancer le test QE</a>
             </div>
           </article>
         </div>
       </section>
 
       <section class="section">
-        <h2>Ce que mesurent ces tests et comment ils sont évalués</h2>
+        <h2 data-i18n="whatTitle">Ce que mesurent ces tests et comment ils sont évalués</h2>
         <div class="grid-3">
           <article class="card">
-            <h3>Raisonnement fluide (QI)</h3>
-            <p class="muted">
+            <h3 data-i18n="whatQiTitle">Raisonnement fluide (QI)</h3>
+            <p class="muted" data-i18n="whatQiDesc">
               Explore quatre familles d'items (matrices, suites, verbal, rotation mentale) par des
-              générateurs à graine fixe. Référence méthodologique : taxonomie ICAR.
+              banques JSON reproductibles. Référence méthodologique : ICAR-16.
             </p>
           </article>
           <article class="card">
-            <h3>Compétences émotionnelles (QE)</h3>
-            <p class="muted">
-              Évalue l'identification et la régulation des émotions dans des situations concrètes,
-              selon le paradigme STEU/STEM (MacCann &amp; Roberts).
+            <h3 data-i18n="whatQeTitle">Compétences émotionnelles (QE)</h3>
+            <p class="muted" data-i18n="whatQeDesc">
+              Évalue le jugement situationnel (compréhension et gestion des émotions) par crédit
+              partiel (0/1/2) sur des dilemmes contextualisés.
             </p>
           </article>
           <article class="card">
-            <h3>Scoring transparent</h3>
-            <p class="muted">
-              Score brut, pourcentage de réussite, profil par domaine et fidélité statistique (alpha
+            <h3 data-i18n="whatScoreTitle">Scoring transparent</h3>
+            <p class="muted" data-i18n="whatScoreDesc">
+              Score brut ou % de crédit maximal, profil par domaine et fidélité statistique (alpha
               de Cronbach + fourchette sur plusieurs passations). Aucun QI standardisé trompeur.
             </p>
           </article>
@@ -111,40 +111,40 @@
       </section>
 
       <section class="section">
-        <h2>Limites scientifiques obligatoires</h2>
+        <h2 data-i18n="limitsTitle">Limites scientifiques obligatoires</h2>
         <div class="notice">
-          <p><strong>Ces tests sont strictement indicatifs et pédagogiques.</strong></p>
+          <p><strong data-i18n="limitsLead">Ces tests sont strictement indicatifs et pédagogiques.</strong></p>
           <ul>
-            <li><strong>Pas d'étalonnage :</strong> les résultats ne sont pas comparés à une population normative représentative.</li>
-            <li><strong>Usage non clinique :</strong> cet outil ne pose aucun diagnostic et ne remplace pas un psychologue.</li>
-            <li><strong>Traduction non validée :</strong> l'adaptation francophone des scénarios QE n'a pas fait l'objet d'une validation psychométrique formelle.</li>
-            <li><strong>Passation non supervisée :</strong> fatigue, distractions et matériel peuvent affecter vos réponses.</li>
-            <li><strong>Biais culturels et linguistiques :</strong> certains items verbaux ou situationnels dépendent du contexte culturel.</li>
-            <li><strong>Résultat = fourchette :</strong> toute mesure comporte une marge d'erreur ; évitez toute interprétation absolue.</li>
+            <li data-i18n="limit1">Pas d'étalonnage : les résultats ne sont pas comparés à une population normative représentative.</li>
+            <li data-i18n="limit2">Usage non clinique : cet outil ne pose aucun diagnostic et ne remplace pas un psychologue.</li>
+            <li data-i18n="limit3">Clé QE sociale et items en français : une clé par consensus reflète une norme sociale ; les vignettes QE et verbales sont rédigées en français.</li>
+            <li data-i18n="limit4">Passation non supervisée : fatigue, distractions et matériel peuvent affecter vos réponses.</li>
+            <li data-i18n="limit5">Biais culturels et linguistiques : certains items verbaux ou situationnels dépendent du contexte culturel.</li>
+            <li data-i18n="limit6">Résultat = fourchette : toute mesure comporte une marge d'erreur ; évitez toute interprétation absolue.</li>
           </ul>
-          <p><a href="./methode.html">Lire toute la méthodologie, les licences et les sources</a></p>
+          <p><a href="./methode.html" data-i18n="limitsMore">Lire toute la méthodologie, les licences et les sources</a></p>
         </div>
       </section>
 
       <section class="section grid-2">
         <article class="card">
-          <h2>Confidentialité totale</h2>
-          <p>
+          <h2 data-i18n="privacyTitle">Confidentialité totale</h2>
+          <p data-i18n="privacyDesc">
             Aucune donnée n'est envoyée à un serveur. Pas de compte, pas de traceur, pas de cookie
-            publicitaire. Votre progression est sauvegardée localement (<code>localStorage</code>)
-            pour reprendre une pause, et vous seul décidez d'exporter vos résultats en JSON ou CSV.
+            publicitaire. Votre progression reste dans votre navigateur et vous seul décidez
+            d'exporter vos résultats en JSON ou CSV.
           </p>
         </article>
         <article class="card">
-          <h2>Sources &amp; soutien au projet</h2>
-          <p>
+          <h2 data-i18n="sourcesTitle">Sources &amp; soutien au projet</h2>
+          <p data-i18n="sourcesDesc">
             Projet gratuit, open source et documenté (bundle OKF). Références principales : Condon
-            &amp; Revelle (2014) pour la taxonomie cognitive ; MacCann &amp; Roberts (2008) pour
-            l'approche par compétences émotionnelles.
+            &amp; Revelle (2014) pour l'ICAR-16 ; AERA/APA/NCME (2014) et Haladyna et al. (2002)
+            pour le SJT.
           </p>
           <div class="btn-row">
-            <a class="btn btn-ghost" href="./methode.html#sources">Voir les sources</a>
-            <a class="btn btn-ghost" href="https://github.com/sponsors" target="_blank" rel="noopener noreferrer">
+            <a class="btn btn-ghost" href="./methode.html#sources" data-i18n="sourcesBtn">Voir les sources</a>
+            <a class="btn btn-ghost" href="https://github.com/sponsors" target="_blank" rel="noopener noreferrer" data-i18n="donateBtn">
               Soutenir par un don
             </a>
           </div>
@@ -154,10 +154,10 @@
 
     <footer class="site-footer">
       <div class="container footer-inner">
-        <span>Labo QI &amp; QE — Outil éducatif non clinique, sans collecte de données.</span>
+        <span data-i18n="footerText">Labo QI &amp; QE — Outil éducatif non clinique, sans collecte de données.</span>
         <span>
-          <a href="./methode.html">Méthode &amp; mentions</a> •
-          <a href="./resultats.html">Mes résultats</a>
+          <a href="./methode.html" data-i18n="navMethod">Méthode &amp; limites</a> •
+          <a href="./resultats.html" data-i18n="navResults">Résultats</a>
         </span>
       </div>
     </footer>

@@ -1,4 +1,5 @@
 import { initThemeControls } from '../ui/theme.js';
+import { initLanguageControl } from '../ui/lang.js';
 import { announce, bindOptionKeyboard } from '../ui/a11y.js';
 import { renderProgressBar } from '../ui/progress.js';
 import { renderQuestionCard } from '../ui/question.js';
@@ -13,9 +14,9 @@ import {
   saveResultRecord
 } from '../core/storage.js';
 import { navigateToResults } from '../core/router.js';
-import { generateQiItems, QI_DEFAULTS } from '../items/qi-generator.js';
-import { loadQeV2Bank, prepareQeV2Items } from '../items/qe/bank.js';
+import { loadTestItemsFromBanks } from '../items/bank-loader.js';
 import { buildResultPayload } from '../scoring/profile.js';
+import { buildCorrige } from '../scoring/corrige.js';
 import { enrichQePayload } from '../scoring/qe-profile.js';
 import { generateSeed } from '../utils/rng.js';
 import { formatDuration } from '../utils/i18n.js';
@@ -23,10 +24,11 @@ import { formatDuration } from '../utils/i18n.js';
 const DURATION_SEC = 1200;
 
 async function buildItems(testType, seed, poolState) {
-  const opts = { nextPassage: poolState.passage + 1, lastSeen: poolState.lastSeen };
-  if (testType === 'qi') return generateQiItems(seed, QI_DEFAULTS.perFamily, opts);
-  const bank = await loadQeV2Bank('./data/qe/items-v2.json');
-  return prepareQeV2Items(bank, seed, { count: 28, ...opts });
+  return loadTestItemsFromBanks(testType, {
+    seed,
+    nextPassage: poolState.passage + 1,
+    lastSeen: poolState.lastSeen
+  });
 }
 
 function persistState(ctx) {
@@ -47,7 +49,8 @@ function completeSession(ctx) {
     responses: snap.responses,
     totalItems: snap.totalItems
   });
-  const payload = ctx.testType === 'qe' ? enrichQePayload(basePayload, ctx.items) : basePayload;
+  const enriched = ctx.testType === 'qe' ? enrichQePayload(basePayload, ctx.items) : basePayload;
+  const payload = { ...enriched, corrige: buildCorrige(ctx.items, snap.responses) };
   recordPassageTasks(ctx.testType, ctx.items.map((item) => item.id));
   clearActiveSession(ctx.testType);
   saveResultRecord(payload);
@@ -170,6 +173,7 @@ function renderView(ctx) {
 
 async function initTestPage() {
   initThemeControls();
+  await initLanguageControl();
   const root = document.getElementById('test-app');
   if (!root) return;
   const testType = root.dataset.testType || 'qi';
@@ -188,6 +192,7 @@ async function initTestPage() {
     timer: null,
     hideTimer: saved?.untimed ?? true
   };
+  window.addEventListener('iqeq:langchange', () => renderView(ctx));
   if (saved) {
     root.innerHTML = renderIntroView(testType, true, items.length, poolState.passage + 1);
     bindIntroEvents(ctx, () => renderView(ctx));

@@ -43,23 +43,25 @@ function computeCenter(voxels) {
   return [sum[0] / n, sum[1] / n, sum[2] / n];
 }
 
-function isoProject([x, y, z], scale) {
+function projectVertex([x, y, z], maxDepth, baseScale) {
+  const depth = Math.max(0, maxDepth - (x + y + z));
+  const scale = baseScale * PERSPECTIVE_FACTOR ** (depth * 0.5);
   return [(x - y) * COS30 * scale, ((x + y) * SIN30 - z) * scale];
 }
 
 function classifyFaceRole(normal) {
   const [nx, ny, nz] = normal;
-  if (nz >= nx && nz >= ny && nz > 0.2) return 'top';
+  if (nz >= Math.abs(nx) && nz >= Math.abs(ny) && nz > 0.2) return 'top';
   if (nx - ny >= 0) return 'right';
   return 'left';
 }
 
-function buildCubeFaces(center3d, angleDeg, axis, scale) {
+function buildCubeFaces(center3d, angleDeg, axis, maxDepth, baseScale) {
   const faces = [];
   for (const face of CUBE_FACES) {
     const rNorm = rotatePoint(face.normal, angleDeg, axis);
     const viewDot = rNorm[0] + rNorm[1] + rNorm[2];
-    if (viewDot <= 0.01) continue;
+    if (viewDot <= 0.05) continue;
 
     const points = face.corners.map((corner) => {
       const rCorner = rotatePoint(corner, angleDeg, axis);
@@ -68,7 +70,7 @@ function buildCubeFaces(center3d, angleDeg, axis, scale) {
         center3d[1] + rCorner[1],
         center3d[2] + rCorner[2]
       ];
-      return isoProject(world, scale);
+      return projectVertex(world, maxDepth, baseScale);
     });
     faces.push({ role: classifyFaceRole(rNorm), points, viewDot });
   }
@@ -88,14 +90,40 @@ export function projectVoxels(voxels, { angle = 0, axis = 'vertical', baseScale 
   });
 
   const sorted = sortPainterOrder(rotated);
-  const maxDepth = Math.max(...sorted.map((c) => c.depthSum));
+  const maxDepth = Math.max(...sorted.map((c) => c.depthSum)) + 1.5;
 
   return sorted.map((cube) => {
-    const distFromFront = Math.max(0, maxDepth - cube.depthSum);
-    const scale = baseScale * PERSPECTIVE_FACTOR ** distFromFront;
-    const faces = buildCubeFaces([cube.x, cube.y, cube.z], angle, axis, scale);
-    return { ...cube, scale, faces };
+    const faces = buildCubeFaces([cube.x, cube.y, cube.z], angle, axis, maxDepth, baseScale);
+    const center2d = projectVertex([cube.x, cube.y, cube.z], maxDepth, baseScale);
+    return { ...cube, center2d, faces };
   });
+}
+
+function normalizedCenters(projected) {
+  const xs = projected.map((c) => c.center2d[0]);
+  const ys = projected.map((c) => c.center2d[1]);
+  const cx = (Math.min(...xs) + Math.max(...xs)) / 2;
+  const cy = (Math.min(...ys) + Math.max(...ys)) / 2;
+  return projected.map((c) => [c.center2d[0] - cx, c.center2d[1] - cy]);
+}
+
+function directedHausdorff(ptsA, ptsB) {
+  let maxMin = 0;
+  for (const [ax, ay] of ptsA) {
+    let minD = Infinity;
+    for (const [bx, by] of ptsB) {
+      const d = Math.hypot(ax - bx, ay - by);
+      if (d < minD) minD = d;
+    }
+    if (minD > maxMin) maxMin = minD;
+  }
+  return maxMin;
+}
+
+export function visualDistance(voxelsA, voxelsB, opts = {}) {
+  const ptsA = normalizedCenters(projectVoxels(voxelsA, { baseScale: 20, ...opts }));
+  const ptsB = normalizedCenters(projectVoxels(voxelsB, { baseScale: 20, ...opts }));
+  return Math.max(directedHausdorff(ptsA, ptsB), directedHausdorff(ptsB, ptsA));
 }
 
 export { PERSPECTIVE_FACTOR };

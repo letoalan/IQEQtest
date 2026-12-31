@@ -5,6 +5,7 @@ import {
   rotateVertical180,
   voxelKey
 } from './geometry.js';
+import { visualDistance } from './project.js';
 
 const NEIGHBOR_STEPS = [
   [1, 0, 0],
@@ -35,29 +36,47 @@ function isConnected(voxels) {
   return visited.size === voxels.length;
 }
 
-function buildDetailTrap(targetVoxels, forbiddenSigs) {
+function listDetailCandidates(targetVoxels, forbiddenSigs) {
   const occupied = new Set(targetVoxels.map(voxelKey));
-  const indices = [targetVoxels.length - 1, 0, Math.floor(targetVoxels.length / 2)];
+  const candidates = [];
 
-  for (const idx of indices) {
+  for (let idx = 0; idx < targetVoxels.length; idx += 1) {
     const [x, y, z] = targetVoxels[idx];
     for (const [dx, dy, dz] of NEIGHBOR_STEPS) {
       const moved = [x + dx, y + dy, z + dz];
       if (occupied.has(voxelKey(moved))) continue;
-      const candidate = targetVoxels.map((v, i) => (i === idx ? moved : [...v]));
-      const sig = canonicalSignature(candidate);
-      if (!forbiddenSigs.has(sig) && isConnected(candidate)) {
-        return candidate;
+      const cand = targetVoxels.map((v, i) => (i === idx ? moved : [...v]));
+      const sig = canonicalSignature(cand);
+      if (!forbiddenSigs.has(sig) && isConnected(cand)) {
+        candidates.push(cand);
       }
     }
   }
-  const fallback = targetVoxels.map((v, i) =>
-    i === targetVoxels.length - 1 ? [v[0], v[1], v[2] + 1] : [...v]
-  );
-  return fallback;
+  return candidates;
 }
 
-export function buildSymmetryChoices(baseShape) {
+function buildDetailTrap(targetVoxels, forbiddenSigs, otherChoices, renderOpts) {
+  const candidates = listDetailCandidates(targetVoxels, forbiddenSigs);
+  let best = null;
+  let bestScore = -1;
+
+  for (const cand of candidates) {
+    const minDist = Math.min(
+      ...otherChoices.map((other) => visualDistance(cand, other, renderOpts))
+    );
+    if (minDist > bestScore) {
+      bestScore = minDist;
+      best = cand;
+    }
+  }
+
+  if (best) return best;
+  return targetVoxels.map((v, i) =>
+    i === targetVoxels.length - 1 ? [v[0], v[1], v[2] + 1] : [...v]
+  );
+}
+
+export function buildSymmetryChoices(baseShape, renderOpts = { angle: 20, axis: 'vertical' }) {
   const correct = reflectHorizontal(baseShape);
   const rot180 = rotateVertical180(baseShape);
   const unchanged = baseShape.map((v) => [...v]);
@@ -69,7 +88,7 @@ export function buildSymmetryChoices(baseShape) {
     canonicalSignature(reflectLeftRight(correct))
   ]);
 
-  const detailTrap = buildDetailTrap(correct, forbidden);
+  const detailTrap = buildDetailTrap(correct, forbidden, [correct, rot180, unchanged], renderOpts);
 
   return [
     { kind: 'correct', isCorrect: true, voxels: correct },
@@ -77,4 +96,15 @@ export function buildSymmetryChoices(baseShape) {
     { kind: 'detail-shift-one-cube', isCorrect: false, voxels: detailTrap },
     { kind: 'unchanged', isCorrect: false, voxels: unchanged }
   ];
+}
+
+export function minChoiceVisualDistance(choices, renderOpts) {
+  let minD = Infinity;
+  for (let i = 0; i < choices.length; i += 1) {
+    for (let j = i + 1; j < choices.length; j += 1) {
+      const d = visualDistance(choices[i].voxels, choices[j].voxels, renderOpts);
+      if (d < minD) minD = d;
+    }
+  }
+  return minD;
 }

@@ -1,0 +1,4883 @@
+{
+  "schemaVersion": "2.0.0",
+  "type": "qe-gestion",
+  "count": 92,
+  "items": [
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-001",
+      "domain": "gestion",
+      "context": "travail",
+      "type": "dilemme",
+      "stem": "À 17 h 30, votre responsable vous demande d'intégrer une modification lourde pour demain matin alors que vous avez un engagement familial prévu de longue date. Refuser risque de tendre la relation avant une échéance clé, accepter sacrifie votre soirée.",
+      "instruction": "devrait",
+      "pairedWith": "qe-g-001b",
+      "options": [
+        {
+          "id": "a",
+          "text": "Clarifier le point vital pour demain et livrer le reste tôt dans la matinée.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Accepter d'avancer une heure ce soir pour montrer votre bonne volonté puis rentrer tard.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Refuser sans proposer d'alternative pour marquer une frontière nette sur vos horaires.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Demander l'aide d'un collègue disponible pour partager la charge de ce soir.",
+          "strategy": "social-support",
+          "key": 2
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-001b",
+      "domain": "gestion",
+      "context": "travail",
+      "type": "dilemme",
+      "stem": "En fin de journée, un client interne réclame une refonte urgente d'un support pour le lendemain matin, le soir même d'un dîner important avec des proches. Tout faire ce soir vous épuise, tout reporter peut retarder sa réunion.",
+      "instruction": "feriez",
+      "pairedWith": "qe-g-001",
+      "options": [
+        {
+          "id": "a",
+          "text": "Négocier un format réduit ce soir et envoyer la suite en fin de matinée.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Décaler votre arrivée au dîner d'une heure afin d'absorber une partie du travail demandé.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Répondre sèchement que le délai est irréaliste et fermer votre ordinateur sans négocier.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Vérifier si un collègue peut prendre un relais pour tenir vos deux engagements.",
+          "strategy": "social-support",
+          "key": 2
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-002",
+      "domain": "gestion",
+      "context": "social",
+      "type": "dilemme",
+      "stem": "Un ami proche vous confie qu'il compte démissionner demain sans plan B après une dispute au bureau. Vous sentez qu'il agit sous le coup de la colère, mais il attend surtout que vous souteniez sa décision. Le contredire peut le braquer.",
+      "instruction": "devrait",
+      "pairedWith": "qe-g-002b",
+      "options": [
+        {
+          "id": "a",
+          "text": "Valider son ras-le-bol puis lui suggérer d'attendre quarante-huit heures avant de signer.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Écouter sa colère jusqu'au bout sans trancher ce soir pour préserver son lien de confiance.",
+          "strategy": "social-support",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Approuver son départ immédiat afin qu'il se sente soutenu malgré le risque financier évident.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Lister avec lui les options de repli dès ce soir pour canaliser son énergie vers du concret.",
+          "strategy": "problem-solving",
+          "key": 2
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-002b",
+      "domain": "gestion",
+      "context": "social",
+      "type": "dilemme",
+      "stem": "Votre sœur veut envoyer sur le champ un message de rupture très dur à une amie après un malentendu. Elle vous lit son brouillon en attendant votre accord. Vous craignez qu'elle regrette ses mots une fois la colère retombée.",
+      "instruction": "feriez",
+      "pairedWith": "qe-g-002",
+      "options": [
+        {
+          "id": "a",
+          "text": "Reconnaître sa blessure puis proposer de relire le brouillon demain matin à tête reposée.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Accueillir sa colère sans juger tout en lui laissant la responsabilité finale de son envoi.",
+          "strategy": "social-support",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "L'encourager à envoyer le texte aussitôt pour qu'elle se soulage rapidement de sa tension.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Proposer de reformuler deux phrases clés pour exprimer sa limite sans fermer toute porte.",
+          "strategy": "problem-solving",
+          "key": 2
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-003",
+      "domain": "gestion",
+      "context": "etudes",
+      "type": "dilemme",
+      "stem": "À deux jours d'un rendu collectif, vous découvrez que la partie d'un camarade comporte de nombreuses erreurs. La corriger vous-même garantit la note mais crée du ressentiment ; le lui dire franchement peut le décourager à un moment critique.",
+      "instruction": "devrait",
+      "pairedWith": "qe-g-003b",
+      "options": [
+        {
+          "id": "a",
+          "text": "Signaler les trois points prioritaires avec tact et proposer une courte session à deux.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Corriger les erreurs majeures discrètement pour sauver la note puis en parler après le rendu.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Laisser sa partie en l'état afin que chacun assume sa responsabilité devant le correcteur.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Demander au reste du groupe de relire l'ensemble ensemble pour répartir l'effort final.",
+          "strategy": "social-support",
+          "key": 2
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-003b",
+      "domain": "gestion",
+      "context": "etudes",
+      "type": "dilemme",
+      "stem": "La veille d'une présentation en binôme, les diapositives préparées par votre partenaire manquent de clarté et contiennent deux chiffres faux. Tout refaire seul vous prendra la soirée, mais le critiquer maintenant risque de le crisper demain.",
+      "instruction": "feriez",
+      "pairedWith": "qe-g-003",
+      "options": [
+        {
+          "id": "a",
+          "text": "Proposer un appel bref pour ajuster ensemble les deux chiffres et alléger les titres clés.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Corriger les erreurs factuelles ce soir en le prévenant gentiment afin de sécuriser l'oral.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Garder ses diapositives telles quelles pour éviter toute tension avant votre passage commun.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Faire une répétition rapide à deux afin qu'il repère lui-même les passages moins fluides.",
+          "strategy": "social-support",
+          "key": 2
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-004",
+      "domain": "gestion",
+      "context": "travail",
+      "type": "dilemme",
+      "stem": "En réunion, un collègue reprend votre idée de la veille sans vous citer, et la direction salue sa proposition. Intervenir sur le champ risque de paraître mesquin, vous taire peut vous priver de reconnaissance sur un projet clé.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Compléter l'idée avec un détail concret de votre note d'hier pour marquer votre apport.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Laisser la réunion avancer puis lui exprimer calmement votre gêne en privé juste après.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Couper la parole aussitôt pour rappeler devant la direction que l'idée venait de vous.",
+          "strategy": "catastrophizing",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Ne rien dire cette fois et garder vos prochaines pistes pour vous lors des échanges informels.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-005",
+      "domain": "gestion",
+      "context": "famille",
+      "type": "dilemme",
+      "stem": "Lors d'un séjour en famille, deux proches relancent un débat politique tendu qui a déjà gâché deux repas. Vous voulez préserver l'ambiance sans jouer le gendarme ni donner l'impression de censurer leurs convictions.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Proposer avec humour de garder ce débat pour plus tard afin de profiter du repas commun.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Lancer une question pratique sur la sortie de l'après-midi pour dévier l'attention en douceur.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Quitter la table en silence pour montrer votre agacement face à la tournure du dîner.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Rester neutre et silencieux en laissant la discussion retomber d'elle-même au bout d'un moment.",
+          "strategy": "suppression",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-006",
+      "domain": "gestion",
+      "context": "social",
+      "type": "standard",
+      "stem": "Vous réalisez que vous avez oublié de répondre pendant dix jours au message important d'un ami qui traversait une passe difficile. La honte vous pousse à repousser encore votre réponse, mais le silence risque de le blesser davantage.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Présenter des excuses simples pour ce délai et lui proposer un moment calme pour échanger.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Envoyer un message court chaleureux en prenant de ses nouvelles sans sur-justifier le retard.",
+          "strategy": "social-support",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Attendre une occasion neutre comme son anniversaire afin d'effacer le malaise de cet oubli.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Expliquer longuement votre surcharge récente en espérant atténuer votre propre culpabilité.",
+          "strategy": "rumination",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-007",
+      "domain": "gestion",
+      "context": "travail",
+      "type": "dilemme",
+      "stem": "Un collaborateur que vous appréciez arrive souvent en retard aux points matinaux, ce qui agace discrètement le reste de l'équipe. L'aborder risque de refroidir votre complicité, mais ne rien dire nuit à l'équité du groupe.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Évoquer en privé l'impact des retards et vérifier si un autre horaire conviendrait mieux.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Rappeler l'horaire collectivement en début de semaine sans viser personne individuellement.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Laisser courir tant que son travail reste de qualité afin de préserver votre bonne entente.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Lui demander en tête-à-tête s'il rencontre une contrainte matinale avant de fixer une règle.",
+          "strategy": "social-support",
+          "key": 2
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-008",
+      "domain": "gestion",
+      "context": "etudes",
+      "type": "standard",
+      "stem": "Vous venez de recevoir une note très inférieure à vos attentes sur un devoir dans lequel vous aviez beaucoup investi. Le découragement vous donne envie de décrocher du module, alors que l'examen final compte pour la moitié de la moyenne.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Accueillir la déception puis demander un retour précis sur deux critères à corriger vite.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Mettre la copie de côté deux jours pour souffler avant de la relire avec plus de recul.",
+          "strategy": "reappraisal",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Reporter vos efforts sur d'autres matières en acceptant de valider celle-ci au minimum.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Comparer longuement votre copie à celle des autres pour évaluer si la notation était sévère.",
+          "strategy": "rumination",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-009",
+      "domain": "gestion",
+      "context": "famille",
+      "type": "dilemme",
+      "stem": "Vos parents attendent votre présence à chaque repas dominical, mais votre semaine chargée vous laisse peu de temps pour vous reposer. Dire non les attriste, dire oui à chaque fois nourrit une fatigue qui vous rend irritable chez eux.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Exprimer votre attachement et proposer un rythme d'un dimanche sur deux plus disponible.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Venir un peu moins longtemps certains dimanches pour concilier présence et temps de repos.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Maintenir chaque visite en masquant votre fatigue afin d'éviter toute déception parentale.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "d",
+          "text": "Inventer un imprévu professionnel ponctuel quand le besoin de calme devient trop pressant.",
+          "strategy": "avoidance",
+          "key": 0
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-010",
+      "domain": "gestion",
+      "context": "social",
+      "type": "standard",
+      "stem": "Au sein d'une association, deux bénévoles que vous appréciez entrent en désaccord ouvert sur l'utilisation du budget. Chacun vient vous voir séparément pour obtenir votre appui. Prendre parti risquerait de scinder le petit groupe.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Écouter chaque avis sans trancher seul et proposer un échange sur les critères.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Rester bienveillant envers chacun tout en précisant que le vote collectif tranchera l'option.",
+          "strategy": "reappraisal",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Approuver en privé les arguments de chacun pour éviter de froisser l'un des deux bénévoles.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Vous retirer temporairement de la commission budget le temps que la tension s'apaise seule.",
+          "strategy": "suppression",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-011",
+      "domain": "gestion",
+      "context": "travail",
+      "type": "dilemme",
+      "stem": "Vous repérez une faille discrète dans un rapport déjà validé par votre supérieur et prêt à être envoyé. Le signaler retarde l'envoi et peut l'agacer ; vous taire évite la friction aujourd'hui mais expose l'équipe si le client la voit.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Prévenir votre supérieur en privé en apportant directement la correction prête à intégrer.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Évaluer l'impact réel de la faille avec un pair avant de décider s'il faut bloquer l'envoi.",
+          "strategy": "social-support",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Laisser partir le document tel quel et préparer un correctif seulement en cas de remarque.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Signaler l'écart par écrit en précisant que la validation finale reste sous sa décision.",
+          "strategy": "suppression",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-012",
+      "domain": "gestion",
+      "context": "social",
+      "type": "dilemme",
+      "stem": "Lors d'un dîner, un nouvel invité fait une blague blessante sur le métier d'un de vos amis présents. Un silence gêné s'installe autour de la table. Réagir trop fort fige la soirée, ne rien dire laisse votre ami seul face à la pique.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Recadrer avec calme en valorisant le travail de votre ami puis relancer un sujet ouvert.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Sourire brièvement pour éviter l'escalade puis vérifier en aparté comment va votre ami.",
+          "strategy": "social-support",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Changer de sujet aussitôt sans relever la phrase afin de préserver la légèreté du repas.",
+          "strategy": "avoidance",
+          "key": 1
+        },
+        {
+          "id": "d",
+          "text": "Répondre par une pique similaire envers l'invité pour rétablir un équilibre immédiat.",
+          "strategy": "catastrophizing",
+          "key": 0
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-013",
+      "domain": "gestion",
+      "context": "etudes",
+      "type": "standard",
+      "stem": "Pendant un examen chronométré, vous bloquez cinq minutes sur la première question et sentez votre esprit se vider. L'horloge avance et la peur de tout rater grandit. Il reste encore six exercices à traiter.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Prendre trois respirations lentes et passer à une question accessible pour relancer l'élan.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Noter deux pistes brèves sur le brouillon puis avancer avec un temps fixe par exercice.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Insister sur la première question afin de ne pas laisser un trou dès le début de la copie.",
+          "strategy": "rumination",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Relire tout le sujet en entier une deuxième fois en espérant que le calme revienne vite.",
+          "strategy": "suppression",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-014",
+      "domain": "gestion",
+      "context": "travail",
+      "type": "dilemme",
+      "stem": "Un collègue junior vous demande souvent de vérifier son travail avant chaque envoi, ce qui fragmente vos journées. Vous appréciez son sérieux, mais ce rythme vous empêche d'avancer sur vos propres dossiers prioritaires.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Fixer un créneau court et bâtir ensemble une liste de contrôle pour son autonomie.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Valoriser ses progrès récents et l'inviter à envoyer seul les dossiers simples.",
+          "strategy": "social-support",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Continuer à relire chaque fichier pour garantir la qualité quitte à terminer plus tard.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "d",
+          "text": "Refuser désormais toute relecture afin qu'il apprenne vite à se débrouiller sans filet.",
+          "strategy": "avoidance",
+          "key": 0
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-015",
+      "domain": "gestion",
+      "context": "famille",
+      "type": "standard",
+      "stem": "Vous et votre partenaire avez des approches opposées sur l'organisation du budget vacances. Chaque discussion sur le sujet finit en reproches croisés sur la prudence ou la spontanéité. Le départ approche dans trois semaines.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Définir un plafond commun pour les frais fixes et une enveloppe libre dédiée aux envies.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Écouter ce que chacun cherche à protéger derrière sa vision avant de fixer des chiffres.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Laisser l'autre gérer tout le budget cette année afin d'éviter une nouvelle dispute tendue.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Reporter le calcul précis sur place en espérant que le cadre détendu facilite les choix.",
+          "strategy": "suppression",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-016",
+      "domain": "gestion",
+      "context": "social",
+      "type": "dilemme",
+      "stem": "Vous venez d'être invité à un mariage coûteux à l'étranger par un ancien ami perdu de vue depuis trois ans. Y aller pèse lourdement sur votre budget, mais refuser risque de donner l'impression que cette amitié ne compte plus.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Décliner chaleureusement en évoquant vos contraintes et proposer un dîner à son retour.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Expliquer honnêtement la limite budgétaire tout en envoyant une attention personnalisée.",
+          "strategy": "social-support",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Accepter l'invitation malgré le découvert probable afin de ne pas décevoir votre ancien ami.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "d",
+          "text": "Tarder à répondre jusqu'à la date limite en espérant trouver une excuse plus neutre.",
+          "strategy": "avoidance",
+          "key": 0
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-017",
+      "domain": "gestion",
+      "context": "travail",
+      "type": "standard",
+      "stem": "Après une présentation en demi-teinte, vous ressassez la même phrase maladroite toute la soirée alors que les participants ont validé l'essentiel du projet. Cette boucle mentale entame votre sommeil et votre confiance pour demain.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Noter un point concret à améliorer la prochaine fois puis consacrer la soirée à autre chose.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Demander un retour rapide à un collègue de confiance demain afin de vérifier l'impact réel.",
+          "strategy": "social-support",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Rejouer mentalement la scène jusqu'à trouver la réplique idéale que vous auriez dû dire.",
+          "strategy": "rumination",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Chasser la pensée par un écran tardif sans reconnaître votre besoin de repos cette nuit.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-018",
+      "domain": "gestion",
+      "context": "etudes",
+      "type": "dilemme",
+      "stem": "Un camarade en difficulté vous demande de lui prêter votre devoir terminé « juste pour voir la structure » la veille du rendu. Refuser peut sembler peu solidaire, mais accepter expose vos deux copies à un risque de plagiat.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Refuser d'envoyer le texte fini mais proposer trente minutes pour revoir son plan ensemble.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Partager seulement les titres de vos grandes parties tout en expliquant la règle de l'école.",
+          "strategy": "social-support",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Envoyer votre fichier en lui faisant promettre de reformuler chaque phrase à sa manière.",
+          "strategy": "suppression",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Ne pas ouvrir son message avant le rendu afin d'éviter un refus direct inconfortable.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-019",
+      "domain": "gestion",
+      "context": "famille",
+      "type": "standard",
+      "stem": "Un membre de votre famille critique régulièrement votre manière d'organiser votre vie quotidienne devant d'autres proches. Ces remarques vous irritent et vous hésitez entre répondre vivement ou couper court aux visites.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Exprimer en privé que ses conseils répétés vous pèsent et demander un échange plus neutre.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Répondre par une formule calme et constante qui clôt le sujet sans entrer dans le débat.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Encaisser sans réagir devant tout le monde puis espacer les visites sans rien expliquer.",
+          "strategy": "avoidance",
+          "key": 1
+        },
+        {
+          "id": "d",
+          "text": "Relever ses propres contradictions devant la table afin qu'il ressente la même gêne.",
+          "strategy": "catastrophizing",
+          "key": 0
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-020",
+      "domain": "gestion",
+      "context": "travail",
+      "type": "dilemme",
+      "stem": "Lors d'un changement d'outil, une collègue expérimentée s'emporte contre le nouveau système devant l'équipe et freine la transition. La contredire frontalement durcit sa posture, mais laisser la grogne s'installer ralentit tout le service.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Reconnaître les vrais défauts de l'outil puis l'associer à la liste des ajustements utiles.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Prendre un temps calme avec elle après la réunion pour écouter ce qui gêne son travail.",
+          "strategy": "social-support",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Rappeler sèchement devant l'équipe que la décision vient de la direction et ne se discute pas.",
+          "strategy": "suppression",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Laisser passer son coup de colère sans répondre afin de terminer la réunion à l'heure.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-001-v2",
+      "domain": "gestion",
+      "context": "etudes",
+      "type": "dilemme",
+      "stem": "En fin de semaine, dans un climat déjà chargé : à 17 h 30, votre responsable vous demande d'intégrer une modification lourde pour demain matin alors que vous avez un engagement familial prévu de longue date. Refuser risque de tendre la relation avant une échéance clé, accepter sacrifie votre soirée.",
+      "instruction": "devrait",
+      "pairedWith": "qe-g-001b-v2",
+      "options": [
+        {
+          "id": "a",
+          "text": "Clarifier le point vital pour demain et livrer le reste tôt dans la matinée.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Accepter d'avancer une heure ce soir pour montrer votre bonne volonté puis rentrer tard.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Refuser sans proposer d'alternative pour marquer une frontière nette sur vos horaires.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Demander l'aide d'un collègue disponible pour partager la charge de ce soir.",
+          "strategy": "social-support",
+          "key": 2
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-001b-v2",
+      "domain": "gestion",
+      "context": "etudes",
+      "type": "dilemme",
+      "stem": "En fin de semaine, dans un climat déjà chargé : en fin de journée, un client interne réclame une refonte urgente d'un support pour le lendemain matin, le soir même d'un dîner important avec des proches. Tout faire ce soir vous épuise, tout reporter peut retarder sa réunion.",
+      "instruction": "feriez",
+      "pairedWith": "qe-g-001-v2",
+      "options": [
+        {
+          "id": "a",
+          "text": "Négocier un format réduit ce soir et envoyer la suite en fin de matinée.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Décaler votre arrivée au dîner d'une heure afin d'absorber une partie du travail demandé.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Répondre sèchement que le délai est irréaliste et fermer votre ordinateur sans négocier.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Vérifier si un collègue peut prendre un relais pour tenir vos deux engagements.",
+          "strategy": "social-support",
+          "key": 2
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-002-v2",
+      "domain": "gestion",
+      "context": "travail",
+      "type": "dilemme",
+      "stem": "En fin de semaine, dans un climat déjà chargé : un ami proche vous confie qu'il compte démissionner demain sans plan B après une dispute au bureau. Vous sentez qu'il agit sous le coup de la colère, mais il attend surtout que vous souteniez sa décision. Le contredire peut le braquer.",
+      "instruction": "devrait",
+      "pairedWith": "qe-g-002b-v2",
+      "options": [
+        {
+          "id": "a",
+          "text": "Valider son ras-le-bol puis lui suggérer d'attendre quarante-huit heures avant de signer.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Écouter sa colère jusqu'au bout sans trancher ce soir pour préserver son lien de confiance.",
+          "strategy": "social-support",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Approuver son départ immédiat afin qu'il se sente soutenu malgré le risque financier évident.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Lister avec lui les options de repli dès ce soir pour canaliser son énergie vers du concret.",
+          "strategy": "problem-solving",
+          "key": 2
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-002b-v2",
+      "domain": "gestion",
+      "context": "travail",
+      "type": "dilemme",
+      "stem": "En fin de semaine, dans un climat déjà chargé : votre sœur veut envoyer sur le champ un message de rupture très dur à une amie après un malentendu. Elle vous lit son brouillon en attendant votre accord. Vous craignez qu'elle regrette ses mots une fois la colère retombée.",
+      "instruction": "feriez",
+      "pairedWith": "qe-g-002-v2",
+      "options": [
+        {
+          "id": "a",
+          "text": "Reconnaître sa blessure puis proposer de relire le brouillon demain matin à tête reposée.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Accueillir sa colère sans juger tout en lui laissant la responsabilité finale de son envoi.",
+          "strategy": "social-support",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "L'encourager à envoyer le texte aussitôt pour qu'elle se soulage rapidement de sa tension.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Proposer de reformuler deux phrases clés pour exprimer sa limite sans fermer toute porte.",
+          "strategy": "problem-solving",
+          "key": 2
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-003-v2",
+      "domain": "gestion",
+      "context": "famille",
+      "type": "dilemme",
+      "stem": "En fin de semaine, dans un climat déjà chargé : à deux jours d'un rendu collectif, vous découvrez que la partie d'un camarade comporte de nombreuses erreurs. La corriger vous-même garantit la note mais crée du ressentiment ; le lui dire franchement peut le décourager à un moment critique.",
+      "instruction": "devrait",
+      "pairedWith": "qe-g-003b-v2",
+      "options": [
+        {
+          "id": "a",
+          "text": "Signaler les trois points prioritaires avec tact et proposer une courte session à deux.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Corriger les erreurs majeures discrètement pour sauver la note puis en parler après le rendu.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Laisser sa partie en l'état afin que chacun assume sa responsabilité devant le correcteur.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Demander au reste du groupe de relire l'ensemble ensemble pour répartir l'effort final.",
+          "strategy": "social-support",
+          "key": 2
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-003b-v2",
+      "domain": "gestion",
+      "context": "famille",
+      "type": "dilemme",
+      "stem": "En fin de semaine, dans un climat déjà chargé : la veille d'une présentation en binôme, les diapositives préparées par votre partenaire manquent de clarté et contiennent deux chiffres faux. Tout refaire seul vous prendra la soirée, mais le critiquer maintenant risque de le crisper demain.",
+      "instruction": "feriez",
+      "pairedWith": "qe-g-003-v2",
+      "options": [
+        {
+          "id": "a",
+          "text": "Proposer un appel bref pour ajuster ensemble les deux chiffres et alléger les titres clés.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Corriger les erreurs factuelles ce soir en le prévenant gentiment afin de sécuriser l'oral.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Garder ses diapositives telles quelles pour éviter toute tension avant votre passage commun.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Faire une répétition rapide à deux afin qu'il repère lui-même les passages moins fluides.",
+          "strategy": "social-support",
+          "key": 2
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-004-v2",
+      "domain": "gestion",
+      "context": "etudes",
+      "type": "dilemme",
+      "stem": "En fin de semaine, dans un climat déjà chargé : en réunion, un collègue reprend votre idée de la veille sans vous citer, et la direction salue sa proposition. Intervenir sur le champ risque de paraître mesquin, vous taire peut vous priver de reconnaissance sur un projet clé.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Compléter l'idée avec un détail concret de votre note d'hier pour marquer votre apport.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Laisser la réunion avancer puis lui exprimer calmement votre gêne en privé juste après.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Couper la parole aussitôt pour rappeler devant la direction que l'idée venait de vous.",
+          "strategy": "catastrophizing",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Ne rien dire cette fois et garder vos prochaines pistes pour vous lors des échanges informels.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-005-v2",
+      "domain": "gestion",
+      "context": "social",
+      "type": "dilemme",
+      "stem": "En fin de semaine, dans un climat déjà chargé : lors d'un séjour en famille, deux proches relancent un débat politique tendu qui a déjà gâché deux repas. Vous voulez préserver l'ambiance sans jouer le gendarme ni donner l'impression de censurer leurs convictions.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Proposer avec humour de garder ce débat pour plus tard afin de profiter du repas commun.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Lancer une question pratique sur la sortie de l'après-midi pour dévier l'attention en douceur.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Quitter la table en silence pour montrer votre agacement face à la tournure du dîner.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Rester neutre et silencieux en laissant la discussion retomber d'elle-même au bout d'un moment.",
+          "strategy": "suppression",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-006-v2",
+      "domain": "gestion",
+      "context": "travail",
+      "type": "standard",
+      "stem": "En fin de semaine, dans un climat déjà chargé : vous réalisez que vous avez oublié de répondre pendant dix jours au message important d'un ami qui traversait une passe difficile. La honte vous pousse à repousser encore votre réponse, mais le silence risque de le blesser davantage.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Présenter des excuses simples pour ce délai et lui proposer un moment calme pour échanger.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Envoyer un message court chaleureux en prenant de ses nouvelles sans sur-justifier le retard.",
+          "strategy": "social-support",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Attendre une occasion neutre comme son anniversaire afin d'effacer le malaise de cet oubli.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Expliquer longuement votre surcharge récente en espérant atténuer votre propre culpabilité.",
+          "strategy": "rumination",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-007-v2",
+      "domain": "gestion",
+      "context": "etudes",
+      "type": "dilemme",
+      "stem": "En fin de semaine, dans un climat déjà chargé : un collaborateur que vous appréciez arrive souvent en retard aux points matinaux, ce qui agace discrètement le reste de l'équipe. L'aborder risque de refroidir votre complicité, mais ne rien dire nuit à l'équité du groupe.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Évoquer en privé l'impact des retards et vérifier si un autre horaire conviendrait mieux.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Rappeler l'horaire collectivement en début de semaine sans viser personne individuellement.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Laisser courir tant que son travail reste de qualité afin de préserver votre bonne entente.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Lui demander en tête-à-tête s'il rencontre une contrainte matinale avant de fixer une règle.",
+          "strategy": "social-support",
+          "key": 2
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-008-v2",
+      "domain": "gestion",
+      "context": "famille",
+      "type": "standard",
+      "stem": "En fin de semaine, dans un climat déjà chargé : vous venez de recevoir une note très inférieure à vos attentes sur un devoir dans lequel vous aviez beaucoup investi. Le découragement vous donne envie de décrocher du module, alors que l'examen final compte pour la moitié de la moyenne.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Accueillir la déception puis demander un retour précis sur deux critères à corriger vite.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Mettre la copie de côté deux jours pour souffler avant de la relire avec plus de recul.",
+          "strategy": "reappraisal",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Reporter vos efforts sur d'autres matières en acceptant de valider celle-ci au minimum.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Comparer longuement votre copie à celle des autres pour évaluer si la notation était sévère.",
+          "strategy": "rumination",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-009-v2",
+      "domain": "gestion",
+      "context": "social",
+      "type": "dilemme",
+      "stem": "En fin de semaine, dans un climat déjà chargé : vos parents attendent votre présence à chaque repas dominical, mais votre semaine chargée vous laisse peu de temps pour vous reposer. Dire non les attriste, dire oui à chaque fois nourrit une fatigue qui vous rend irritable chez eux.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Exprimer votre attachement et proposer un rythme d'un dimanche sur deux plus disponible.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Venir un peu moins longtemps certains dimanches pour concilier présence et temps de repos.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Maintenir chaque visite en masquant votre fatigue afin d'éviter toute déception parentale.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "d",
+          "text": "Inventer un imprévu professionnel ponctuel quand le besoin de calme devient trop pressant.",
+          "strategy": "avoidance",
+          "key": 0
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-010-v2",
+      "domain": "gestion",
+      "context": "travail",
+      "type": "standard",
+      "stem": "En fin de semaine, dans un climat déjà chargé : au sein d'une association, deux bénévoles que vous appréciez entrent en désaccord ouvert sur l'utilisation du budget. Chacun vient vous voir séparément pour obtenir votre appui. Prendre parti risquerait de scinder le petit groupe.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Écouter chaque avis sans trancher seul et proposer un échange sur les critères.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Rester bienveillant envers chacun tout en précisant que le vote collectif tranchera l'option.",
+          "strategy": "reappraisal",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Approuver en privé les arguments de chacun pour éviter de froisser l'un des deux bénévoles.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Vous retirer temporairement de la commission budget le temps que la tension s'apaise seule.",
+          "strategy": "suppression",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-011-v2",
+      "domain": "gestion",
+      "context": "etudes",
+      "type": "dilemme",
+      "stem": "En fin de semaine, dans un climat déjà chargé : vous repérez une faille discrète dans un rapport déjà validé par votre supérieur et prêt à être envoyé. Le signaler retarde l'envoi et peut l'agacer ; vous taire évite la friction aujourd'hui mais expose l'équipe si le client la voit.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Prévenir votre supérieur en privé en apportant directement la correction prête à intégrer.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Évaluer l'impact réel de la faille avec un pair avant de décider s'il faut bloquer l'envoi.",
+          "strategy": "social-support",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Laisser partir le document tel quel et préparer un correctif seulement en cas de remarque.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Signaler l'écart par écrit en précisant que la validation finale reste sous sa décision.",
+          "strategy": "suppression",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-012-v2",
+      "domain": "gestion",
+      "context": "travail",
+      "type": "dilemme",
+      "stem": "En fin de semaine, dans un climat déjà chargé : lors d'un dîner, un nouvel invité fait une blague blessante sur le métier d'un de vos amis présents. Un silence gêné s'installe autour de la table. Réagir trop fort fige la soirée, ne rien dire laisse votre ami seul face à la pique.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Recadrer avec calme en valorisant le travail de votre ami puis relancer un sujet ouvert.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Sourire brièvement pour éviter l'escalade puis vérifier en aparté comment va votre ami.",
+          "strategy": "social-support",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Changer de sujet aussitôt sans relever la phrase afin de préserver la légèreté du repas.",
+          "strategy": "avoidance",
+          "key": 1
+        },
+        {
+          "id": "d",
+          "text": "Répondre par une pique similaire envers l'invité pour rétablir un équilibre immédiat.",
+          "strategy": "catastrophizing",
+          "key": 0
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-013-v2",
+      "domain": "gestion",
+      "context": "famille",
+      "type": "standard",
+      "stem": "En fin de semaine, dans un climat déjà chargé : pendant un examen chronométré, vous bloquez cinq minutes sur la première question et sentez votre esprit se vider. L'horloge avance et la peur de tout rater grandit. Il reste encore six exercices à traiter.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Prendre trois respirations lentes et passer à une question accessible pour relancer l'élan.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Noter deux pistes brèves sur le brouillon puis avancer avec un temps fixe par exercice.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Insister sur la première question afin de ne pas laisser un trou dès le début de la copie.",
+          "strategy": "rumination",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Relire tout le sujet en entier une deuxième fois en espérant que le calme revienne vite.",
+          "strategy": "suppression",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-014-v2",
+      "domain": "gestion",
+      "context": "etudes",
+      "type": "dilemme",
+      "stem": "En fin de semaine, dans un climat déjà chargé : un collègue junior vous demande souvent de vérifier son travail avant chaque envoi, ce qui fragmente vos journées. Vous appréciez son sérieux, mais ce rythme vous empêche d'avancer sur vos propres dossiers prioritaires.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Fixer un créneau court et bâtir ensemble une liste de contrôle pour son autonomie.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Valoriser ses progrès récents et l'inviter à envoyer seul les dossiers simples.",
+          "strategy": "social-support",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Continuer à relire chaque fichier pour garantir la qualité quitte à terminer plus tard.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "d",
+          "text": "Refuser désormais toute relecture afin qu'il apprenne vite à se débrouiller sans filet.",
+          "strategy": "avoidance",
+          "key": 0
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-015-v2",
+      "domain": "gestion",
+      "context": "social",
+      "type": "standard",
+      "stem": "En fin de semaine, dans un climat déjà chargé : vous et votre partenaire avez des approches opposées sur l'organisation du budget vacances. Chaque discussion sur le sujet finit en reproches croisés sur la prudence ou la spontanéité. Le départ approche dans trois semaines.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Définir un plafond commun pour les frais fixes et une enveloppe libre dédiée aux envies.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Écouter ce que chacun cherche à protéger derrière sa vision avant de fixer des chiffres.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Laisser l'autre gérer tout le budget cette année afin d'éviter une nouvelle dispute tendue.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Reporter le calcul précis sur place en espérant que le cadre détendu facilite les choix.",
+          "strategy": "suppression",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-016-v2",
+      "domain": "gestion",
+      "context": "travail",
+      "type": "dilemme",
+      "stem": "En fin de semaine, dans un climat déjà chargé : vous venez d'être invité à un mariage coûteux à l'étranger par un ancien ami perdu de vue depuis trois ans. Y aller pèse lourdement sur votre budget, mais refuser risque de donner l'impression que cette amitié ne compte plus.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Décliner chaleureusement en évoquant vos contraintes et proposer un dîner à son retour.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Expliquer honnêtement la limite budgétaire tout en envoyant une attention personnalisée.",
+          "strategy": "social-support",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Accepter l'invitation malgré le découvert probable afin de ne pas décevoir votre ancien ami.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "d",
+          "text": "Tarder à répondre jusqu'à la date limite en espérant trouver une excuse plus neutre.",
+          "strategy": "avoidance",
+          "key": 0
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-017-v2",
+      "domain": "gestion",
+      "context": "etudes",
+      "type": "standard",
+      "stem": "En fin de semaine, dans un climat déjà chargé : après une présentation en demi-teinte, vous ressassez la même phrase maladroite toute la soirée alors que les participants ont validé l'essentiel du projet. Cette boucle mentale entame votre sommeil et votre confiance pour demain.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Noter un point concret à améliorer la prochaine fois puis consacrer la soirée à autre chose.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Demander un retour rapide à un collègue de confiance demain afin de vérifier l'impact réel.",
+          "strategy": "social-support",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Rejouer mentalement la scène jusqu'à trouver la réplique idéale que vous auriez dû dire.",
+          "strategy": "rumination",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Chasser la pensée par un écran tardif sans reconnaître votre besoin de repos cette nuit.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-018-v2",
+      "domain": "gestion",
+      "context": "famille",
+      "type": "dilemme",
+      "stem": "En fin de semaine, dans un climat déjà chargé : un camarade en difficulté vous demande de lui prêter votre devoir terminé « juste pour voir la structure » la veille du rendu. Refuser peut sembler peu solidaire, mais accepter expose vos deux copies à un risque de plagiat.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Refuser d'envoyer le texte fini mais proposer trente minutes pour revoir son plan ensemble.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Partager seulement les titres de vos grandes parties tout en expliquant la règle de l'école.",
+          "strategy": "social-support",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Envoyer votre fichier en lui faisant promettre de reformuler chaque phrase à sa manière.",
+          "strategy": "suppression",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Ne pas ouvrir son message avant le rendu afin d'éviter un refus direct inconfortable.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-019-v2",
+      "domain": "gestion",
+      "context": "social",
+      "type": "standard",
+      "stem": "En fin de semaine, dans un climat déjà chargé : un membre de votre famille critique régulièrement votre manière d'organiser votre vie quotidienne devant d'autres proches. Ces remarques vous irritent et vous hésitez entre répondre vivement ou couper court aux visites.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Exprimer en privé que ses conseils répétés vous pèsent et demander un échange plus neutre.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Répondre par une formule calme et constante qui clôt le sujet sans entrer dans le débat.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Encaisser sans réagir devant tout le monde puis espacer les visites sans rien expliquer.",
+          "strategy": "avoidance",
+          "key": 1
+        },
+        {
+          "id": "d",
+          "text": "Relever ses propres contradictions devant la table afin qu'il ressente la même gêne.",
+          "strategy": "catastrophizing",
+          "key": 0
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-020-v2",
+      "domain": "gestion",
+      "context": "etudes",
+      "type": "dilemme",
+      "stem": "En fin de semaine, dans un climat déjà chargé : lors d'un changement d'outil, une collègue expérimentée s'emporte contre le nouveau système devant l'équipe et freine la transition. La contredire frontalement durcit sa posture, mais laisser la grogne s'installer ralentit tout le service.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Reconnaître les vrais défauts de l'outil puis l'associer à la liste des ajustements utiles.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Prendre un temps calme avec elle après la réunion pour écouter ce qui gêne son travail.",
+          "strategy": "social-support",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Rappeler sèchement devant l'équipe que la décision vient de la direction et ne se discute pas.",
+          "strategy": "suppression",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Laisser passer son coup de colère sans répondre afin de terminer la réunion à l'heure.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-001-v3",
+      "domain": "gestion",
+      "context": "famille",
+      "type": "dilemme",
+      "stem": "Alors que plusieurs personnes observent la scène : à 17 h 30, votre responsable vous demande d'intégrer une modification lourde pour demain matin alors que vous avez un engagement familial prévu de longue date. Refuser risque de tendre la relation avant une échéance clé, accepter sacrifie votre soirée.",
+      "instruction": "devrait",
+      "pairedWith": "qe-g-001b-v3",
+      "options": [
+        {
+          "id": "a",
+          "text": "Clarifier le point vital pour demain et livrer le reste tôt dans la matinée.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Accepter d'avancer une heure ce soir pour montrer votre bonne volonté puis rentrer tard.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Refuser sans proposer d'alternative pour marquer une frontière nette sur vos horaires.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Demander l'aide d'un collègue disponible pour partager la charge de ce soir.",
+          "strategy": "social-support",
+          "key": 2
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-001b-v3",
+      "domain": "gestion",
+      "context": "famille",
+      "type": "dilemme",
+      "stem": "Alors que plusieurs personnes observent la scène : en fin de journée, un client interne réclame une refonte urgente d'un support pour le lendemain matin, le soir même d'un dîner important avec des proches. Tout faire ce soir vous épuise, tout reporter peut retarder sa réunion.",
+      "instruction": "feriez",
+      "pairedWith": "qe-g-001-v3",
+      "options": [
+        {
+          "id": "a",
+          "text": "Négocier un format réduit ce soir et envoyer la suite en fin de matinée.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Décaler votre arrivée au dîner d'une heure afin d'absorber une partie du travail demandé.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Répondre sèchement que le délai est irréaliste et fermer votre ordinateur sans négocier.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Vérifier si un collègue peut prendre un relais pour tenir vos deux engagements.",
+          "strategy": "social-support",
+          "key": 2
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-002-v3",
+      "domain": "gestion",
+      "context": "etudes",
+      "type": "dilemme",
+      "stem": "Alors que plusieurs personnes observent la scène : un ami proche vous confie qu'il compte démissionner demain sans plan B après une dispute au bureau. Vous sentez qu'il agit sous le coup de la colère, mais il attend surtout que vous souteniez sa décision. Le contredire peut le braquer.",
+      "instruction": "devrait",
+      "pairedWith": "qe-g-002b-v3",
+      "options": [
+        {
+          "id": "a",
+          "text": "Valider son ras-le-bol puis lui suggérer d'attendre quarante-huit heures avant de signer.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Écouter sa colère jusqu'au bout sans trancher ce soir pour préserver son lien de confiance.",
+          "strategy": "social-support",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Approuver son départ immédiat afin qu'il se sente soutenu malgré le risque financier évident.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Lister avec lui les options de repli dès ce soir pour canaliser son énergie vers du concret.",
+          "strategy": "problem-solving",
+          "key": 2
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-002b-v3",
+      "domain": "gestion",
+      "context": "etudes",
+      "type": "dilemme",
+      "stem": "Alors que plusieurs personnes observent la scène : votre sœur veut envoyer sur le champ un message de rupture très dur à une amie après un malentendu. Elle vous lit son brouillon en attendant votre accord. Vous craignez qu'elle regrette ses mots une fois la colère retombée.",
+      "instruction": "feriez",
+      "pairedWith": "qe-g-002-v3",
+      "options": [
+        {
+          "id": "a",
+          "text": "Reconnaître sa blessure puis proposer de relire le brouillon demain matin à tête reposée.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Accueillir sa colère sans juger tout en lui laissant la responsabilité finale de son envoi.",
+          "strategy": "social-support",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "L'encourager à envoyer le texte aussitôt pour qu'elle se soulage rapidement de sa tension.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Proposer de reformuler deux phrases clés pour exprimer sa limite sans fermer toute porte.",
+          "strategy": "problem-solving",
+          "key": 2
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-003-v3",
+      "domain": "gestion",
+      "context": "social",
+      "type": "dilemme",
+      "stem": "Alors que plusieurs personnes observent la scène : à deux jours d'un rendu collectif, vous découvrez que la partie d'un camarade comporte de nombreuses erreurs. La corriger vous-même garantit la note mais crée du ressentiment ; le lui dire franchement peut le décourager à un moment critique.",
+      "instruction": "devrait",
+      "pairedWith": "qe-g-003b-v3",
+      "options": [
+        {
+          "id": "a",
+          "text": "Signaler les trois points prioritaires avec tact et proposer une courte session à deux.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Corriger les erreurs majeures discrètement pour sauver la note puis en parler après le rendu.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Laisser sa partie en l'état afin que chacun assume sa responsabilité devant le correcteur.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Demander au reste du groupe de relire l'ensemble ensemble pour répartir l'effort final.",
+          "strategy": "social-support",
+          "key": 2
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-003b-v3",
+      "domain": "gestion",
+      "context": "social",
+      "type": "dilemme",
+      "stem": "Alors que plusieurs personnes observent la scène : la veille d'une présentation en binôme, les diapositives préparées par votre partenaire manquent de clarté et contiennent deux chiffres faux. Tout refaire seul vous prendra la soirée, mais le critiquer maintenant risque de le crisper demain.",
+      "instruction": "feriez",
+      "pairedWith": "qe-g-003-v3",
+      "options": [
+        {
+          "id": "a",
+          "text": "Proposer un appel bref pour ajuster ensemble les deux chiffres et alléger les titres clés.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Corriger les erreurs factuelles ce soir en le prévenant gentiment afin de sécuriser l'oral.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Garder ses diapositives telles quelles pour éviter toute tension avant votre passage commun.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Faire une répétition rapide à deux afin qu'il repère lui-même les passages moins fluides.",
+          "strategy": "social-support",
+          "key": 2
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-004-v3",
+      "domain": "gestion",
+      "context": "famille",
+      "type": "dilemme",
+      "stem": "Alors que plusieurs personnes observent la scène : en réunion, un collègue reprend votre idée de la veille sans vous citer, et la direction salue sa proposition. Intervenir sur le champ risque de paraître mesquin, vous taire peut vous priver de reconnaissance sur un projet clé.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Compléter l'idée avec un détail concret de votre note d'hier pour marquer votre apport.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Laisser la réunion avancer puis lui exprimer calmement votre gêne en privé juste après.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Couper la parole aussitôt pour rappeler devant la direction que l'idée venait de vous.",
+          "strategy": "catastrophizing",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Ne rien dire cette fois et garder vos prochaines pistes pour vous lors des échanges informels.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-005-v3",
+      "domain": "gestion",
+      "context": "travail",
+      "type": "dilemme",
+      "stem": "Alors que plusieurs personnes observent la scène : lors d'un séjour en famille, deux proches relancent un débat politique tendu qui a déjà gâché deux repas. Vous voulez préserver l'ambiance sans jouer le gendarme ni donner l'impression de censurer leurs convictions.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Proposer avec humour de garder ce débat pour plus tard afin de profiter du repas commun.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Lancer une question pratique sur la sortie de l'après-midi pour dévier l'attention en douceur.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Quitter la table en silence pour montrer votre agacement face à la tournure du dîner.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Rester neutre et silencieux en laissant la discussion retomber d'elle-même au bout d'un moment.",
+          "strategy": "suppression",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-006-v3",
+      "domain": "gestion",
+      "context": "etudes",
+      "type": "standard",
+      "stem": "Alors que plusieurs personnes observent la scène : vous réalisez que vous avez oublié de répondre pendant dix jours au message important d'un ami qui traversait une passe difficile. La honte vous pousse à repousser encore votre réponse, mais le silence risque de le blesser davantage.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Présenter des excuses simples pour ce délai et lui proposer un moment calme pour échanger.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Envoyer un message court chaleureux en prenant de ses nouvelles sans sur-justifier le retard.",
+          "strategy": "social-support",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Attendre une occasion neutre comme son anniversaire afin d'effacer le malaise de cet oubli.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Expliquer longuement votre surcharge récente en espérant atténuer votre propre culpabilité.",
+          "strategy": "rumination",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-007-v3",
+      "domain": "gestion",
+      "context": "famille",
+      "type": "dilemme",
+      "stem": "Alors que plusieurs personnes observent la scène : un collaborateur que vous appréciez arrive souvent en retard aux points matinaux, ce qui agace discrètement le reste de l'équipe. L'aborder risque de refroidir votre complicité, mais ne rien dire nuit à l'équité du groupe.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Évoquer en privé l'impact des retards et vérifier si un autre horaire conviendrait mieux.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Rappeler l'horaire collectivement en début de semaine sans viser personne individuellement.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Laisser courir tant que son travail reste de qualité afin de préserver votre bonne entente.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Lui demander en tête-à-tête s'il rencontre une contrainte matinale avant de fixer une règle.",
+          "strategy": "social-support",
+          "key": 2
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-008-v3",
+      "domain": "gestion",
+      "context": "social",
+      "type": "standard",
+      "stem": "Alors que plusieurs personnes observent la scène : vous venez de recevoir une note très inférieure à vos attentes sur un devoir dans lequel vous aviez beaucoup investi. Le découragement vous donne envie de décrocher du module, alors que l'examen final compte pour la moitié de la moyenne.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Accueillir la déception puis demander un retour précis sur deux critères à corriger vite.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Mettre la copie de côté deux jours pour souffler avant de la relire avec plus de recul.",
+          "strategy": "reappraisal",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Reporter vos efforts sur d'autres matières en acceptant de valider celle-ci au minimum.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Comparer longuement votre copie à celle des autres pour évaluer si la notation était sévère.",
+          "strategy": "rumination",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-009-v3",
+      "domain": "gestion",
+      "context": "travail",
+      "type": "dilemme",
+      "stem": "Alors que plusieurs personnes observent la scène : vos parents attendent votre présence à chaque repas dominical, mais votre semaine chargée vous laisse peu de temps pour vous reposer. Dire non les attriste, dire oui à chaque fois nourrit une fatigue qui vous rend irritable chez eux.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Exprimer votre attachement et proposer un rythme d'un dimanche sur deux plus disponible.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Venir un peu moins longtemps certains dimanches pour concilier présence et temps de repos.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Maintenir chaque visite en masquant votre fatigue afin d'éviter toute déception parentale.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "d",
+          "text": "Inventer un imprévu professionnel ponctuel quand le besoin de calme devient trop pressant.",
+          "strategy": "avoidance",
+          "key": 0
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-010-v3",
+      "domain": "gestion",
+      "context": "etudes",
+      "type": "standard",
+      "stem": "Alors que plusieurs personnes observent la scène : au sein d'une association, deux bénévoles que vous appréciez entrent en désaccord ouvert sur l'utilisation du budget. Chacun vient vous voir séparément pour obtenir votre appui. Prendre parti risquerait de scinder le petit groupe.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Écouter chaque avis sans trancher seul et proposer un échange sur les critères.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Rester bienveillant envers chacun tout en précisant que le vote collectif tranchera l'option.",
+          "strategy": "reappraisal",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Approuver en privé les arguments de chacun pour éviter de froisser l'un des deux bénévoles.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Vous retirer temporairement de la commission budget le temps que la tension s'apaise seule.",
+          "strategy": "suppression",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-011-v3",
+      "domain": "gestion",
+      "context": "famille",
+      "type": "dilemme",
+      "stem": "Alors que plusieurs personnes observent la scène : vous repérez une faille discrète dans un rapport déjà validé par votre supérieur et prêt à être envoyé. Le signaler retarde l'envoi et peut l'agacer ; vous taire évite la friction aujourd'hui mais expose l'équipe si le client la voit.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Prévenir votre supérieur en privé en apportant directement la correction prête à intégrer.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Évaluer l'impact réel de la faille avec un pair avant de décider s'il faut bloquer l'envoi.",
+          "strategy": "social-support",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Laisser partir le document tel quel et préparer un correctif seulement en cas de remarque.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Signaler l'écart par écrit en précisant que la validation finale reste sous sa décision.",
+          "strategy": "suppression",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-012-v3",
+      "domain": "gestion",
+      "context": "etudes",
+      "type": "dilemme",
+      "stem": "Alors que plusieurs personnes observent la scène : lors d'un dîner, un nouvel invité fait une blague blessante sur le métier d'un de vos amis présents. Un silence gêné s'installe autour de la table. Réagir trop fort fige la soirée, ne rien dire laisse votre ami seul face à la pique.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Recadrer avec calme en valorisant le travail de votre ami puis relancer un sujet ouvert.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Sourire brièvement pour éviter l'escalade puis vérifier en aparté comment va votre ami.",
+          "strategy": "social-support",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Changer de sujet aussitôt sans relever la phrase afin de préserver la légèreté du repas.",
+          "strategy": "avoidance",
+          "key": 1
+        },
+        {
+          "id": "d",
+          "text": "Répondre par une pique similaire envers l'invité pour rétablir un équilibre immédiat.",
+          "strategy": "catastrophizing",
+          "key": 0
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-013-v3",
+      "domain": "gestion",
+      "context": "social",
+      "type": "standard",
+      "stem": "Alors que plusieurs personnes observent la scène : pendant un examen chronométré, vous bloquez cinq minutes sur la première question et sentez votre esprit se vider. L'horloge avance et la peur de tout rater grandit. Il reste encore six exercices à traiter.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Prendre trois respirations lentes et passer à une question accessible pour relancer l'élan.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Noter deux pistes brèves sur le brouillon puis avancer avec un temps fixe par exercice.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Insister sur la première question afin de ne pas laisser un trou dès le début de la copie.",
+          "strategy": "rumination",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Relire tout le sujet en entier une deuxième fois en espérant que le calme revienne vite.",
+          "strategy": "suppression",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-014-v3",
+      "domain": "gestion",
+      "context": "famille",
+      "type": "dilemme",
+      "stem": "Alors que plusieurs personnes observent la scène : un collègue junior vous demande souvent de vérifier son travail avant chaque envoi, ce qui fragmente vos journées. Vous appréciez son sérieux, mais ce rythme vous empêche d'avancer sur vos propres dossiers prioritaires.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Fixer un créneau court et bâtir ensemble une liste de contrôle pour son autonomie.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Valoriser ses progrès récents et l'inviter à envoyer seul les dossiers simples.",
+          "strategy": "social-support",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Continuer à relire chaque fichier pour garantir la qualité quitte à terminer plus tard.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "d",
+          "text": "Refuser désormais toute relecture afin qu'il apprenne vite à se débrouiller sans filet.",
+          "strategy": "avoidance",
+          "key": 0
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-015-v3",
+      "domain": "gestion",
+      "context": "travail",
+      "type": "standard",
+      "stem": "Alors que plusieurs personnes observent la scène : vous et votre partenaire avez des approches opposées sur l'organisation du budget vacances. Chaque discussion sur le sujet finit en reproches croisés sur la prudence ou la spontanéité. Le départ approche dans trois semaines.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Définir un plafond commun pour les frais fixes et une enveloppe libre dédiée aux envies.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Écouter ce que chacun cherche à protéger derrière sa vision avant de fixer des chiffres.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Laisser l'autre gérer tout le budget cette année afin d'éviter une nouvelle dispute tendue.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Reporter le calcul précis sur place en espérant que le cadre détendu facilite les choix.",
+          "strategy": "suppression",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-016-v3",
+      "domain": "gestion",
+      "context": "etudes",
+      "type": "dilemme",
+      "stem": "Alors que plusieurs personnes observent la scène : vous venez d'être invité à un mariage coûteux à l'étranger par un ancien ami perdu de vue depuis trois ans. Y aller pèse lourdement sur votre budget, mais refuser risque de donner l'impression que cette amitié ne compte plus.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Décliner chaleureusement en évoquant vos contraintes et proposer un dîner à son retour.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Expliquer honnêtement la limite budgétaire tout en envoyant une attention personnalisée.",
+          "strategy": "social-support",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Accepter l'invitation malgré le découvert probable afin de ne pas décevoir votre ancien ami.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "d",
+          "text": "Tarder à répondre jusqu'à la date limite en espérant trouver une excuse plus neutre.",
+          "strategy": "avoidance",
+          "key": 0
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-017-v3",
+      "domain": "gestion",
+      "context": "famille",
+      "type": "standard",
+      "stem": "Alors que plusieurs personnes observent la scène : après une présentation en demi-teinte, vous ressassez la même phrase maladroite toute la soirée alors que les participants ont validé l'essentiel du projet. Cette boucle mentale entame votre sommeil et votre confiance pour demain.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Noter un point concret à améliorer la prochaine fois puis consacrer la soirée à autre chose.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Demander un retour rapide à un collègue de confiance demain afin de vérifier l'impact réel.",
+          "strategy": "social-support",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Rejouer mentalement la scène jusqu'à trouver la réplique idéale que vous auriez dû dire.",
+          "strategy": "rumination",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Chasser la pensée par un écran tardif sans reconnaître votre besoin de repos cette nuit.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-018-v3",
+      "domain": "gestion",
+      "context": "social",
+      "type": "dilemme",
+      "stem": "Alors que plusieurs personnes observent la scène : un camarade en difficulté vous demande de lui prêter votre devoir terminé « juste pour voir la structure » la veille du rendu. Refuser peut sembler peu solidaire, mais accepter expose vos deux copies à un risque de plagiat.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Refuser d'envoyer le texte fini mais proposer trente minutes pour revoir son plan ensemble.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Partager seulement les titres de vos grandes parties tout en expliquant la règle de l'école.",
+          "strategy": "social-support",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Envoyer votre fichier en lui faisant promettre de reformuler chaque phrase à sa manière.",
+          "strategy": "suppression",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Ne pas ouvrir son message avant le rendu afin d'éviter un refus direct inconfortable.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-019-v3",
+      "domain": "gestion",
+      "context": "travail",
+      "type": "standard",
+      "stem": "Alors que plusieurs personnes observent la scène : un membre de votre famille critique régulièrement votre manière d'organiser votre vie quotidienne devant d'autres proches. Ces remarques vous irritent et vous hésitez entre répondre vivement ou couper court aux visites.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Exprimer en privé que ses conseils répétés vous pèsent et demander un échange plus neutre.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Répondre par une formule calme et constante qui clôt le sujet sans entrer dans le débat.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Encaisser sans réagir devant tout le monde puis espacer les visites sans rien expliquer.",
+          "strategy": "avoidance",
+          "key": 1
+        },
+        {
+          "id": "d",
+          "text": "Relever ses propres contradictions devant la table afin qu'il ressente la même gêne.",
+          "strategy": "catastrophizing",
+          "key": 0
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-020-v3",
+      "domain": "gestion",
+      "context": "famille",
+      "type": "dilemme",
+      "stem": "Alors que plusieurs personnes observent la scène : lors d'un changement d'outil, une collègue expérimentée s'emporte contre le nouveau système devant l'équipe et freine la transition. La contredire frontalement durcit sa posture, mais laisser la grogne s'installer ralentit tout le service.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Reconnaître les vrais défauts de l'outil puis l'associer à la liste des ajustements utiles.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Prendre un temps calme avec elle après la réunion pour écouter ce qui gêne son travail.",
+          "strategy": "social-support",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Rappeler sèchement devant l'équipe que la décision vient de la direction et ne se discute pas.",
+          "strategy": "suppression",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Laisser passer son coup de colère sans répondre afin de terminer la réunion à l'heure.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-001-v4",
+      "domain": "gestion",
+      "context": "social",
+      "type": "dilemme",
+      "stem": "Après un échange tendu la veille sur le même sujet : à 17 h 30, votre responsable vous demande d'intégrer une modification lourde pour demain matin alors que vous avez un engagement familial prévu de longue date. Refuser risque de tendre la relation avant une échéance clé, accepter sacrifie votre soirée.",
+      "instruction": "devrait",
+      "pairedWith": "qe-g-001b-v4",
+      "options": [
+        {
+          "id": "a",
+          "text": "Clarifier le point vital pour demain et livrer le reste tôt dans la matinée.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Accepter d'avancer une heure ce soir pour montrer votre bonne volonté puis rentrer tard.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Refuser sans proposer d'alternative pour marquer une frontière nette sur vos horaires.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Demander l'aide d'un collègue disponible pour partager la charge de ce soir.",
+          "strategy": "social-support",
+          "key": 2
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-001b-v4",
+      "domain": "gestion",
+      "context": "social",
+      "type": "dilemme",
+      "stem": "Après un échange tendu la veille sur le même sujet : en fin de journée, un client interne réclame une refonte urgente d'un support pour le lendemain matin, le soir même d'un dîner important avec des proches. Tout faire ce soir vous épuise, tout reporter peut retarder sa réunion.",
+      "instruction": "feriez",
+      "pairedWith": "qe-g-001-v4",
+      "options": [
+        {
+          "id": "a",
+          "text": "Négocier un format réduit ce soir et envoyer la suite en fin de matinée.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Décaler votre arrivée au dîner d'une heure afin d'absorber une partie du travail demandé.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Répondre sèchement que le délai est irréaliste et fermer votre ordinateur sans négocier.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Vérifier si un collègue peut prendre un relais pour tenir vos deux engagements.",
+          "strategy": "social-support",
+          "key": 2
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-002-v4",
+      "domain": "gestion",
+      "context": "famille",
+      "type": "dilemme",
+      "stem": "Après un échange tendu la veille sur le même sujet : un ami proche vous confie qu'il compte démissionner demain sans plan B après une dispute au bureau. Vous sentez qu'il agit sous le coup de la colère, mais il attend surtout que vous souteniez sa décision. Le contredire peut le braquer.",
+      "instruction": "devrait",
+      "pairedWith": "qe-g-002b-v4",
+      "options": [
+        {
+          "id": "a",
+          "text": "Valider son ras-le-bol puis lui suggérer d'attendre quarante-huit heures avant de signer.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Écouter sa colère jusqu'au bout sans trancher ce soir pour préserver son lien de confiance.",
+          "strategy": "social-support",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Approuver son départ immédiat afin qu'il se sente soutenu malgré le risque financier évident.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Lister avec lui les options de repli dès ce soir pour canaliser son énergie vers du concret.",
+          "strategy": "problem-solving",
+          "key": 2
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-002b-v4",
+      "domain": "gestion",
+      "context": "famille",
+      "type": "dilemme",
+      "stem": "Après un échange tendu la veille sur le même sujet : votre sœur veut envoyer sur le champ un message de rupture très dur à une amie après un malentendu. Elle vous lit son brouillon en attendant votre accord. Vous craignez qu'elle regrette ses mots une fois la colère retombée.",
+      "instruction": "feriez",
+      "pairedWith": "qe-g-002-v4",
+      "options": [
+        {
+          "id": "a",
+          "text": "Reconnaître sa blessure puis proposer de relire le brouillon demain matin à tête reposée.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Accueillir sa colère sans juger tout en lui laissant la responsabilité finale de son envoi.",
+          "strategy": "social-support",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "L'encourager à envoyer le texte aussitôt pour qu'elle se soulage rapidement de sa tension.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Proposer de reformuler deux phrases clés pour exprimer sa limite sans fermer toute porte.",
+          "strategy": "problem-solving",
+          "key": 2
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-003-v4",
+      "domain": "gestion",
+      "context": "travail",
+      "type": "dilemme",
+      "stem": "Après un échange tendu la veille sur le même sujet : à deux jours d'un rendu collectif, vous découvrez que la partie d'un camarade comporte de nombreuses erreurs. La corriger vous-même garantit la note mais crée du ressentiment ; le lui dire franchement peut le décourager à un moment critique.",
+      "instruction": "devrait",
+      "pairedWith": "qe-g-003b-v4",
+      "options": [
+        {
+          "id": "a",
+          "text": "Signaler les trois points prioritaires avec tact et proposer une courte session à deux.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Corriger les erreurs majeures discrètement pour sauver la note puis en parler après le rendu.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Laisser sa partie en l'état afin que chacun assume sa responsabilité devant le correcteur.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Demander au reste du groupe de relire l'ensemble ensemble pour répartir l'effort final.",
+          "strategy": "social-support",
+          "key": 2
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-003b-v4",
+      "domain": "gestion",
+      "context": "travail",
+      "type": "dilemme",
+      "stem": "Après un échange tendu la veille sur le même sujet : la veille d'une présentation en binôme, les diapositives préparées par votre partenaire manquent de clarté et contiennent deux chiffres faux. Tout refaire seul vous prendra la soirée, mais le critiquer maintenant risque de le crisper demain.",
+      "instruction": "feriez",
+      "pairedWith": "qe-g-003-v4",
+      "options": [
+        {
+          "id": "a",
+          "text": "Proposer un appel bref pour ajuster ensemble les deux chiffres et alléger les titres clés.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Corriger les erreurs factuelles ce soir en le prévenant gentiment afin de sécuriser l'oral.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Garder ses diapositives telles quelles pour éviter toute tension avant votre passage commun.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Faire une répétition rapide à deux afin qu'il repère lui-même les passages moins fluides.",
+          "strategy": "social-support",
+          "key": 2
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-004-v4",
+      "domain": "gestion",
+      "context": "social",
+      "type": "dilemme",
+      "stem": "Après un échange tendu la veille sur le même sujet : en réunion, un collègue reprend votre idée de la veille sans vous citer, et la direction salue sa proposition. Intervenir sur le champ risque de paraître mesquin, vous taire peut vous priver de reconnaissance sur un projet clé.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Compléter l'idée avec un détail concret de votre note d'hier pour marquer votre apport.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Laisser la réunion avancer puis lui exprimer calmement votre gêne en privé juste après.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Couper la parole aussitôt pour rappeler devant la direction que l'idée venait de vous.",
+          "strategy": "catastrophizing",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Ne rien dire cette fois et garder vos prochaines pistes pour vous lors des échanges informels.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-005-v4",
+      "domain": "gestion",
+      "context": "etudes",
+      "type": "dilemme",
+      "stem": "Après un échange tendu la veille sur le même sujet : lors d'un séjour en famille, deux proches relancent un débat politique tendu qui a déjà gâché deux repas. Vous voulez préserver l'ambiance sans jouer le gendarme ni donner l'impression de censurer leurs convictions.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Proposer avec humour de garder ce débat pour plus tard afin de profiter du repas commun.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Lancer une question pratique sur la sortie de l'après-midi pour dévier l'attention en douceur.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Quitter la table en silence pour montrer votre agacement face à la tournure du dîner.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Rester neutre et silencieux en laissant la discussion retomber d'elle-même au bout d'un moment.",
+          "strategy": "suppression",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-006-v4",
+      "domain": "gestion",
+      "context": "famille",
+      "type": "standard",
+      "stem": "Après un échange tendu la veille sur le même sujet : vous réalisez que vous avez oublié de répondre pendant dix jours au message important d'un ami qui traversait une passe difficile. La honte vous pousse à repousser encore votre réponse, mais le silence risque de le blesser davantage.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Présenter des excuses simples pour ce délai et lui proposer un moment calme pour échanger.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Envoyer un message court chaleureux en prenant de ses nouvelles sans sur-justifier le retard.",
+          "strategy": "social-support",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Attendre une occasion neutre comme son anniversaire afin d'effacer le malaise de cet oubli.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Expliquer longuement votre surcharge récente en espérant atténuer votre propre culpabilité.",
+          "strategy": "rumination",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-007-v4",
+      "domain": "gestion",
+      "context": "social",
+      "type": "dilemme",
+      "stem": "Après un échange tendu la veille sur le même sujet : un collaborateur que vous appréciez arrive souvent en retard aux points matinaux, ce qui agace discrètement le reste de l'équipe. L'aborder risque de refroidir votre complicité, mais ne rien dire nuit à l'équité du groupe.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Évoquer en privé l'impact des retards et vérifier si un autre horaire conviendrait mieux.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Rappeler l'horaire collectivement en début de semaine sans viser personne individuellement.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Laisser courir tant que son travail reste de qualité afin de préserver votre bonne entente.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Lui demander en tête-à-tête s'il rencontre une contrainte matinale avant de fixer une règle.",
+          "strategy": "social-support",
+          "key": 2
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-008-v4",
+      "domain": "gestion",
+      "context": "travail",
+      "type": "standard",
+      "stem": "Après un échange tendu la veille sur le même sujet : vous venez de recevoir une note très inférieure à vos attentes sur un devoir dans lequel vous aviez beaucoup investi. Le découragement vous donne envie de décrocher du module, alors que l'examen final compte pour la moitié de la moyenne.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Accueillir la déception puis demander un retour précis sur deux critères à corriger vite.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Mettre la copie de côté deux jours pour souffler avant de la relire avec plus de recul.",
+          "strategy": "reappraisal",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Reporter vos efforts sur d'autres matières en acceptant de valider celle-ci au minimum.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Comparer longuement votre copie à celle des autres pour évaluer si la notation était sévère.",
+          "strategy": "rumination",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-009-v4",
+      "domain": "gestion",
+      "context": "etudes",
+      "type": "dilemme",
+      "stem": "Après un échange tendu la veille sur le même sujet : vos parents attendent votre présence à chaque repas dominical, mais votre semaine chargée vous laisse peu de temps pour vous reposer. Dire non les attriste, dire oui à chaque fois nourrit une fatigue qui vous rend irritable chez eux.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Exprimer votre attachement et proposer un rythme d'un dimanche sur deux plus disponible.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Venir un peu moins longtemps certains dimanches pour concilier présence et temps de repos.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Maintenir chaque visite en masquant votre fatigue afin d'éviter toute déception parentale.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "d",
+          "text": "Inventer un imprévu professionnel ponctuel quand le besoin de calme devient trop pressant.",
+          "strategy": "avoidance",
+          "key": 0
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-010-v4",
+      "domain": "gestion",
+      "context": "famille",
+      "type": "standard",
+      "stem": "Après un échange tendu la veille sur le même sujet : au sein d'une association, deux bénévoles que vous appréciez entrent en désaccord ouvert sur l'utilisation du budget. Chacun vient vous voir séparément pour obtenir votre appui. Prendre parti risquerait de scinder le petit groupe.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Écouter chaque avis sans trancher seul et proposer un échange sur les critères.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Rester bienveillant envers chacun tout en précisant que le vote collectif tranchera l'option.",
+          "strategy": "reappraisal",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Approuver en privé les arguments de chacun pour éviter de froisser l'un des deux bénévoles.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Vous retirer temporairement de la commission budget le temps que la tension s'apaise seule.",
+          "strategy": "suppression",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-011-v4",
+      "domain": "gestion",
+      "context": "social",
+      "type": "dilemme",
+      "stem": "Après un échange tendu la veille sur le même sujet : vous repérez une faille discrète dans un rapport déjà validé par votre supérieur et prêt à être envoyé. Le signaler retarde l'envoi et peut l'agacer ; vous taire évite la friction aujourd'hui mais expose l'équipe si le client la voit.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Prévenir votre supérieur en privé en apportant directement la correction prête à intégrer.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Évaluer l'impact réel de la faille avec un pair avant de décider s'il faut bloquer l'envoi.",
+          "strategy": "social-support",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Laisser partir le document tel quel et préparer un correctif seulement en cas de remarque.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Signaler l'écart par écrit en précisant que la validation finale reste sous sa décision.",
+          "strategy": "suppression",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-012-v4",
+      "domain": "gestion",
+      "context": "famille",
+      "type": "dilemme",
+      "stem": "Après un échange tendu la veille sur le même sujet : lors d'un dîner, un nouvel invité fait une blague blessante sur le métier d'un de vos amis présents. Un silence gêné s'installe autour de la table. Réagir trop fort fige la soirée, ne rien dire laisse votre ami seul face à la pique.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Recadrer avec calme en valorisant le travail de votre ami puis relancer un sujet ouvert.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Sourire brièvement pour éviter l'escalade puis vérifier en aparté comment va votre ami.",
+          "strategy": "social-support",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Changer de sujet aussitôt sans relever la phrase afin de préserver la légèreté du repas.",
+          "strategy": "avoidance",
+          "key": 1
+        },
+        {
+          "id": "d",
+          "text": "Répondre par une pique similaire envers l'invité pour rétablir un équilibre immédiat.",
+          "strategy": "catastrophizing",
+          "key": 0
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-013-v4",
+      "domain": "gestion",
+      "context": "travail",
+      "type": "standard",
+      "stem": "Après un échange tendu la veille sur le même sujet : pendant un examen chronométré, vous bloquez cinq minutes sur la première question et sentez votre esprit se vider. L'horloge avance et la peur de tout rater grandit. Il reste encore six exercices à traiter.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Prendre trois respirations lentes et passer à une question accessible pour relancer l'élan.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Noter deux pistes brèves sur le brouillon puis avancer avec un temps fixe par exercice.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Insister sur la première question afin de ne pas laisser un trou dès le début de la copie.",
+          "strategy": "rumination",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Relire tout le sujet en entier une deuxième fois en espérant que le calme revienne vite.",
+          "strategy": "suppression",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-014-v4",
+      "domain": "gestion",
+      "context": "social",
+      "type": "dilemme",
+      "stem": "Après un échange tendu la veille sur le même sujet : un collègue junior vous demande souvent de vérifier son travail avant chaque envoi, ce qui fragmente vos journées. Vous appréciez son sérieux, mais ce rythme vous empêche d'avancer sur vos propres dossiers prioritaires.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Fixer un créneau court et bâtir ensemble une liste de contrôle pour son autonomie.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Valoriser ses progrès récents et l'inviter à envoyer seul les dossiers simples.",
+          "strategy": "social-support",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Continuer à relire chaque fichier pour garantir la qualité quitte à terminer plus tard.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "d",
+          "text": "Refuser désormais toute relecture afin qu'il apprenne vite à se débrouiller sans filet.",
+          "strategy": "avoidance",
+          "key": 0
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-015-v4",
+      "domain": "gestion",
+      "context": "etudes",
+      "type": "standard",
+      "stem": "Après un échange tendu la veille sur le même sujet : vous et votre partenaire avez des approches opposées sur l'organisation du budget vacances. Chaque discussion sur le sujet finit en reproches croisés sur la prudence ou la spontanéité. Le départ approche dans trois semaines.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Définir un plafond commun pour les frais fixes et une enveloppe libre dédiée aux envies.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Écouter ce que chacun cherche à protéger derrière sa vision avant de fixer des chiffres.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Laisser l'autre gérer tout le budget cette année afin d'éviter une nouvelle dispute tendue.",
+          "strategy": "avoidance",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Reporter le calcul précis sur place en espérant que le cadre détendu facilite les choix.",
+          "strategy": "suppression",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-016-v4",
+      "domain": "gestion",
+      "context": "famille",
+      "type": "dilemme",
+      "stem": "Après un échange tendu la veille sur le même sujet : vous venez d'être invité à un mariage coûteux à l'étranger par un ancien ami perdu de vue depuis trois ans. Y aller pèse lourdement sur votre budget, mais refuser risque de donner l'impression que cette amitié ne compte plus.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Décliner chaleureusement en évoquant vos contraintes et proposer un dîner à son retour.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Expliquer honnêtement la limite budgétaire tout en envoyant une attention personnalisée.",
+          "strategy": "social-support",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Accepter l'invitation malgré le découvert probable afin de ne pas décevoir votre ancien ami.",
+          "strategy": "suppression",
+          "key": 1
+        },
+        {
+          "id": "d",
+          "text": "Tarder à répondre jusqu'à la date limite en espérant trouver une excuse plus neutre.",
+          "strategy": "avoidance",
+          "key": 0
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-017-v4",
+      "domain": "gestion",
+      "context": "social",
+      "type": "standard",
+      "stem": "Après un échange tendu la veille sur le même sujet : après une présentation en demi-teinte, vous ressassez la même phrase maladroite toute la soirée alors que les participants ont validé l'essentiel du projet. Cette boucle mentale entame votre sommeil et votre confiance pour demain.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Noter un point concret à améliorer la prochaine fois puis consacrer la soirée à autre chose.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Demander un retour rapide à un collègue de confiance demain afin de vérifier l'impact réel.",
+          "strategy": "social-support",
+          "key": 1
+        },
+        {
+          "id": "c",
+          "text": "Rejouer mentalement la scène jusqu'à trouver la réplique idéale que vous auriez dû dire.",
+          "strategy": "rumination",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Chasser la pensée par un écran tardif sans reconnaître votre besoin de repos cette nuit.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-018-v4",
+      "domain": "gestion",
+      "context": "travail",
+      "type": "dilemme",
+      "stem": "Après un échange tendu la veille sur le même sujet : un camarade en difficulté vous demande de lui prêter votre devoir terminé « juste pour voir la structure » la veille du rendu. Refuser peut sembler peu solidaire, mais accepter expose vos deux copies à un risque de plagiat.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Refuser d'envoyer le texte fini mais proposer trente minutes pour revoir son plan ensemble.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Partager seulement les titres de vos grandes parties tout en expliquant la règle de l'école.",
+          "strategy": "social-support",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Envoyer votre fichier en lui faisant promettre de reformuler chaque phrase à sa manière.",
+          "strategy": "suppression",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Ne pas ouvrir son message avant le rendu afin d'éviter un refus direct inconfortable.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-019-v4",
+      "domain": "gestion",
+      "context": "etudes",
+      "type": "standard",
+      "stem": "Après un échange tendu la veille sur le même sujet : un membre de votre famille critique régulièrement votre manière d'organiser votre vie quotidienne devant d'autres proches. Ces remarques vous irritent et vous hésitez entre répondre vivement ou couper court aux visites.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Exprimer en privé que ses conseils répétés vous pèsent et demander un échange plus neutre.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Répondre par une formule calme et constante qui clôt le sujet sans entrer dans le débat.",
+          "strategy": "reappraisal",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Encaisser sans réagir devant tout le monde puis espacer les visites sans rien expliquer.",
+          "strategy": "avoidance",
+          "key": 1
+        },
+        {
+          "id": "d",
+          "text": "Relever ses propres contradictions devant la table afin qu'il ressente la même gêne.",
+          "strategy": "catastrophizing",
+          "key": 0
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    },
+    {
+      "schemaVersion": "2.0.0",
+      "id": "qe-g-020-v4",
+      "domain": "gestion",
+      "context": "social",
+      "type": "dilemme",
+      "stem": "Après un échange tendu la veille sur le même sujet : lors d'un changement d'outil, une collègue expérimentée s'emporte contre le nouveau système devant l'équipe et freine la transition. La contredire frontalement durcit sa posture, mais laisser la grogne s'installer ralentit tout le service.",
+      "instruction": "devrait",
+      "pairedWith": null,
+      "options": [
+        {
+          "id": "a",
+          "text": "Reconnaître les vrais défauts de l'outil puis l'associer à la liste des ajustements utiles.",
+          "strategy": "problem-solving",
+          "key": 2
+        },
+        {
+          "id": "b",
+          "text": "Prendre un temps calme avec elle après la réunion pour écouter ce qui gêne son travail.",
+          "strategy": "social-support",
+          "key": 2
+        },
+        {
+          "id": "c",
+          "text": "Rappeler sèchement devant l'équipe que la décision vient de la direction et ne se discute pas.",
+          "strategy": "suppression",
+          "key": 0
+        },
+        {
+          "id": "d",
+          "text": "Laisser passer son coup de colère sans répondre afin de terminer la réunion à l'heure.",
+          "strategy": "avoidance",
+          "key": 1
+        }
+      ],
+      "keySource": {
+        "method": "author-draft",
+        "raters": 1,
+        "iccOrW": null,
+        "version": "0.2"
+      },
+      "stats": {
+        "n": 0,
+        "meanCredit": null,
+        "discrimination": null,
+        "endorsement": {}
+      },
+      "review": {
+        "status": "draft",
+        "lengthCheck": null,
+        "positionCheck": null
+      }
+    }
+  ]
+}

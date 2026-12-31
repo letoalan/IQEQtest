@@ -1,4 +1,4 @@
-import { formatDuration } from '../utils/i18n.js';
+import { formatDuration, t } from '../utils/i18n.js';
 
 export function renderProgressBar({ currentIndex, totalItems, remainingSec, untimed }) {
   const segments = [];
@@ -7,13 +7,18 @@ export function renderProgressBar({ currentIndex, totalItems, remainingSec, unti
     segments.push(`<span class="progress-segment ${cls}" aria-hidden="true"></span>`);
   }
   const timerCls = untimed ? 'timer-box is-hidden' : 'timer-box';
-  const timerText = untimed ? 'Sans chrono' : formatDuration(remainingSec);
+  const timerText = untimed ? t('timerUntimed', {}, 'Sans chrono') : formatDuration(remainingSec);
+  const counter = t(
+    'questionCounter',
+    { current: currentIndex + 1, total: totalItems },
+    `Question ${currentIndex + 1} / ${totalItems}`
+  );
 
   return `
     <div class="progress-wrap">
       <div class="progress-meta">
-        <span>Question <strong>${currentIndex + 1}</strong> / ${totalItems}</span>
-        <span id="timer-display" class="${timerCls}" aria-label="Temps restant">${timerText}</span>
+        <span><strong>${counter}</strong></span>
+        <span id="timer-display" class="${timerCls}">${timerText}</span>
       </div>
       <div class="progress-segments" role="progressbar" aria-valuemin="1" aria-valuemax="${totalItems}" aria-valuenow="${currentIndex + 1}">
         ${segments.join('')}

@@ -48,9 +48,10 @@ export function simulateCheaters(items, runs = 200) {
 }
 
 function main() {
-  const path = resolve(process.cwd(), 'data/qe/items-v2.json');
-  const raw = JSON.parse(readFileSync(path, 'utf8'));
-  const items = Array.isArray(raw) ? raw : raw.items;
+  const cwd = process.cwd();
+  const comp = JSON.parse(readFileSync(resolve(cwd, 'data/banks/qe-comprehension.json'), 'utf8')).items;
+  const gest = JSON.parse(readFileSync(resolve(cwd, 'data/banks/qe-gestion.json'), 'utf8')).items;
+  const items = [...comp, ...gest];
   const res = simulateCheaters(items, 200);
   console.log('Simulation tricheurs (% crédit moyen) :', res.averages, '| écarts vs hasard :', res.diffs);
   if (!res.ok) {

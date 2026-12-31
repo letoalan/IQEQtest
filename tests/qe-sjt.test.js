@@ -9,9 +9,23 @@ import { computeQeGap } from '../src/scoring/qe-gap.js';
 import { computeQeFlags } from '../src/scoring/qe-flags.js';
 import { auditQeItemsV2 } from '../scripts/check-items.js';
 import { simulateCheaters } from '../scripts/simulate-cheaters.js';
+import { isAsymmetric, reflectHorizontal, voxelKey } from '../src/items/rotation/geometry.js';
 
 const rawV2 = JSON.parse(readFileSync(resolve(process.cwd(), 'data/qe/items-v2.json'), 'utf8'));
 const itemsV2 = rawV2.items;
+const qiSample = JSON.parse(readFileSync(resolve(process.cwd(), 'data/sample/qi-sample.json'), 'utf8'));
+const qeSample = JSON.parse(readFileSync(resolve(process.cwd(), 'data/sample/qe-sample.json'), 'utf8'));
+
+function countBends(voxels) {
+  let bends = 0;
+  let prev = null;
+  for (let i = 1; i < voxels.length; i += 1) {
+    const dir = `${voxels[i][0] - voxels[i - 1][0]},${voxels[i][1] - voxels[i - 1][1]},${voxels[i][2] - voxels[i - 1][2]}`;
+    if (prev && prev !== dir) bends += 1;
+    prev = dir;
+  }
+  return bends;
+}
 
 describe('QE v2 SJT : banque, schéma, appariement et contrôles CI', () => {
   it('valide les 46 items v2 et passe tous les contrôles de check-items.js', () => {
@@ -75,5 +89,36 @@ describe('QE v2 SJT : crédit partiel, profil, écart et flags', () => {
     expect(flags.reponsesRapides).toBe(true);
     expect(flags.schemaRepetitif).toBe(true);
     expect(flags.warnings.length).toBeGreaterThanOrEqual(3);
+  });
+});
+
+describe('Conformité des échantillons data/sample/qi-sample.json et qe-sample.json', () => {
+  it('vérifie la chiralité, les 3 coudes exacts et l’absence de collision sur qi-sample', () => {
+    expect([0, 1, 2, 3].map((p) => qiSample.filter((i) => i.answerIndex === p).length)).toEqual([3, 3, 3, 3]);
+    for (const item of qiSample.filter((i) => i.family === 'rotation')) {
+      expect(countBends(item.assets.voxels)).toBe(3);
+      expect(isAsymmetric(item.assets.voxels)).toBe(true);
+      const refSet = new Set(reflectHorizontal(item.assets.voxels).map(voxelKey));
+      expect(refSet.has(voxelKey(item.assets.detailShift.from))).toBe(true);
+      expect(refSet.has(voxelKey(item.assets.detailShift.to))).toBe(false);
+    }
+  });
+
+  it('vérifie l’audit qualité, les tricheurs, author-draft et les paires identiques sur qe-sample', () => {
+    const audit = auditQeItemsV2(qeSample, 10000);
+    expect(audit.ok).toBe(true);
+    for (const ratio of audit.positionDistribution) {
+      expect(ratio).toBeGreaterThanOrEqual(0.2);
+      expect(ratio).toBeLessThanOrEqual(0.3);
+    }
+    expect(simulateCheaters(qeSample, 200).ok).toBe(true);
+    for (const item of qeSample) {
+      expect(item.keySource.method).toBe('author-draft');
+      expect(item.options.filter((o) => o.key === 2)).toHaveLength(1);
+    }
+    const c1 = qeSample.find((i) => i.id === 'smp-qe-c1');
+    const c1b = qeSample.find((i) => i.id === 'smp-qe-c1b');
+    expect(c1.stem).toBe(c1b.stem);
+    expect(c1.options).toEqual(c1b.options);
   });
 });

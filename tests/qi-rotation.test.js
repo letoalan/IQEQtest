@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { createRng } from '../src/utils/rng.js';
-import { generateRotationItem } from '../src/items/qi-rotation.js';
+import { generateRotationItem, generateRotationPool } from '../src/items/qi-rotation.js';
+import { visualDistance } from '../src/items/rotation/project.js';
 import {
   canonicalSignature,
   generateAsymmetricChain,
@@ -104,5 +105,26 @@ describe('Module qi-rotation : contrastes des 3 modes et invariance en niveaux d
     const graySvgs = medianItem.options.map((o) => convertSvgToGrayscale(o.svg));
     expect(new Set(graySvgs).size).toBe(4);
     expect(graySvgs[medianItem.correctIndex]).toBeTruthy();
+  });
+});
+
+describe('Module qi-rotation : lisibilité 3 faces et anti-occlusion', () => {
+  it('garantit 3 faces visibles et un écart visuel >= 10 px entre les 4 choix du pool', () => {
+    const pool = generateRotationPool(20);
+    const palette = getRenderPalette('median', 215);
+    for (const item of pool) {
+      expect(item.stimulusSvg).toContain(palette.faces.top);
+      expect(item.stimulusSvg).toContain(palette.faces.right);
+      expect(item.stimulusSvg).toContain(palette.faces.left);
+      for (let i = 0; i < 4; i += 1) {
+        for (let j = i + 1; j < 4; j += 1) {
+          const dist = visualDistance(item.options[i].voxels, item.options[j].voxels, {
+            angle: item.angle,
+            axis: item.axis
+          });
+          expect(dist).toBeGreaterThanOrEqual(10);
+        }
+      }
+    }
   });
 });

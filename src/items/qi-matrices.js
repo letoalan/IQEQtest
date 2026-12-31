@@ -42,7 +42,13 @@ function buildRotationMatrix(rng, id) {
     isCorrect: i === 0,
     svg: renderCellSvg(drawShape(shape, 36, 36, 32, ang), `Option ${i + 1}`)
   }));
-  return finalizeMatrixItem(id, cells, rawOpts, rng);
+  return finalizeMatrixItem(
+    id,
+    cells,
+    rawOpts,
+    rng,
+    `Rotation horaire de +${stepCol}° par colonne et +${stepRow}° par ligne : la case manquante est orientée à ${target}°.`
+  );
 }
 
 function drawDots(count, shape) {
@@ -69,7 +75,13 @@ function buildCountMatrix(rng, id) {
     { isCorrect: false, svg: renderCellSvg(drawDots(correctCount, rowShapes[1]), 'Option E') },
     { isCorrect: false, svg: renderCellSvg(drawDots(Math.max(1, correctCount - 2), rowShapes[0]), 'Option F') }
   ];
-  return finalizeMatrixItem(id, cells, rawOpts, rng);
+  return finalizeMatrixItem(
+    id,
+    cells,
+    rawOpts,
+    rng,
+    `Chaque ligne conserve sa forme et le nombre de symboles augmente de +1 par colonne (+1 sur la ligne 3), soit ${correctCount} symboles.`
+  );
 }
 
 function drawBitMask(mask) {
@@ -97,7 +109,13 @@ function buildXorMatrix(rng, id) {
     isCorrect: i === 0,
     svg: renderCellSvg(drawBitMask(m || 5), `Option ${i + 1}`)
   }));
-  return finalizeMatrixItem(id, masks.map(drawBitMask), rawOpts, rng);
+  return finalizeMatrixItem(
+    id,
+    masks.map(drawBitMask),
+    rawOpts,
+    rng,
+    'Superposition XOR sur chaque ligne : les segments présents dans les deux premières cases disparaissent dans la troisième.'
+  );
 }
 
 function buildShapeCycleMatrix(rng, id) {
@@ -118,10 +136,16 @@ function buildShapeCycleMatrix(rng, id) {
     { isCorrect: false, svg: renderCellSvg(drawShape(trio[2], 36, 36, sizes[2]), 'Option 5') },
     { isCorrect: false, svg: renderCellSvg(drawShape(trio[0], 36, 36, sizes[1]), 'Option 6') }
   ];
-  return finalizeMatrixItem(id, cells, rawOpts, rng);
+  return finalizeMatrixItem(
+    id,
+    cells,
+    rawOpts,
+    rng,
+    'Permutation cyclique des trois formes par ligne et colonne, combinée à une augmentation de taille de gauche à droite.'
+  );
 }
 
-function finalizeMatrixItem(id, cells, rawOpts, rng) {
+function finalizeMatrixItem(id, cells, rawOpts, rng, explanation = '') {
   const letters = ['A', 'B', 'C', 'D', 'E', 'F'];
   const shuffled = shuffle(rng, rawOpts);
   return {
@@ -131,8 +155,22 @@ function finalizeMatrixItem(id, cells, rawOpts, rng) {
     stimulusSvg: renderMatrixGrid(cells),
     visualOptions: true,
     options: shuffled.map((o, idx) => ({ label: letters[idx], svg: o.svg })),
-    correctIndex: shuffled.findIndex((o) => o.isCorrect)
+    correctIndex: shuffled.findIndex((o) => o.isCorrect),
+    explanation
   };
+}
+
+const RULE_BUILDERS = {
+  rotation: buildRotationMatrix,
+  count: buildCountMatrix,
+  xor: buildXorMatrix,
+  'shape-cycle': buildShapeCycleMatrix
+};
+
+export function hydrateMatrixSpec(spec, sessionSeed = null) {
+  const builder = RULE_BUILDERS[spec.rule] || buildRotationMatrix;
+  const seed = sessionSeed ? ((spec.seed ^ sessionSeed) >>> 0) : spec.seed;
+  return builder(createRng(seed), spec.id);
 }
 
 export function generateMatrixPool(poolSize = 80) {

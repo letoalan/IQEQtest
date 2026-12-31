@@ -19,7 +19,7 @@
         { "id": "c", "text": "Prendre sa phrase rassurante au premier degré afin de poursuivre votre journée librement.", "strategy": "avoidance", "key": 0 },
         { "id": "d", "text": "Soupçonner une rancune durable envers l'équipe et préparer une justification détaillée.", "strategy": "rumination", "key": 1 }
       ],
-      "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+      "keySource": { "method": "author-draft", "raters": 1, "iccOrW": null, "version": "0.1" },
       "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
       "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
     },
@@ -38,7 +38,7 @@
         { "id": "c", "text": "Accepter sa réponse rassurante telle quelle pour ne pas alourdir votre planning chargé.", "strategy": "avoidance", "key": 0 },
         { "id": "d", "text": "Craindre un conflit ouvert dans le groupe et relire vos propres notes avec appréhension.", "strategy": "rumination", "key": 1 }
       ],
-      "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+      "keySource": { "method": "author-draft", "raters": 1, "iccOrW": null, "version": "0.1" },
       "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
       "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
     },
@@ -57,7 +57,7 @@
         { "id": "c", "text": "Conclure qu'il regrette déjà son choix et lui suggérer de refuser le poste au plus vite.", "strategy": "catastrophizing", "key": 0 },
         { "id": "d", "text": "Observer son inquiétude face au changement tout en recentrant la soirée sur des sujets gais.", "strategy": "avoidance", "key": 1 }
       ],
-      "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+      "keySource": { "method": "author-draft", "raters": 1, "iccOrW": null, "version": "0.1" },
       "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
       "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
     },
@@ -76,7 +76,7 @@
         { "id": "c", "text": "Estimer qu'elle n'est pas prête pour ce départ et lui conseiller de repousser son projet.", "strategy": "catastrophizing", "key": 0 },
         { "id": "d", "text": "Entendre son stress du moment puis lui parler de sujets légers pour la distraire un peu.", "strategy": "avoidance", "key": 1 }
       ],
-      "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+      "keySource": { "method": "author-draft", "raters": 1, "iccOrW": null, "version": "0.1" },
       "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
       "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
     },
@@ -95,7 +95,7 @@
         { "id": "c", "text": "Penser qu'il trouve l'exposé médiocre malgré la note et craindre une critique de votre part.", "strategy": "rumination", "key": 0 },
         { "id": "d", "text": "Interpréter sa fuite comme un besoin d'air rapide après la tension accumulée cette semaine.", "strategy": "social-support", "key": 1 }
       ],
-      "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+      "keySource": { "method": "author-draft", "raters": 1, "iccOrW": null, "version": "0.1" },
       "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
       "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
     },
@@ -114,7 +114,7 @@
         { "id": "c", "text": "Croire qu'elle juge la présentation ratée et remettre en cause votre propre contribution.", "strategy": "rumination", "key": 0 },
         { "id": "d", "text": "Relier son départ rapide au relâchement physique brutal qui suit souvent une épreuve orale.", "strategy": "social-support", "key": 1 }
       ],
-      "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+      "keySource": { "method": "author-draft", "raters": 1, "iccOrW": null, "version": "0.1" },
       "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
       "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
     },
@@ -133,7 +133,7 @@
         { "id": "c", "text": "Supposer qu'elle vous en veut durablement et préparer une prise de distance équivalente.", "strategy": "catastrophizing", "key": 0 },
         { "id": "d", "text": "Mettre l'annulation sur le compte d'une vraie fatigue pour éviter d'analyser ses émotions.", "strategy": "avoidance", "key": 1 }
       ],
-      "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+      "keySource": { "method": "author-draft", "raters": 1, "iccOrW": null, "version": "0.1" },
       "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
       "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
     },
@@ -152,7 +152,7 @@
         { "id": "c", "text": "Juger qu'il cherche à nuire au moral de l'équipe par simple esprit de contradiction constant.", "strategy": "catastrophizing", "key": 0 },
         { "id": "d", "text": "Laisser passer ses remarques sans réagir afin de ne pas alimenter un climat déjà pesant.", "strategy": "avoidance", "key": 1 }
       ],
-      "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+      "keySource": { "method": "author-draft", "raters": 1, "iccOrW": null, "version": "0.1" },
       "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
       "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
     },
@@ -171,7 +171,7 @@
         { "id": "c", "text": "Conclure qu'il refuse par principe l'indépendance de ses enfants et préparer une confrontation.", "strategy": "catastrophizing", "key": 0 },
         { "id": "d", "text": "Attribuer son emportement à une mauvaise semaine afin de changer vite de sujet au dessert.", "strategy": "avoidance", "key": 1 }
       ],
-      "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+      "keySource": { "method": "author-draft", "raters": 1, "iccOrW": null, "version": "0.1" },
       "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
       "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
     },
@@ -190,7 +190,7 @@
         { "id": "c", "text": "Penser qu'il se moque de la partie et qu'il gâche volontairement le plaisir du groupe.", "strategy": "catastrophizing", "key": 0 },
         { "id": "d", "text": "Rire avec lui de sa maladresse en supposant qu'il n'accorde aucune importance au résultat.", "strategy": "avoidance", "key": 1 }
       ],
-      "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+      "keySource": { "method": "author-draft", "raters": 1, "iccOrW": null, "version": "0.1" },
       "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
       "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
     },
@@ -209,7 +209,7 @@
         { "id": "c", "text": "Craindre qu'elle ait découvert un sujet oublié et vérifier vos propres fiches avec panique.", "strategy": "rumination", "key": 0 },
         { "id": "d", "text": "Répondre brièvement qu'elle réussira bien afin de couper court à l'échange avant de dormir.", "strategy": "avoidance", "key": 1 }
       ],
-      "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+      "keySource": { "method": "author-draft", "raters": 1, "iccOrW": null, "version": "0.1" },
       "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
       "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
     },
@@ -228,7 +228,7 @@
         { "id": "c", "text": "Déduire qu'elle n'apprécie pas l'équipe et limiter vos échanges aux messages professionnels.", "strategy": "avoidance", "key": 0 },
         { "id": "d", "text": "Supposer qu'elle maîtrise déjà le poste et lui confier vite des dossiers plus complexes.", "strategy": "problem-solving", "key": 1 }
       ],
-      "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+      "keySource": { "method": "author-draft", "raters": 1, "iccOrW": null, "version": "0.1" },
       "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
       "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
     },
@@ -247,7 +247,7 @@
         { "id": "c", "text": "Conclure qu'il ne vous fait plus confiance et refuser l'invitation par mesure de prudence.", "strategy": "catastrophizing", "key": 0 },
         { "id": "d", "text": "Supposer qu'il a tourné la page sans difficulté et éviter d'évoquer le passé durant la soirée.", "strategy": "suppression", "key": 1 }
       ],
-      "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+      "keySource": { "method": "author-draft", "raters": 1, "iccOrW": null, "version": "0.1" },
       "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
       "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
     },
@@ -266,7 +266,7 @@
         { "id": "c", "text": "Interpréter ses appels comme un doute profond sur votre capacité à gérer votre vie adulte.", "strategy": "rumination", "key": 0 },
         { "id": "d", "text": "Laisser sonner sans répondre jusqu'au départ pour préserver votre calme avant la route.", "strategy": "avoidance", "key": 1 }
       ],
-      "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+      "keySource": { "method": "author-draft", "raters": 1, "iccOrW": null, "version": "0.1" },
       "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
       "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
     },
@@ -285,7 +285,7 @@
         { "id": "c", "text": "Estimer qu'il profite de ce retard pour rompre le contrat et alerter aussitôt votre direction.", "strategy": "catastrophizing", "key": 0 },
         { "id": "d", "text": "Mettre le message de côté quelques heures en espérant que son agacement retombe de lui-même.", "strategy": "avoidance", "key": 1 }
       ],
-      "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+      "keySource": { "method": "author-draft", "raters": 1, "iccOrW": null, "version": "0.1" },
       "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
       "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
     },
@@ -304,7 +304,7 @@
         { "id": "c", "text": "Considérer qu'il profite de l'effort collectif par pure négligence et l'écarter du projet.", "strategy": "catastrophizing", "key": 0 },
         { "id": "d", "text": "Accepter ses excuses rapidement puis reprendre sa partie vous-même pour éviter un malaise.", "strategy": "avoidance", "key": 1 }
       ],
-      "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+      "keySource": { "method": "author-draft", "raters": 1, "iccOrW": null, "version": "0.1" },
       "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
       "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
     },
@@ -323,7 +323,7 @@
         { "id": "c", "text": "Penser qu'elle s'ennuie avec vos amis et vous sentir coupable de l'avoir invitée ce soir.", "strategy": "rumination", "key": 0 },
         { "id": "d", "text": "L'entraîner vers la piste de danse pour lui changer les idées malgré sa réserve apparente.", "strategy": "suppression", "key": 1 }
       ],
-      "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+      "keySource": { "method": "author-draft", "raters": 1, "iccOrW": null, "version": "0.1" },
       "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
       "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
     },
@@ -342,7 +342,7 @@
         { "id": "c", "text": "Supposer qu'elle cache un traitement de faveur injuste négocié à l'insu du reste du bureau.", "strategy": "catastrophizing", "key": 0 },
         { "id": "d", "text": "Observer son malaise léger puis la féliciter en privé si elle choisit d'en parler un jour.", "strategy": "social-support", "key": 1 }
       ],
-      "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+      "keySource": { "method": "author-draft", "raters": 1, "iccOrW": null, "version": "0.1" },
       "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
       "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
     },
@@ -361,7 +361,7 @@
         { "id": "c", "text": "Prendre son annonce au mot et proposer de résilier son inscription dès le début de semaine.", "strategy": "avoidance", "key": 0 },
         { "id": "d", "text": "Lui rappeler vite que d'autres joueurs perdent aussi afin de relativiser sa peine actuelle.", "strategy": "problem-solving", "key": 1 }
       ],
-      "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+      "keySource": { "method": "author-draft", "raters": 1, "iccOrW": null, "version": "0.1" },
       "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
       "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
     },
@@ -380,7 +380,7 @@
         { "id": "c", "text": "Penser qu'il cherche surtout à impressionner l'enseignant en monopolisant le temps commun.", "strategy": "catastrophizing", "key": 0 },
         { "id": "d", "text": "Ignorer ses remarques et ranger vos affaires pour quitter la salle dès la sonnerie venue.", "strategy": "avoidance", "key": 1 }
       ],
-      "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+      "keySource": { "method": "author-draft", "raters": 1, "iccOrW": null, "version": "0.1" },
       "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
       "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
     },
@@ -399,7 +399,7 @@
         { "id": "c", "text": "Insister pour prendre ses sacs malgré son refus afin d'éviter qu'il ne se fatigue trop.", "strategy": "problem-solving", "key": 1 },
         { "id": "d", "text": "Conclure qu'il se méfie de vous personnellement et cesser de le saluer dans le hall commun.", "strategy": "catastrophizing", "key": 0 }
       ],
-      "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+      "keySource": { "method": "author-draft", "raters": 1, "iccOrW": null, "version": "0.1" },
       "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
       "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
     },
@@ -418,7 +418,7 @@
         { "id": "c", "text": "Redouter qu'elle vous tienne encore rigueur du dossier et vérifier chaque e-mail deux fois.", "strategy": "rumination", "key": 0 },
         { "id": "d", "text": "Passer vite aux dossiers du jour sans revenir sur l'épisode afin d'éviter toute gêne mutuelle.", "strategy": "avoidance", "key": 1 }
       ],
-      "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+      "keySource": { "method": "author-draft", "raters": 1, "iccOrW": null, "version": "0.1" },
       "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
       "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
     },
@@ -437,7 +437,7 @@
         { "id": "c", "text": "Lui montrer que le mug était déjà abîmé afin de lui prouver qu'il n'y a aucune perte réelle.", "strategy": "suppression", "key": 1 },
         { "id": "d", "text": "Vous inquiéter d'un malaise caché envers le logement et lui demander si elle regrette l'achat.", "strategy": "catastrophizing", "key": 0 }
       ],
-      "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+      "keySource": { "method": "author-draft", "raters": 1, "iccOrW": null, "version": "0.1" },
       "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
       "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
     },
@@ -457,7 +457,7 @@
         { "id": "c", "text": "Refuser sans proposer d'alternative pour marquer une frontière nette sur vos horaires.", "strategy": "avoidance", "key": 0 },
         { "id": "d", "text": "Demander l'aide d'un collègue disponible pour partager la charge de ce soir.", "strategy": "social-support", "key": 2 }
       ],
-      "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+      "keySource": { "method": "author-draft", "raters": 1, "iccOrW": null, "version": "0.1" },
       "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
       "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
     },
@@ -476,7 +476,7 @@
         { "id": "c", "text": "Répondre sèchement que le délai est irréaliste et fermer votre ordinateur sans négocier.", "strategy": "avoidance", "key": 0 },
         { "id": "d", "text": "Vérifier si un collègue peut prendre un relais pour tenir vos deux engagements.", "strategy": "social-support", "key": 2 }
       ],
-      "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+      "keySource": { "method": "author-draft", "raters": 1, "iccOrW": null, "version": "0.1" },
       "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
       "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
     },
@@ -495,7 +495,7 @@
         { "id": "c", "text": "Approuver son départ immédiat afin qu'il se sente soutenu malgré le risque financier évident.", "strategy": "avoidance", "key": 0 },
         { "id": "d", "text": "Lister avec lui les options de repli dès ce soir pour canaliser son énergie vers du concret.", "strategy": "problem-solving", "key": 2 }
       ],
-      "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+      "keySource": { "method": "author-draft", "raters": 1, "iccOrW": null, "version": "0.1" },
       "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
       "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
     },
@@ -514,7 +514,7 @@
         { "id": "c", "text": "L'encourager à envoyer le texte aussitôt pour qu'elle se soulage rapidement de sa tension.", "strategy": "avoidance", "key": 0 },
         { "id": "d", "text": "Proposer de reformuler deux phrases clés pour exprimer sa limite sans fermer toute porte.", "strategy": "problem-solving", "key": 2 }
       ],
-      "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+      "keySource": { "method": "author-draft", "raters": 1, "iccOrW": null, "version": "0.1" },
       "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
       "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
     },
@@ -533,7 +533,7 @@
         { "id": "c", "text": "Laisser sa partie en l'état afin que chacun assume sa responsabilité devant le correcteur.", "strategy": "avoidance", "key": 0 },
         { "id": "d", "text": "Demander au reste du groupe de relire l'ensemble ensemble pour répartir l'effort final.", "strategy": "social-support", "key": 2 }
       ],
-      "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+      "keySource": { "method": "author-draft", "raters": 1, "iccOrW": null, "version": "0.1" },
       "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
       "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
     },
@@ -552,7 +552,7 @@
         { "id": "c", "text": "Garder ses diapositives telles quelles pour éviter toute tension avant votre passage commun.", "strategy": "avoidance", "key": 0 },
         { "id": "d", "text": "Faire une répétition rapide à deux afin qu'il repère lui-même les passages moins fluides.", "strategy": "social-support", "key": 2 }
       ],
-      "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+      "keySource": { "method": "author-draft", "raters": 1, "iccOrW": null, "version": "0.1" },
       "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
       "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
     },
@@ -571,7 +571,7 @@
         { "id": "c", "text": "Couper la parole aussitôt pour rappeler devant la direction que l'idée venait de vous.", "strategy": "catastrophizing", "key": 0 },
         { "id": "d", "text": "Ne rien dire cette fois et garder vos prochaines pistes pour vous lors des échanges informels.", "strategy": "avoidance", "key": 1 }
       ],
-      "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+      "keySource": { "method": "author-draft", "raters": 1, "iccOrW": null, "version": "0.1" },
       "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
       "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
     },
@@ -590,7 +590,7 @@
         { "id": "c", "text": "Quitter la table en silence pour montrer votre agacement face à la tournure du dîner.", "strategy": "avoidance", "key": 0 },
         { "id": "d", "text": "Rester neutre et silencieux en laissant la discussion retomber d'elle-même au bout d'un moment.", "strategy": "suppression", "key": 1 }
       ],
-      "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+      "keySource": { "method": "author-draft", "raters": 1, "iccOrW": null, "version": "0.1" },
       "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
       "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
     },
@@ -609,7 +609,7 @@
         { "id": "c", "text": "Attendre une occasion neutre comme son anniversaire afin d'effacer le malaise de cet oubli.", "strategy": "avoidance", "key": 0 },
         { "id": "d", "text": "Expliquer longuement votre surcharge récente en espérant atténuer votre propre culpabilité.", "strategy": "rumination", "key": 1 }
       ],
-      "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+      "keySource": { "method": "author-draft", "raters": 1, "iccOrW": null, "version": "0.1" },
       "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
       "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
     },
@@ -628,7 +628,7 @@
         { "id": "c", "text": "Laisser courir tant que son travail reste de qualité afin de préserver votre bonne entente.", "strategy": "avoidance", "key": 0 },
         { "id": "d", "text": "Lui demander en tête-à-tête s'il rencontre une contrainte matinale avant de fixer une règle.", "strategy": "social-support", "key": 2 }
       ],
-      "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+      "keySource": { "method": "author-draft", "raters": 1, "iccOrW": null, "version": "0.1" },
       "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
       "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
     },
@@ -647,7 +647,7 @@
         { "id": "c", "text": "Reporter vos efforts sur d'autres matières en acceptant de valider celle-ci au minimum.", "strategy": "avoidance", "key": 0 },
         { "id": "d", "text": "Comparer longuement votre copie à celle des autres pour évaluer si la notation était sévère.", "strategy": "rumination", "key": 1 }
       ],
-      "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+      "keySource": { "method": "author-draft", "raters": 1, "iccOrW": null, "version": "0.1" },
       "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
       "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
     },
@@ -666,7 +666,7 @@
         { "id": "c", "text": "Maintenir chaque visite en masquant votre fatigue afin d'éviter toute déception parentale.", "strategy": "suppression", "key": 1 },
         { "id": "d", "text": "Inventer un imprévu professionnel ponctuel quand le besoin de calme devient trop pressant.", "strategy": "avoidance", "key": 0 }
       ],
-      "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+      "keySource": { "method": "author-draft", "raters": 1, "iccOrW": null, "version": "0.1" },
       "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
       "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
     },
@@ -685,7 +685,7 @@
         { "id": "c", "text": "Approuver en privé les arguments de chacun pour éviter de froisser l'un des deux bénévoles.", "strategy": "avoidance", "key": 0 },
         { "id": "d", "text": "Vous retirer temporairement de la commission budget le temps que la tension s'apaise seule.", "strategy": "suppression", "key": 1 }
       ],
-      "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+      "keySource": { "method": "author-draft", "raters": 1, "iccOrW": null, "version": "0.1" },
       "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
       "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
     },
@@ -704,7 +704,7 @@
         { "id": "c", "text": "Laisser partir le document tel quel et préparer un correctif seulement en cas de remarque.", "strategy": "avoidance", "key": 0 },
         { "id": "d", "text": "Signaler l'écart par écrit en précisant que la validation finale reste sous sa décision.", "strategy": "suppression", "key": 1 }
       ],
-      "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+      "keySource": { "method": "author-draft", "raters": 1, "iccOrW": null, "version": "0.1" },
       "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
       "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
     },
@@ -723,7 +723,7 @@
         { "id": "c", "text": "Changer de sujet aussitôt sans relever la phrase afin de préserver la légèreté du repas.", "strategy": "avoidance", "key": 1 },
         { "id": "d", "text": "Répondre par une pique similaire envers l'invité pour rétablir un équilibre immédiat.", "strategy": "catastrophizing", "key": 0 }
       ],
-      "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+      "keySource": { "method": "author-draft", "raters": 1, "iccOrW": null, "version": "0.1" },
       "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
       "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
     },
@@ -742,7 +742,7 @@
         { "id": "c", "text": "Insister sur la première question afin de ne pas laisser un trou dès le début de la copie.", "strategy": "rumination", "key": 0 },
         { "id": "d", "text": "Relire tout le sujet en entier une deuxième fois en espérant que le calme revienne vite.", "strategy": "suppression", "key": 1 }
       ],
-      "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+      "keySource": { "method": "author-draft", "raters": 1, "iccOrW": null, "version": "0.1" },
       "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
       "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
     },
@@ -761,7 +761,7 @@
         { "id": "c", "text": "Continuer à relire chaque fichier pour garantir la qualité quitte à terminer plus tard.", "strategy": "suppression", "key": 1 },
         { "id": "d", "text": "Refuser désormais toute relecture afin qu'il apprenne vite à se débrouiller sans filet.", "strategy": "avoidance", "key": 0 }
       ],
-      "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+      "keySource": { "method": "author-draft", "raters": 1, "iccOrW": null, "version": "0.1" },
       "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
       "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
     },
@@ -780,7 +780,7 @@
         { "id": "c", "text": "Laisser l'autre gérer tout le budget cette année afin d'éviter une nouvelle dispute tendue.", "strategy": "avoidance", "key": 0 },
         { "id": "d", "text": "Reporter le calcul précis sur place en espérant que le cadre détendu facilite les choix.", "strategy": "suppression", "key": 1 }
       ],
-      "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+      "keySource": { "method": "author-draft", "raters": 1, "iccOrW": null, "version": "0.1" },
       "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
       "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
     },
@@ -799,7 +799,7 @@
         { "id": "c", "text": "Accepter l'invitation malgré le découvert probable afin de ne pas décevoir votre ancien ami.", "strategy": "suppression", "key": 1 },
         { "id": "d", "text": "Tarder à répondre jusqu'à la date limite en espérant trouver une excuse plus neutre.", "strategy": "avoidance", "key": 0 }
       ],
-      "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+      "keySource": { "method": "author-draft", "raters": 1, "iccOrW": null, "version": "0.1" },
       "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
       "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
     },
@@ -818,7 +818,7 @@
         { "id": "c", "text": "Rejouer mentalement la scène jusqu'à trouver la réplique idéale que vous auriez dû dire.", "strategy": "rumination", "key": 0 },
         { "id": "d", "text": "Chasser la pensée par un écran tardif sans reconnaître votre besoin de repos cette nuit.", "strategy": "avoidance", "key": 1 }
       ],
-      "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+      "keySource": { "method": "author-draft", "raters": 1, "iccOrW": null, "version": "0.1" },
       "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
       "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
     },
@@ -837,7 +837,7 @@
         { "id": "c", "text": "Envoyer votre fichier en lui faisant promettre de reformuler chaque phrase à sa manière.", "strategy": "suppression", "key": 0 },
         { "id": "d", "text": "Ne pas ouvrir son message avant le rendu afin d'éviter un refus direct inconfortable.", "strategy": "avoidance", "key": 1 }
       ],
-      "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+      "keySource": { "method": "author-draft", "raters": 1, "iccOrW": null, "version": "0.1" },
       "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
       "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
     },
@@ -856,7 +856,7 @@
         { "id": "c", "text": "Encaisser sans réagir devant tout le monde puis espacer les visites sans rien expliquer.", "strategy": "avoidance", "key": 1 },
         { "id": "d", "text": "Relever ses propres contradictions devant la table afin qu'il ressente la même gêne.", "strategy": "catastrophizing", "key": 0 }
       ],
-      "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+      "keySource": { "method": "author-draft", "raters": 1, "iccOrW": null, "version": "0.1" },
       "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
       "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
     },
@@ -875,7 +875,7 @@
         { "id": "c", "text": "Rappeler sèchement devant l'équipe que la décision vient de la direction et ne se discute pas.", "strategy": "suppression", "key": 0 },
         { "id": "d", "text": "Laisser passer son coup de colère sans répondre afin de terminer la réunion à l'heure.", "strategy": "avoidance", "key": 1 }
       ],
-      "keySource": { "method": "panel-consensus", "raters": 5, "iccOrW": null, "version": "0.1" },
+      "keySource": { "method": "author-draft", "raters": 1, "iccOrW": null, "version": "0.1" },
       "stats": { "n": 0, "meanCredit": null, "discrimination": null, "endorsement": {} },
       "review": { "status": "draft", "lengthCheck": null, "positionCheck": null }
     }

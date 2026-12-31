@@ -1,10 +1,11 @@
-import { createRng, pick, shuffle } from '../utils/rng.js';
+import { createRng, shuffle } from '../utils/rng.js';
 import { generateAsymmetricChain, isAsymmetric } from './rotation/geometry.js';
-import { buildSymmetryChoices } from './rotation/distractors.js';
+import { buildSymmetryChoices, minChoiceVisualDistance } from './rotation/distractors.js';
 import { renderVoxelSvg } from './rotation/paint.js';
 import { DEFAULT_HUE } from './rotation/render-modes.js';
 
-const ANGLES_STEP_20 = Array.from({ length: 18 }, (_, i) => i * 20);
+// Angles par pas de 20° évitant les vues rasantes (0°, 90°, 180°, 270°) pour garantir 3 faces lisibles
+const SAFE_ANGLES_20 = [20, 40, 60, 120, 140, 160, 200, 220, 240, 300, 320, 340];
 const VALID_AXES = ['vertical', 'horizontal'];
 
 function snapAngle20(angle) {
@@ -39,18 +40,34 @@ function renderOptions(choices, renderOpts) {
   }));
 }
 
+function pickClearAngle(shape, axis, rng) {
+  const ordered = shuffle(rng, SAFE_ANGLES_20);
+  let bestAngle = ordered[0];
+  let bestDist = -1;
+  for (const ang of ordered) {
+    const opts = { angle: ang, axis };
+    const dist = minChoiceVisualDistance(buildSymmetryChoices(shape, opts), opts);
+    if (dist >= 12) return ang;
+    if (dist > bestDist) {
+      bestDist = dist;
+      bestAngle = ang;
+    }
+  }
+  return bestAngle;
+}
+
 export function generateRotationItem(params = {}) {
   const seed = params.seed ?? 482913;
   const rng = createRng(seed);
   const shape = resolveBaseShape(params.baseShape, rng);
   const axis = VALID_AXES.includes(params.axis) ? params.axis : 'vertical';
-  const angle = params.angle == null ? pick(rng, ANGLES_STEP_20) : snapAngle20(params.angle);
+  const angle = params.angle == null ? pickClearAngle(shape, axis, rng) : snapAngle20(params.angle);
   const taskType = params.taskType || 'symmetry-horizontal';
   const renderMode = params.renderMode || 'median';
   const hue = params.hue ?? DEFAULT_HUE;
   const renderOpts = { angle, axis, renderMode, hue };
 
-  const choices = shuffle(rng, buildSymmetryChoices(shape));
+  const choices = shuffle(rng, buildSymmetryChoices(shape, renderOpts));
   return {
     id: params.id || 'r3d-001',
     family: 'rotation',
@@ -68,7 +85,8 @@ export function generateRotationItem(params = {}) {
     }),
     visualOptions: true,
     options: renderOptions(choices, renderOpts),
-    correctIndex: choices.findIndex((c) => c.isCorrect)
+    correctIndex: choices.findIndex((c) => c.isCorrect),
+    explanation: `Symétrie par rapport à un plan horizontal (z → −z en conservant x–y), vue à ${angle}° autour de l'axe ${axis === 'vertical' ? 'vertical' : 'horizontal'}. Les trois distracteurs correspondent à une rotation de 180°, un cube déplacé visible et la figure inchangée.`
   };
 }
 
@@ -78,8 +96,7 @@ export function generateRotationPool(poolSize = 80, config = {}) {
     pool.push(
       generateRotationItem({
         seed: 440000 + i * 8191,
-        angle: ((i * 20) % 360),
-        axis: i % 2 === 0 ? 'vertical' : 'horizontal',
+        axis: 'vertical',
         taskType: 'symmetry-horizontal',
         renderMode: config.renderMode || 'median',
         hue: config.hue ?? DEFAULT_HUE,
