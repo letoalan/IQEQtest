@@ -1,7 +1,7 @@
 const THEME_KEY = 'iqeq_theme';
 const FONT_KEY = 'iqeq_font_size';
 
-export const VALID_THEMES = ['nuit', 'aube', 'neon'];
+export const VALID_THEMES = ['nuit', 'aube', 'neon', 'sw80'];
 export const FONT_SIZES = { sm: '14px', md: '16px', lg: '18px', xl: '20px' };
 
 export function detectPreferredTheme(win = globalThis) {

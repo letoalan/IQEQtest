@@ -24,6 +24,14 @@ const THEMES = {
     accent: '#FFD84D',
     accent2: '#5CFFB0',
     onAccent: '#2A0A5E'
+  },
+  sw80: {
+    bg: '#1B1330',
+    text: '#FDF4FF',
+    muted: '#D8B4FE',
+    accent: '#FF9CEE',
+    accent2: '#8BE9FD',
+    onAccent: '#1B1330'
   }
 };
 
